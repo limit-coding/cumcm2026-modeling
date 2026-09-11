@@ -1,0 +1,15 @@
+{
+  "default_variant": "all",
+  "primary_candidate": "all",
+  "adopt": true,
+  "gates": {
+    "correctness": true,
+    "mean_gain_ge_1pct": true,
+    "ci_lower_gt_zero": true,
+    "test_p95_within_5pct": true,
+    "stress_mean_within_5pct": true
+  },
+  "source": "local_synthetic_paired_validation_not_official",
+  "date": "2026-09-11",
+  "global_optimality_claim": false
+}

@@ -1,6 +1,23 @@
 # 数学建模备赛资料（来自 BZD数模社）
 
+## 当前第三问融合优化版（2026-09-11）
+
+新增 [启动第三问融合优化.cmd](启动第三问融合优化.cmd)，默认使用通过两阶段验证的 `guarded_all`。第二阶段400个全新配对场景：原版250.50秒/源，最终融合版245.16秒/源，平均节省2.13%（97.5%区间1.67%—2.61%）；压力回归平均节省3.84%。两阶段5530次正式运行均通过清除与审计，仍存在个别退化，不能保证每局更快。
+
+[使用入口与最终方案](output/融合优化实验/README.md) · [完整科研借鉴与第一阶段过程](output/融合优化实验/用户思路004_融合优化与科研借鉴.md) · [第二阶段修正、最终数据与可视化](output/融合优化实验/第二阶段_数量上界规则验证.md)。新增入口复用本地引擎；下方原官方演练入口保留原算法，本轮没有运行官方测试。
+
 ## 本项目 Windows 运行入口
+
+换电脑运行融合版时，请先安装 Python 并在仓库根目录创建环境（`.venv` 不随 Git 上传）：
+
+```powershell
+python -m venv .venv
+.venv/Scripts/python.exe -m pip install -r requirements-b3-fusion.txt
+.venv/Scripts/python.exe -X utf8 run_b3_fusion.py --check
+.venv/Scripts/python.exe -X utf8 run_b3_fusion.py --seed 42
+```
+
+本次上传在 Windows / Python 3.14.6 下验证；macOS 适配留待后续修改。
 
 连续自动跑官方演练：双击根目录 `自动批量官方演练.cmd`，可选第三问 A/B 各3局、43种策略各1局或第四问3局。只需提前登录模拟器，脚本自动开始下一局并核对结果，见 [批量演练说明](official_batch/README.md)。
 

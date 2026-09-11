@@ -1,0 +1,241 @@
+{
+  "source": "same existing synthetic engine; not new official tests",
+  "config": {
+    "policy": "adaptive",
+    "local": "lookahead",
+    "lateral": 30.0,
+    "opportunistic_area": 2400000.0,
+    "improve_route": true,
+    "rho": 1125.0,
+    "rotation": 0.0,
+    "sector_pruning": true,
+    "flexible_stations": true,
+    "auto_rotation": true,
+    "share_measurements": true,
+    "use_negative_information": true
+  },
+  "complete": true,
+  "stop_reason": "count_upper_bound",
+  "cleared_count": 16,
+  "cleared_channels": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20
+  ],
+  "virtual_time_s": 3525.763211,
+  "average_time_s": 220.3602006875,
+  "program_time_s": 1.1260744000028353,
+  "move_m": 14553.816055394354,
+  "measure_count": 92,
+  "switch_count": 75,
+  "clear_count": 16,
+  "failed_clears": 0,
+  "remaining_area_m2": 0.0,
+  "actions": 110,
+  "scan_count": 5,
+  "group_mode": "pool",
+  "points_per_group": 3,
+  "rho_m": 1125.907293273231,
+  "group_scans": [
+    0,
+    0
+  ],
+  "group_measures": [
+    0,
+    0
+  ],
+  "group_switches": 0,
+  "phase_move_m": {
+    "scan": 2304.4028835356953,
+    "localize": 12249.41317185866,
+    "share": 0.0
+  },
+  "a_discovered_count": 0,
+  "discovery_group": {
+    "2": null,
+    "8": null,
+    "10": null,
+    "13": null,
+    "14": null,
+    "15": null,
+    "18": null,
+    "19": null,
+    "4": null,
+    "5": null,
+    "7": null,
+    "16": null,
+    "20": null,
+    "12": null,
+    "1": null,
+    "9": null
+  },
+  "empty_channels": [],
+  "negative_overlay_fallbacks": 0,
+  "visits": [
+    {
+      "index": null,
+      "group": null,
+      "channels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "point": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": null,
+      "group": null,
+      "channels": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        16,
+        17,
+        20
+      ],
+      "point": [
+        1107.2778432445607,
+        195.16805394578174
+      ]
+    },
+    {
+      "index": null,
+      "group": null,
+      "channels": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        12,
+        17,
+        20
+      ],
+      "point": [
+        776.0421509320009,
+        -924.8510213777504
+      ]
+    },
+    {
+      "index": null,
+      "group": null,
+      "channels": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        12,
+        17
+      ],
+      "point": [
+        -388.66101619991935,
+        -1021.436118195693
+      ]
+    },
+    {
+      "index": null,
+      "group": null,
+      "channels": [
+        1,
+        3,
+        6,
+        9,
+        11,
+        17
+      ],
+      "point": [
+        -1107.1454875919512,
+        -195.07264088724543
+      ]
+    }
+  ],
+  "rr_history": {},
+  "fusion_variant": "all",
+  "fusion_options": {
+    "region": true,
+    "route": true,
+    "step": true
+  },
+  "planning": {
+    "region_accepts": 155,
+    "region_rejects": 163,
+    "static_saving_m": 568.3532945938496,
+    "plans": 51
+  },
+  "certified_scans": 4,
+  "max_local_steps": 4,
+  "count_bound_eliminated": [
+    3,
+    6,
+    11,
+    17
+  ],
+  "count_bound_enabled": true,
+  "latency_weight": 0.25,
+  "latency_guard_used": 1,
+  "release_variant": "guarded_all",
+  "problem": 3,
+  "seed": 104000,
+  "layout": "uniform",
+  "error_model": "zero",
+  "variant": "guarded_all",
+  "parameters": null,
+  "stress": null,
+  "cleared_fraction": 1.0,
+  "total_targets": 16,
+  "cost_seconds": {
+    "move": 2910.763211,
+    "switch": 75.0,
+    "measure": 460.0,
+    "optical": 48.0,
+    "laser": 32.0
+  },
+  "max_inclusion_violation_m": 0.0,
+  "inclusion_checks": 54,
+  "rounded_time_accounting_error_s": 0.0,
+  "time_accounting_error_s": 7.887092579039745e-08,
+  "evaluator_agrees": true,
+  "action_trace_sha256": "eb14bf8f02586692724b7e3b587208c36c083f57cc44fddf3d9dfa02b1e45bbd",
+  "max_negative_miss_m": 0.0,
+  "negative_checks": 17
+}
