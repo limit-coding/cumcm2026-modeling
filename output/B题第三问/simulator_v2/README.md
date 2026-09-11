@@ -1,12 +1,14 @@
 # 第三问自建模拟器 v2
 
+2026-09-11 已完成 Windows 原生验证：60 项测试通过，1 项 Unix 专用测试跳过，并修复 Windows 任务锁恢复的进程检查。根目录新增第三、第四问自建与官方演练双击入口，详见 [Windows一键运行说明](../../../Windows一键运行说明.md)。第四问自建入口使用已有定向接收扩展。以下性能数据保留原 Mac/Linux 测试背景。
+
 v2 在 v1 的物理规则和基线上增加多进程批量调度、断点续跑、跨主机静态分片和可选 CUDA 候选点筛选。v1 目录与压缩包独立保留。所有场景和成绩均为自建合成实验；不能据此推断官方测试成绩。
 
 **完整仿真仍在 CPU 上运行。** 多进程同时运行独立场景、策略和种子，不改变单局动作顺序，也不会降低模型中的虚拟移动、测量、清除时间。CUDA 模块供后续粒子/网格定位策略使用，现有基线不调用它。7 张显卡的筛选测试不是完整仿真的 7 卡加速成绩。
 
 ## 开始运行
 
-CPU 部分仅需 Python 3.10+，没有第三方依赖，Mac 和 Linux 已实测。Windows 提供启动入口，尚未原生实测。以下命令都在本目录执行，已有输出目录默认拒绝覆盖。
+CPU 基线部分仅需 Python 3.10+，没有第三方依赖，Mac、Linux 和 Windows 已实测。根目录优化算法入口另需 NumPy、SciPy 和 Shapely。以下命令都在本目录执行，已有输出目录默认拒绝覆盖。
 
 ```bash
 python3 run_demo.py
@@ -81,4 +83,4 @@ python3 -m unittest discover -s tests -v
 
 HTTP 单局接口保持 v1 行为：终端 A 运行 `python3 -m jammer_sim serve --seed 42 --port 2027 --out runs/server`，终端 B 运行 `python3 -m jammer_sim remote --url http://127.0.0.1:2027 --robot-id local-robot --out runs/client`。多进程调度仅作用于独立的本地合成场景，未对单个官方会话并发发送动作。
 
-[规则对照](RULES.md) 与 [基线数学依据](BASELINE.md) 沿用 v1；[验证与实测](VALIDATION.md) 记录 v2 的测试证据。官方程序联调与 4090 实测尚未进行。
+[规则对照](RULES.md) 与 [基线数学依据](BASELINE.md) 沿用 v1；[验证与实测](VALIDATION.md) 记录 v2 的测试证据。根目录第三、第四问优化策略已完成官方演练联调；v2 自带旧基线没有据此取得官方成绩。本机 CUDA/4090 实测尚未进行。

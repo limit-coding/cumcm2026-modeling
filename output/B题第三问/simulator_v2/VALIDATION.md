@@ -1,5 +1,15 @@
 # v2 验证记录（2026-09-11）
 
+## Windows 补充验证
+
+Windows 原生 Python 3.13.1 上运行完整测试：共 61 项，60 项通过，1 项 Unix 专用 SIGTERM 测试跳过。新增真实子进程回归用例，确认恢复任务锁时不会终止仍运行的锁持有者，并允许恢复已结束进程的锁。
+
+原 `os.kill(pid, 0)` 在 Windows 上不适合用于存活探测，现改用 `OpenProcess(SYNCHRONIZE)` 和零超时 `WaitForSingleObject`，并关闭进程句柄；无法确认进程已退出时保留锁。依据：[Python os.kill](https://docs.python.org/3.13/library/os.html#os.kill)、[Microsoft OpenProcess](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-openprocess)、[Microsoft WaitForSingleObject](https://learn.microsoft.com/en-us/windows/win32/api/synchapi/nf-synchapi-waitforsingleobject)。
+
+根目录启动脚本将同一优化策略接入 v2 HTTP 服务：第三问 seed42 清除 15/15，虚拟总耗时 2815.117057 秒；第四问 seed42/mixed 清除 15/15（定向 7 个），虚拟总耗时 5458.599739 秒。两局公开日志和真值计账一致，均确认正常退出。第四问使用已有 `server3090/code/validate_server4.py` 的定向接收层。Windows 自建演示、优化入口、锁恢复和回放展示均完成检查；CUDA 未测。
+
+回放生成器新增问题编号和定向覆盖角绘制，第三问默认行为保留。旧 Mac/Linux 结果是当时源码的历史记录；源码指纹改变后，旧批量检查点应保留，使用新输出目录开启新的实验，不混用版本恢复。
+
 ## 完成检查
 
 - Mac Python 3.12.5：60 项单元/集成测试通过，1.964 秒。
@@ -60,4 +70,4 @@ Mac 较早一次源码快照测得 1/4 进程为 6.791/2.604 秒（2.61 倍）�
 
 压缩包含最终源码、全部 60 项测试、文档、单局完整回放及 `validation/` 性能/测试摘要。为控制体积，不重复装入数万份批量检查点和 CUDA 编译缓存。Mac 完整记录在本地 `runs/benchmark_mac_final/`；Linux 完整记录在远端 `runs/benchmark_linux_atomic/`。远程位置与运行命令见 REMOTE.md。
 
-Windows 原生、官方后端兼容性及 4090 尚未实测。默认日志上限和有限进程数可控制常规开销，不提供恶意策略隔离或进程内存硬上限；断点恢复不意味着能保证任何硬件故障下均不丢数据。所有测试场景与成绩为自建合成数据。
+上文 Mac/Linux 历史验证当时未覆盖 Windows；后续 Windows 与优化策略官方演练状态见本页新增段落和根目录运行说明，4090 仍未实测。默认日志上限和有限进程数可控制常规开销，不提供恶意策略隔离或进程内存硬上限；断点恢复不意味着能保证任何硬件故障下均不丢数据。本页模拟器测试场景与成绩为自建合成数据。

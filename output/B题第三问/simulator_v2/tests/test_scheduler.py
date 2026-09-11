@@ -26,6 +26,22 @@ class SchedulerTests(unittest.TestCase):
     def tearDown(self):
         self.temp.cleanup()
 
+    def test_recovery_does_not_terminate_live_lock_owner(self):
+        process = subprocess.Popen([sys.executable, "-c", "import sys; sys.stdin.read()"],
+                                   stdin=subprocess.PIPE)
+        path = self.root / ".scheduler.lock"
+        try:
+            atomic_json(path, dict(pid=process.pid, host=socket.gethostname(), token="live"))
+            with self.assertRaisesRegex(ValueError, "still alive"):
+                with RunLock(self.root, recover=True):
+                    self.fail("acquired a live process's lock")
+            self.assertIsNone(process.poll())
+            self.assertEqual(read_json(path)["token"], "live")
+        finally:
+            process.communicate(timeout=10)
+        with RunLock(self.root, recover=True):
+            self.assertEqual(read_json(path)["pid"], os.getpid())
+
     def test_worker_selection_and_validation(self):
         self.assertTrue(1 <= worker_count("auto") <= 4)
         self.assertGreaterEqual(worker_count("all"), 1)

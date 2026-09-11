@@ -4,6 +4,8 @@
 
 ## 目录
 
+Windows 双击运行与安装说明见 [Windows一键运行说明.md](Windows一键运行说明.md)。根目录四个 `启动*.cmd` 分别运行第三、第四问官方演练和自建 v2；官方入口共用 `run_b3_practice.py`，自建入口共用 `run_b3_local.py`，第四问小入口负责选择对应模块。
+
 - `CUMCM2026Problems/`：赛题及原始附件。
 - `output/B题第一问/`、`output/B题第二问/`：各问代码、结果及报告。
 - `output/B题第三问/`：第三问算法和 `simulator/`、`simulator_v2/` Python 模拟器。

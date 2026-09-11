@@ -3,12 +3,17 @@ import json
 from pathlib import Path
 
 
-def write_report(path, scenario, actions, summary):
-    data = json.dumps(dict(scenario=scenario.to_dict(), actions=actions, summary=summary),
+def write_report(path, scenario, actions, summary, *, problem=3, directions=None):
+    if problem not in (3, 4):
+        raise ValueError('problem must be 3 or 4')
+    scenario_data = scenario.to_dict()
+    if directions is not None:
+        scenario_data['directions_rad'] = directions
+    data = json.dumps(dict(scenario=scenario_data, actions=actions, summary=summary),
                       ensure_ascii=False, allow_nan=False).replace("<", "\\u003c")
     html = '''<!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>第三问自建模拟器 · 运行回放</title>
+<title>__LABEL__自建模拟器 · 运行回放</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101b29;color:#eaf1f9;font:15px system-ui,-apple-system,sans-serif}
 main{max-width:1240px;margin:auto;padding:30px}h1{font-size:26px;margin:8px 0 12px}p{color:#a9bfd0;line-height:1.65}
@@ -19,8 +24,8 @@ input[type=range]{width:100%;accent-color:#60d9bb}button{border:0;border-radius:
 label{display:inline-block;margin:10px 14px 8px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.7;color:#c7dbea}
 .legend{font-size:13px;color:#a9bfd0}table{width:100%;border-collapse:collapse}td{padding:8px 0;border-bottom:1px solid #344353}td:last-child{text-align:right}
 @media(max-width:800px){main{padding:16px}.layout{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}}
-</style><main><div class="tag">SYNTHETIC Q3 SIMULATOR / 离线评估</div>
-<h1>第三问自建模拟器 · 运行回放</h1>
+</style><main><div class="tag">SYNTHETIC Q__NUMBER__ SIMULATOR / 离线评估</div>
+<h1>__LABEL__自建模拟器 · 运行回放</h1>
 <p>场景与误差由本地模型生成。真实坐标只用于评估，搜索策略只接收四个公开接口的响应。本页结果不是官方演练或正式测试结果。</p>
 <div class="metrics" id="metrics"></div><div class="layout"><section class="panel">
 <canvas id="map" width="1000" height="1000"></canvas>
@@ -50,7 +55,10 @@ function draw(){let i=Number($('step').value),a=A[i];ctx.clearRect(0,0,1000,1000
  ctx.setLineDash([9,8]);ctx.lineWidth=2;circle(0,0,1800,'#7890a6');ctx.setLineDash([]);
  const cleared=new Set(A.slice(0,i+1).filter(e=>e.response.clear_result==='success').map(e=>e.request.channel));
  if($('truth').checked){for(const t of D.scenario.targets){const color=cleared.has(t.channel)?'#60d9bb':'#ffb46a';
- if($('signal').checked&&a&&a.request.channel===t.channel&&!cleared.has(t.channel)){ctx.globalAlpha=.12;circle(t.x,t.y,t.radius,color,true);ctx.globalAlpha=1}
+ if($('signal').checked&&a&&a.request.channel===t.channel&&!cleared.has(t.channel)){ctx.globalAlpha=.12;
+ const beam=D.scenario.directions_rad?.[t.channel];
+ if(beam==null){circle(t.x,t.y,t.radius,color,true)}else{const p=P(t.x,t.y);ctx.beginPath();ctx.moveTo(...p);ctx.arc(...p,t.radius*scale,-beam-Math.PI/2,-beam+Math.PI/2);ctx.closePath();ctx.fillStyle=color;ctx.fill()}
+ ctx.globalAlpha=1}
  circle(t.x,t.y,30,color,true);const p=P(t.x,t.y);ctx.fillStyle=color;ctx.font='20px system-ui';ctx.fillText(t.channel,p[0]+10,p[1]-10)}}
  ctx.strokeStyle='#60d9bb';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(...P(0,0));for(const e of A.slice(0,i+1)){ctx.lineTo(...P(...e.to_position))}ctx.stroke();
  if(a){circle(...a.to_position,28,'#ffffff',true);if(a.response.measure_result==='direction'){let t=a.response.svd_deg*Math.PI/180;ctx.strokeStyle='#92b6ff';ctx.setLineDash([8,5]);ctx.beginPath();ctx.moveTo(...P(...a.to_position));ctx.lineTo(...P(a.to_position[0]+1500*Math.cos(t),a.to_position[1]+1500*Math.sin(t)));ctx.stroke();ctx.setLineDash([])}
@@ -61,4 +69,5 @@ $('step').oninput=draw;$('truth').onchange=draw;$('signal').onchange=draw;
 $('play').onclick=()=>{if(timer){clearInterval(timer);timer=null;$('play').textContent='播放'}else{if(+$('step').value>=A.length-1)$('step').value=0;timer=setInterval(()=>{if(+$('step').value>=A.length-1){clearInterval(timer);timer=null;$('play').textContent='播放';return}$('step').value=+$('step').value+1;draw()},100);$('play').textContent='暂停'}};
 $('step').value=Math.max(0,A.length-1);draw();
 </script></html>'''
+    html = html.replace('__LABEL__', '第三问' if problem == 3 else '第四问').replace('__NUMBER__', str(problem))
     Path(path).write_text(html.replace("__DATA__", data), encoding="utf-8")

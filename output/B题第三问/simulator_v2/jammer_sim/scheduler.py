@@ -73,6 +73,48 @@ def worker_count(value):
     return n
 
 
+def pid_alive(pid):
+    """Probe a lock owner without signalling it (os.kill(pid, 0) kills on Windows)."""
+    if type(pid) is not int or pid <= 0:
+        raise ValueError("invalid lock owner PID")
+    if os.name != "nt":
+        try:
+            os.kill(pid, 0)
+        except ProcessLookupError:
+            return False
+        except PermissionError:
+            return True
+        return True
+    import ctypes
+    from ctypes import wintypes
+    if pid > 0xFFFFFFFF:
+        raise ValueError("invalid Windows lock owner PID")
+    kernel = ctypes.WinDLL("kernel32", use_last_error=True)
+    kernel.OpenProcess.argtypes = [wintypes.DWORD, wintypes.BOOL, wintypes.DWORD]
+    kernel.OpenProcess.restype = wintypes.HANDLE
+    kernel.WaitForSingleObject.argtypes = [wintypes.HANDLE, wintypes.DWORD]
+    kernel.WaitForSingleObject.restype = wintypes.DWORD
+    kernel.CloseHandle.argtypes = [wintypes.HANDLE]
+    kernel.CloseHandle.restype = wintypes.BOOL
+    handle = kernel.OpenProcess(0x00100000, False, pid)  # SYNCHRONIZE only
+    if not handle:
+        error = ctypes.get_last_error()
+        if error == 87:  # ERROR_INVALID_PARAMETER: no such PID
+            return False
+        if error == 5:  # Access denied is not evidence of a dead owner.
+            return True
+        raise ctypes.WinError(error)
+    try:
+        status = kernel.WaitForSingleObject(handle, 0)
+        if status == 0:  # Process handle is signalled after termination.
+            return False
+        if status == 258:  # WAIT_TIMEOUT: still running.
+            return True
+        raise ctypes.WinError(ctypes.get_last_error())
+    finally:
+        kernel.CloseHandle(handle)
+
+
 class RunLock:
     def __init__(self, out, recover=False):
         self.path = Path(out) / ".scheduler.lock"
@@ -84,12 +126,9 @@ class RunLock:
             owner = read_json(self.path)
             if owner["host"] != socket.gethostname():
                 raise ValueError("lock belongs to another host; verify its scheduler has stopped before moving its lock")
-            try:
-                os.kill(owner["pid"], 0)
-            except ProcessLookupError:
-                self.path.unlink()
-            else:
+            if pid_alive(owner["pid"]):
                 raise ValueError("scheduler lock owner is still alive")
+            self.path.unlink()
         try:
             with self.path.open("x", encoding="utf-8") as stream:
                 json.dump(dict(token=self.token, host=socket.gethostname(), pid=os.getpid()), stream)
