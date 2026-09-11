@@ -1,0 +1,222 @@
+[
+  {
+    "name": "full_a2400",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 60.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true
+    },
+    "cases": 48,
+    "success_rate": 1.0,
+    "mean_s": 254.6301806019428,
+    "p90_s": 329.64046201818184
+  },
+  {
+    "name": "full_a4000",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 60.0,
+      "opportunistic_area": 4000000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true
+    },
+    "cases": 48,
+    "success_rate": 1.0,
+    "mean_s": 254.6301806019428,
+    "p90_s": 329.64046201818184
+  },
+  {
+    "name": "full_a1600",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 60.0,
+      "opportunistic_area": 1600000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true
+    },
+    "cases": 48,
+    "success_rate": 1.0,
+    "mean_s": 255.09396999437922,
+    "p90_s": 329.64046201818184
+  },
+  {
+    "name": "full_a800",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 60.0,
+      "opportunistic_area": 800000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true
+    },
+    "cases": 48,
+    "success_rate": 1.0,
+    "mean_s": 257.1319065244193,
+    "p90_s": 336.78429012090913
+  },
+  {
+    "name": "share_only",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 60.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": false,
+      "flexible_stations": false,
+      "auto_rotation": false,
+      "share_measurements": true
+    },
+    "cases": 48,
+    "success_rate": 1.0,
+    "mean_s": 258.98521057737844,
+    "p90_s": 330.72825786363643
+  },
+  {
+    "name": "full_center",
+    "config": {
+      "policy": "adaptive",
+      "local": "center",
+      "lateral": 60.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true
+    },
+    "cases": 48,
+    "success_rate": 1.0,
+    "mean_s": 262.55287330639163,
+    "p90_s": 342.29593734272726
+  },
+  {
+    "name": "rotation_only",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 60.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": false,
+      "flexible_stations": false,
+      "auto_rotation": true,
+      "share_measurements": false
+    },
+    "cases": 48,
+    "success_rate": 1.0,
+    "mean_s": 298.8831770542146,
+    "p90_s": 355.1941869909091
+  },
+  {
+    "name": "flexible",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 60.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": false,
+      "share_measurements": false
+    },
+    "cases": 48,
+    "success_rate": 1.0,
+    "mean_s": 299.95103500791635,
+    "p90_s": 350.34917684454547
+  },
+  {
+    "name": "fixed_selected",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 60.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": false,
+      "flexible_stations": false,
+      "auto_rotation": false,
+      "share_measurements": false
+    },
+    "cases": 48,
+    "success_rate": 1.0,
+    "mean_s": 302.64087933856143,
+    "p90_s": 353.00433415454546
+  },
+  {
+    "name": "sector_only",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 60.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": false,
+      "auto_rotation": false,
+      "share_measurements": false
+    },
+    "cases": 48,
+    "success_rate": 1.0,
+    "mean_s": 302.64087933856143,
+    "p90_s": 353.00433415454546
+  },
+  {
+    "name": "baseline",
+    "config": {
+      "policy": "baseline",
+      "local": "center",
+      "lateral": 60.0,
+      "opportunistic_area": 800000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": false,
+      "flexible_stations": false,
+      "auto_rotation": false,
+      "share_measurements": false
+    },
+    "cases": 48,
+    "success_rate": 1.0,
+    "mean_s": 375.647272726151,
+    "p90_s": 444.5887287454546
+  }
+]

@@ -1,0 +1,6991 @@
+{
+  "source": "synthetic_not_official",
+  "summary": {
+    "selected": {
+      "cases": 400,
+      "targets": 5040,
+      "cleared": 5040,
+      "mean_average_s": 482.57321190287587,
+      "wall_s": 53.66349430498667,
+      "workers": 4,
+      "max_inclusion_violation_m": 0.0,
+      "max_accounting_error_s": 7.384387572528794e-06,
+      "fingerprint": "0c26aa904f8f959c91ee8e20acb900c3e6fe90c7674f7951b5e91b2e7832f6a5"
+    },
+    "ring_baseline": {
+      "cases": 400,
+      "targets": 5040,
+      "cleared": 5040,
+      "mean_average_s": 633.7426983245458,
+      "wall_s": 33.95125480601564,
+      "workers": 4,
+      "max_inclusion_violation_m": 0.0,
+      "max_accounting_error_s": 9.44027578952955e-06,
+      "fingerprint": "f6db5c5834817fdd6cebdc5c3f041cf7c5a25e220f64a1d55020b2ed282b9f25"
+    },
+    "mesh_baseline": {
+      "cases": 400,
+      "targets": 5040,
+      "cleared": 5040,
+      "mean_average_s": 805.808575424553,
+      "wall_s": 25.940897925989702,
+      "workers": 4,
+      "max_inclusion_violation_m": 0.0,
+      "max_accounting_error_s": 6.272510290727951e-06,
+      "fingerprint": "cdbbfd06393f5d19c486da2ef8b8a970798826b036ad25f6fd5998d9555a14c9"
+    },
+    "fresh": {
+      "cases": 400,
+      "targets": 5180,
+      "cleared": 5180,
+      "mean_average_s": 462.483992101824,
+      "wall_s": 54.98514472693205,
+      "workers": 4,
+      "max_inclusion_violation_m": 0.0,
+      "max_accounting_error_s": 7.083365744620096e-06,
+      "fingerprint": "2211953f77bccb0c6459b40c7ab089d686451613e4dc464df838b8249abc4071"
+    },
+    "stress": {
+      "cases": 50,
+      "targets": 650,
+      "cleared": 650,
+      "mean_average_s": 556.50178955725,
+      "wall_s": 6.889095619088039,
+      "workers": 4,
+      "max_inclusion_violation_m": 0.0,
+      "max_accounting_error_s": 1.8014447960013058e-05,
+      "fingerprint": "43d16dc4c7622d087ee1bcf195447fabb3cc2d5e1faf3b168109315bb800fad9"
+    }
+  },
+  "comparison": {
+    "selected": {
+      "exact_time_cases": 56,
+      "changed_cases": 344,
+      "max_abs_delta_s": 640.6240470000002,
+      "by_error": {
+        "zero": 67,
+        "constant_positive": 68,
+        "constant_negative": 67,
+        "hashed": 80,
+        "smooth": 62
+      },
+      "changed": [
+        {
+          "seed": 200,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -7.624501999999666
+        },
+        {
+          "seed": 200,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 1.0219880000004196
+        },
+        {
+          "seed": 200,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 82.17522199999985
+        },
+        {
+          "seed": 200,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 16.14087599999948
+        },
+        {
+          "seed": 200,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 2.021523000000343
+        },
+        {
+          "seed": 200,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -10.061744999999974
+        },
+        {
+          "seed": 200,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 0.88456799999949
+        },
+        {
+          "seed": 200,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 33.05174799999986
+        },
+        {
+          "seed": 200,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -2.959310999999616
+        },
+        {
+          "seed": 200,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -149.94448100000045
+        },
+        {
+          "seed": 200,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 4.867570999999771
+        },
+        {
+          "seed": 200,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -4.291369999999915
+        },
+        {
+          "seed": 200,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -93.8654749999996
+        },
+        {
+          "seed": 200,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 15.567668000000594
+        },
+        {
+          "seed": 200,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -0.3151930000003631
+        },
+        {
+          "seed": 200,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -28.861581000000115
+        },
+        {
+          "seed": 200,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -13.587733999999728
+        },
+        {
+          "seed": 200,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -21.492451000000074
+        },
+        {
+          "seed": 200,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -0.5782680000002074
+        },
+        {
+          "seed": 201,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -0.20928900000035355
+        },
+        {
+          "seed": 201,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 1.3422440000003917
+        },
+        {
+          "seed": 201,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -41.353831000000355
+        },
+        {
+          "seed": 201,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 62.72882200000004
+        },
+        {
+          "seed": 201,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -0.2105889999993451
+        },
+        {
+          "seed": 201,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -10.376217999999426
+        },
+        {
+          "seed": 201,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 11.413279999999759
+        },
+        {
+          "seed": 201,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -96.31989599999997
+        },
+        {
+          "seed": 201,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 8.081552999999985
+        },
+        {
+          "seed": 201,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -62.020282999999836
+        },
+        {
+          "seed": 201,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -71.94354599999951
+        },
+        {
+          "seed": 201,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 114.86951500000032
+        },
+        {
+          "seed": 201,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 54.02088399999957
+        },
+        {
+          "seed": 201,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 358.66251400000056
+        },
+        {
+          "seed": 201,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 0.8547499999995125
+        },
+        {
+          "seed": 201,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 23.10707199999979
+        },
+        {
+          "seed": 201,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -1.148203000000649
+        },
+        {
+          "seed": 201,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -10.029555000000073
+        },
+        {
+          "seed": 201,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -2.7026139999998122
+        },
+        {
+          "seed": 202,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 39.101982999999564
+        },
+        {
+          "seed": 202,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 49.372701000000234
+        },
+        {
+          "seed": 202,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 5.862062000000151
+        },
+        {
+          "seed": 202,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 0.6801120000000083
+        },
+        {
+          "seed": 202,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -38.155289999999695
+        },
+        {
+          "seed": 202,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -7.673579999999674
+        },
+        {
+          "seed": 202,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -485.9904740000002
+        },
+        {
+          "seed": 202,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -2.7744080000002214
+        },
+        {
+          "seed": 202,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 111.61568799999998
+        },
+        {
+          "seed": 202,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 28.717775999999958
+        },
+        {
+          "seed": 202,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 34.53759500000001
+        },
+        {
+          "seed": 202,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 0.3646470000003319
+        },
+        {
+          "seed": 202,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 37.23842699999932
+        },
+        {
+          "seed": 202,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -33.16844200000014
+        },
+        {
+          "seed": 202,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -16.078298999999788
+        },
+        {
+          "seed": 202,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 0.7856289999999717
+        },
+        {
+          "seed": 203,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -105.06919099999959
+        },
+        {
+          "seed": 203,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -2.1872749999993175
+        },
+        {
+          "seed": 203,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -0.7684660000004442
+        },
+        {
+          "seed": 203,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 6.659011000000646
+        },
+        {
+          "seed": 203,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 14.077736999999615
+        },
+        {
+          "seed": 203,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -23.484674999999697
+        },
+        {
+          "seed": 203,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 1.7800059999999576
+        },
+        {
+          "seed": 203,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 7.923444000000018
+        },
+        {
+          "seed": 203,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -0.09505200000057812
+        },
+        {
+          "seed": 203,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 8.343985999999859
+        },
+        {
+          "seed": 203,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 31.96792800000003
+        },
+        {
+          "seed": 203,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 1.536130000000412
+        },
+        {
+          "seed": 204,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 1.6783109999996668
+        },
+        {
+          "seed": 204,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -0.1492840000000797
+        },
+        {
+          "seed": 204,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 82.45025100000021
+        },
+        {
+          "seed": 204,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -37.71309999999994
+        },
+        {
+          "seed": 204,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -6.446956000000682
+        },
+        {
+          "seed": 204,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -8.120586000000003
+        },
+        {
+          "seed": 204,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -59.02561799999967
+        },
+        {
+          "seed": 204,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 4.3702940000002855
+        },
+        {
+          "seed": 204,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -121.83292100000017
+        },
+        {
+          "seed": 204,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -15.006161000000247
+        },
+        {
+          "seed": 204,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -15.37723399999959
+        },
+        {
+          "seed": 204,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -24.410949000000073
+        },
+        {
+          "seed": 204,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 72.0783820000006
+        },
+        {
+          "seed": 204,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -52.63111300000037
+        },
+        {
+          "seed": 204,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 1.913727000000108
+        },
+        {
+          "seed": 204,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -27.548514999999497
+        },
+        {
+          "seed": 204,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -55.600460999999996
+        },
+        {
+          "seed": 204,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 53.48553600000014
+        },
+        {
+          "seed": 204,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 69.10215199999948
+        },
+        {
+          "seed": 204,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 72.6551100000006
+        },
+        {
+          "seed": 205,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 10.178830999999263
+        },
+        {
+          "seed": 205,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 32.17701299999953
+        },
+        {
+          "seed": 205,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -2.677426000000196
+        },
+        {
+          "seed": 205,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 24.261798999999883
+        },
+        {
+          "seed": 205,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -10.682479000000058
+        },
+        {
+          "seed": 205,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 13.980520999999499
+        },
+        {
+          "seed": 205,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -4.0311579999997775
+        },
+        {
+          "seed": 205,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -14.63772600000084
+        },
+        {
+          "seed": 205,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -26.394914999998946
+        },
+        {
+          "seed": 205,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -2.839629000000059
+        },
+        {
+          "seed": 205,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -3.120765000000574
+        },
+        {
+          "seed": 205,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -10.973503000000164
+        },
+        {
+          "seed": 205,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 615.1044769999999
+        },
+        {
+          "seed": 205,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -206.02275499999996
+        },
+        {
+          "seed": 205,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 17.001650000000154
+        },
+        {
+          "seed": 205,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -53.022711999999956
+        },
+        {
+          "seed": 205,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -20.752880000000005
+        },
+        {
+          "seed": 205,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 14.240015000000312
+        },
+        {
+          "seed": 205,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 9.573319999999512
+        },
+        {
+          "seed": 206,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 5.935356999999385
+        },
+        {
+          "seed": 206,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 16.335661999999502
+        },
+        {
+          "seed": 206,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 10.680065999999897
+        },
+        {
+          "seed": 206,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 42.12687499999993
+        },
+        {
+          "seed": 206,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 82.65965400000005
+        },
+        {
+          "seed": 206,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -6.544380000000274
+        },
+        {
+          "seed": 206,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 1.4203950000000987
+        },
+        {
+          "seed": 206,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -27.11348799999996
+        },
+        {
+          "seed": 206,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 30.938406000000214
+        },
+        {
+          "seed": 206,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 0.8957390000005034
+        },
+        {
+          "seed": 206,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 0.08894800000052783
+        },
+        {
+          "seed": 206,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -0.06470699999954377
+        },
+        {
+          "seed": 206,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -0.004237000000102853
+        },
+        {
+          "seed": 206,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -55.29758899999979
+        },
+        {
+          "seed": 206,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 25.940362999999707
+        },
+        {
+          "seed": 206,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -51.30745999999999
+        },
+        {
+          "seed": 207,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -0.05364900000040507
+        },
+        {
+          "seed": 207,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -9.28328799999963
+        },
+        {
+          "seed": 207,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 9.273197000000437
+        },
+        {
+          "seed": 207,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -201.36105399999997
+        },
+        {
+          "seed": 207,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 12.553874999999607
+        },
+        {
+          "seed": 207,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -27.186650000000554
+        },
+        {
+          "seed": 207,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -50.84978599999977
+        },
+        {
+          "seed": 207,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -3.0143129999996745
+        },
+        {
+          "seed": 207,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 16.59558399999969
+        },
+        {
+          "seed": 207,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 23.790412999999717
+        },
+        {
+          "seed": 207,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 0.3964669999995749
+        },
+        {
+          "seed": 207,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -0.2350849999993443
+        },
+        {
+          "seed": 207,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 69.09183200000007
+        },
+        {
+          "seed": 207,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -36.48324100000082
+        },
+        {
+          "seed": 207,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 65.00138200000038
+        },
+        {
+          "seed": 207,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -5.108048000000053
+        },
+        {
+          "seed": 208,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 15.091800000000148
+        },
+        {
+          "seed": 208,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -182.6113950000008
+        },
+        {
+          "seed": 208,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 43.95346700000027
+        },
+        {
+          "seed": 208,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -11.565518999999767
+        },
+        {
+          "seed": 208,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 21.987723000000187
+        },
+        {
+          "seed": 208,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -0.23291600000084145
+        },
+        {
+          "seed": 208,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 2.308183999999528
+        },
+        {
+          "seed": 208,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 98.17922199999975
+        },
+        {
+          "seed": 208,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -16.6891229999992
+        },
+        {
+          "seed": 208,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 8.936159000000771
+        },
+        {
+          "seed": 208,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -6.2051269999992655
+        },
+        {
+          "seed": 208,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -6.225903000000471
+        },
+        {
+          "seed": 208,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 3.7567559999997684
+        },
+        {
+          "seed": 208,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 12.645853999999417
+        },
+        {
+          "seed": 208,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -6.815126999999848
+        },
+        {
+          "seed": 208,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 7.258299000000079
+        },
+        {
+          "seed": 208,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -4.7844700000005105
+        },
+        {
+          "seed": 208,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 89.68883000000005
+        },
+        {
+          "seed": 209,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -1.4185600000000704
+        },
+        {
+          "seed": 209,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 188.34735799999999
+        },
+        {
+          "seed": 209,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -43.398621000000276
+        },
+        {
+          "seed": 209,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 384.78907900000013
+        },
+        {
+          "seed": 209,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -90.05375800000002
+        },
+        {
+          "seed": 209,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 0.8263349999997445
+        },
+        {
+          "seed": 209,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -14.62291499999992
+        },
+        {
+          "seed": 209,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 12.231808999999885
+        },
+        {
+          "seed": 209,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 4.842921999999817
+        },
+        {
+          "seed": 209,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -2.446862000000692
+        },
+        {
+          "seed": 209,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -0.12100399999962974
+        },
+        {
+          "seed": 209,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -42.04079300000012
+        },
+        {
+          "seed": 209,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 12.728707000000213
+        },
+        {
+          "seed": 209,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 4.016421000000264
+        },
+        {
+          "seed": 209,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 216.7867640000004
+        },
+        {
+          "seed": 209,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 180.92592199999945
+        },
+        {
+          "seed": 209,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 183.1166720000001
+        },
+        {
+          "seed": 209,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 86.05618499999946
+        },
+        {
+          "seed": 209,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -342.19043000000056
+        },
+        {
+          "seed": 210,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -0.35879000000022643
+        },
+        {
+          "seed": 210,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -85.60350899999958
+        },
+        {
+          "seed": 210,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 8.758244000000559
+        },
+        {
+          "seed": 210,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -117.1096579999994
+        },
+        {
+          "seed": 210,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 42.704076999999415
+        },
+        {
+          "seed": 210,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -1.3245770000003176
+        },
+        {
+          "seed": 210,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 16.87147399999958
+        },
+        {
+          "seed": 210,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -9.481877000000168
+        },
+        {
+          "seed": 210,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -42.945958999999675
+        },
+        {
+          "seed": 210,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 26.655611000000135
+        },
+        {
+          "seed": 210,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 1.5095119999996314
+        },
+        {
+          "seed": 210,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -124.72705299999961
+        },
+        {
+          "seed": 210,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 21.450009000000136
+        },
+        {
+          "seed": 210,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -0.6415710000001127
+        },
+        {
+          "seed": 210,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 6.891142999999829
+        },
+        {
+          "seed": 210,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 20.51956599999994
+        },
+        {
+          "seed": 211,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 11.358455000000504
+        },
+        {
+          "seed": 211,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 15.565974000000097
+        },
+        {
+          "seed": 211,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 15.567001000000346
+        },
+        {
+          "seed": 211,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 0.9654619999992065
+        },
+        {
+          "seed": 211,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -11.361605000000054
+        },
+        {
+          "seed": 211,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -48.57046700000046
+        },
+        {
+          "seed": 211,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -27.334257000000434
+        },
+        {
+          "seed": 211,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 42.58812299999954
+        },
+        {
+          "seed": 211,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 0.8833870000007664
+        },
+        {
+          "seed": 211,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -86.9348170000003
+        },
+        {
+          "seed": 211,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -90.86884699999973
+        },
+        {
+          "seed": 211,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 32.95571999999993
+        },
+        {
+          "seed": 211,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 17.32886099999996
+        },
+        {
+          "seed": 211,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 10.585207999999511
+        },
+        {
+          "seed": 211,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 34.031347999999525
+        },
+        {
+          "seed": 211,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 114.02056300000004
+        },
+        {
+          "seed": 211,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -44.23770799999966
+        },
+        {
+          "seed": 211,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 8.366911000000073
+        },
+        {
+          "seed": 212,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -6.253259000000071
+        },
+        {
+          "seed": 212,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 2.661565999999766
+        },
+        {
+          "seed": 212,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -56.67031499999939
+        },
+        {
+          "seed": 212,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -37.89307800000006
+        },
+        {
+          "seed": 212,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 100.51445899999999
+        },
+        {
+          "seed": 212,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 12.93043200000011
+        },
+        {
+          "seed": 212,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -16.827334999999948
+        },
+        {
+          "seed": 212,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 11.420012000000497
+        },
+        {
+          "seed": 212,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 33.9207379999998
+        },
+        {
+          "seed": 212,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 15.042349000000286
+        },
+        {
+          "seed": 212,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 0.1770459999997911
+        },
+        {
+          "seed": 212,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 158.83603800000037
+        },
+        {
+          "seed": 212,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 7.2896270000001095
+        },
+        {
+          "seed": 212,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -0.2618720000000394
+        },
+        {
+          "seed": 212,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -60.723635000000286
+        },
+        {
+          "seed": 212,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -7.526278999999704
+        },
+        {
+          "seed": 212,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -29.181540999999925
+        },
+        {
+          "seed": 212,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 1.6327959999998711
+        },
+        {
+          "seed": 213,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -90.20318399999996
+        },
+        {
+          "seed": 213,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 55.49701999999979
+        },
+        {
+          "seed": 213,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -15.602517000000262
+        },
+        {
+          "seed": 213,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -10.70817099999931
+        },
+        {
+          "seed": 213,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 2.477443000000676
+        },
+        {
+          "seed": 213,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -44.66655199999968
+        },
+        {
+          "seed": 213,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 3.0567519999995056
+        },
+        {
+          "seed": 213,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -7.59400099999948
+        },
+        {
+          "seed": 213,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -55.64358799999991
+        },
+        {
+          "seed": 213,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -37.478635999999824
+        },
+        {
+          "seed": 213,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -5.471988000000238
+        },
+        {
+          "seed": 213,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -72.33898399999998
+        },
+        {
+          "seed": 213,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 9.942524999999478
+        },
+        {
+          "seed": 213,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 37.53450299999986
+        },
+        {
+          "seed": 213,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 195.43838700000015
+        },
+        {
+          "seed": 213,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -34.0489149999994
+        },
+        {
+          "seed": 214,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 0.4405299999998533
+        },
+        {
+          "seed": 214,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -10.95953499999996
+        },
+        {
+          "seed": 214,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 94.6069039999993
+        },
+        {
+          "seed": 214,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 19.807488999999805
+        },
+        {
+          "seed": 214,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -0.06099199999971461
+        },
+        {
+          "seed": 214,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 0.07285500000034517
+        },
+        {
+          "seed": 214,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 36.424887999999555
+        },
+        {
+          "seed": 214,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 13.225351000000046
+        },
+        {
+          "seed": 214,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -36.22481500000049
+        },
+        {
+          "seed": 214,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -4.731238000000303
+        },
+        {
+          "seed": 214,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -42.470892999999705
+        },
+        {
+          "seed": 214,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -0.20454100000006292
+        },
+        {
+          "seed": 214,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 0.1182859999998982
+        },
+        {
+          "seed": 214,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 0.4187480000000505
+        },
+        {
+          "seed": 214,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 23.079298999999992
+        },
+        {
+          "seed": 214,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 120.53420899999946
+        },
+        {
+          "seed": 215,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -8.06147400000009
+        },
+        {
+          "seed": 215,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -62.76826600000004
+        },
+        {
+          "seed": 215,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 84.5230190000002
+        },
+        {
+          "seed": 215,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 68.28639199999998
+        },
+        {
+          "seed": 215,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 12.16894400000001
+        },
+        {
+          "seed": 215,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -22.51006200000029
+        },
+        {
+          "seed": 215,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -5.497658999999658
+        },
+        {
+          "seed": 215,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -13.04901400000017
+        },
+        {
+          "seed": 215,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 8.859543999999914
+        },
+        {
+          "seed": 215,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -19.272263999999268
+        },
+        {
+          "seed": 215,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -85.92194000000018
+        },
+        {
+          "seed": 215,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 26.93052499999976
+        },
+        {
+          "seed": 215,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 50.22738500000014
+        },
+        {
+          "seed": 215,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -11.363336000000345
+        },
+        {
+          "seed": 215,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -0.0408209999995961
+        },
+        {
+          "seed": 215,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 18.352413999999953
+        },
+        {
+          "seed": 215,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 15.567842000000383
+        },
+        {
+          "seed": 216,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 0.12944900000002235
+        },
+        {
+          "seed": 216,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -52.14029600000049
+        },
+        {
+          "seed": 216,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 16.930897999999615
+        },
+        {
+          "seed": 216,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -640.6240470000002
+        },
+        {
+          "seed": 216,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 0.0096560000001773
+        },
+        {
+          "seed": 216,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -0.26843800000006013
+        },
+        {
+          "seed": 216,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -7.347652999999809
+        },
+        {
+          "seed": 216,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -0.42946200000005774
+        },
+        {
+          "seed": 216,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -11.461874999999964
+        },
+        {
+          "seed": 216,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 15.566611000000194
+        },
+        {
+          "seed": 216,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -15.56577500000003
+        },
+        {
+          "seed": 216,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 16.62515600000006
+        },
+        {
+          "seed": 216,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 1.4412780000002385
+        },
+        {
+          "seed": 216,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -117.87557099999958
+        },
+        {
+          "seed": 216,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -5.986339000000044
+        },
+        {
+          "seed": 216,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 0.809835000000021
+        },
+        {
+          "seed": 217,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -0.747972000000118
+        },
+        {
+          "seed": 217,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 80.90474199999971
+        },
+        {
+          "seed": 217,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -14.554441000000224
+        },
+        {
+          "seed": 217,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -19.746871999999712
+        },
+        {
+          "seed": 217,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -30.28270800000064
+        },
+        {
+          "seed": 217,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 3.9424929999995584
+        },
+        {
+          "seed": 217,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 26.640863000000536
+        },
+        {
+          "seed": 217,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -13.211935000000267
+        },
+        {
+          "seed": 217,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 3.5409980000003998
+        },
+        {
+          "seed": 217,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 4.270838999999796
+        },
+        {
+          "seed": 217,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 6.91959499999939
+        },
+        {
+          "seed": 217,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 90.20805699999983
+        },
+        {
+          "seed": 217,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 8.495010999999977
+        },
+        {
+          "seed": 217,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 382.35116000000016
+        },
+        {
+          "seed": 217,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 469.0084199999992
+        },
+        {
+          "seed": 217,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 363.2704969999995
+        },
+        {
+          "seed": 217,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 422.84882599999946
+        },
+        {
+          "seed": 217,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 480.71911100000034
+        },
+        {
+          "seed": 218,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -1.0496970000003785
+        },
+        {
+          "seed": 218,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 132.27863700000034
+        },
+        {
+          "seed": 218,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -94.92979300000025
+        },
+        {
+          "seed": 218,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -83.28974500000004
+        },
+        {
+          "seed": 218,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -63.9037359999993
+        },
+        {
+          "seed": 218,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 19.620623000000705
+        },
+        {
+          "seed": 218,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -0.4302820000002612
+        },
+        {
+          "seed": 218,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -27.274478000000272
+        },
+        {
+          "seed": 218,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -14.674516999999469
+        },
+        {
+          "seed": 218,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 28.75028899999961
+        },
+        {
+          "seed": 218,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 0.409483999999793
+        },
+        {
+          "seed": 218,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -156.90516800000023
+        },
+        {
+          "seed": 218,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 0.10720799999944575
+        },
+        {
+          "seed": 218,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 0.0315470000005007
+        },
+        {
+          "seed": 218,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -24.506819000000178
+        },
+        {
+          "seed": 218,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -122.52861800000028
+        },
+        {
+          "seed": 218,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -65.92821499999991
+        },
+        {
+          "seed": 219,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 0.07700599999952829
+        },
+        {
+          "seed": 219,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -8.598853999999847
+        },
+        {
+          "seed": 219,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 10.24172499999986
+        },
+        {
+          "seed": 219,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -58.67563699999937
+        },
+        {
+          "seed": 219,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -15.529351000000133
+        },
+        {
+          "seed": 219,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 42.91613099999995
+        },
+        {
+          "seed": 219,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -3.0274399999998423
+        },
+        {
+          "seed": 219,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -34.40541900000062
+        },
+        {
+          "seed": 219,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -0.010986000000229978
+        },
+        {
+          "seed": 219,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 7.410721999999623
+        },
+        {
+          "seed": 219,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 63.828018999999586
+        },
+        {
+          "seed": 219,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -4.9092460000001665
+        },
+        {
+          "seed": 219,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 10.45037400000001
+        },
+        {
+          "seed": 219,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -11.361802999999782
+        },
+        {
+          "seed": 219,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -1.4880679999996573
+        },
+        {
+          "seed": 219,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 48.77815499999997
+        },
+        {
+          "seed": 219,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -102.11340999999993
+        },
+        {
+          "seed": 219,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 57.995363
+        }
+      ]
+    },
+    "ring_baseline": {
+      "exact_time_cases": 2,
+      "changed_cases": 398,
+      "max_abs_delta_s": 198.47034900000017,
+      "by_error": {
+        "zero": 80,
+        "constant_positive": 80,
+        "constant_negative": 78,
+        "hashed": 80,
+        "smooth": 80
+      },
+      "changed": [
+        {
+          "seed": 200,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -0.15050199999950564
+        },
+        {
+          "seed": 200,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 0.4317959999998493
+        },
+        {
+          "seed": 200,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 6.228004999999939
+        },
+        {
+          "seed": 200,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 65.22382300000027
+        },
+        {
+          "seed": 200,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -31.82550100000026
+        },
+        {
+          "seed": 200,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -0.16154699999970035
+        },
+        {
+          "seed": 200,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 25.092791000000943
+        },
+        {
+          "seed": 200,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -6.297712000001411
+        },
+        {
+          "seed": 200,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 49.57622100000117
+        },
+        {
+          "seed": 200,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 9.094120999998268
+        },
+        {
+          "seed": 200,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -0.4145619999999326
+        },
+        {
+          "seed": 200,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -23.15987900000073
+        },
+        {
+          "seed": 200,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -198.47034900000017
+        },
+        {
+          "seed": 200,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -20.41186099999959
+        },
+        {
+          "seed": 200,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 31.726236000000426
+        },
+        {
+          "seed": 200,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -1.560471000000689
+        },
+        {
+          "seed": 200,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 22.59461899999951
+        },
+        {
+          "seed": 200,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 7.372471000000587
+        },
+        {
+          "seed": 200,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 1.6456800000005387
+        },
+        {
+          "seed": 201,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -0.5243430000000444
+        },
+        {
+          "seed": 201,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 34.725351999999475
+        },
+        {
+          "seed": 201,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -9.85670299999947
+        },
+        {
+          "seed": 201,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 33.942613000000165
+        },
+        {
+          "seed": 201,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -3.524238000000878
+        },
+        {
+          "seed": 201,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 14.608200999999099
+        },
+        {
+          "seed": 201,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 2.7692880000013247
+        },
+        {
+          "seed": 201,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -11.789199000000735
+        },
+        {
+          "seed": 201,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 11.382513000000472
+        },
+        {
+          "seed": 201,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 14.533830000000307
+        },
+        {
+          "seed": 201,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -1.0427339999996548
+        },
+        {
+          "seed": 201,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -42.37285300000076
+        },
+        {
+          "seed": 201,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -45.16555100000005
+        },
+        {
+          "seed": 201,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -83.5456720000002
+        },
+        {
+          "seed": 201,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -4.405885999999555
+        },
+        {
+          "seed": 201,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -0.11422399999992194
+        },
+        {
+          "seed": 201,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 8.074367999999595
+        },
+        {
+          "seed": 201,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -2.7290789999997287
+        },
+        {
+          "seed": 201,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 6.059867999999369
+        },
+        {
+          "seed": 201,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 11.529848000000129
+        },
+        {
+          "seed": 202,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -0.8935380000002624
+        },
+        {
+          "seed": 202,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -25.927988999999798
+        },
+        {
+          "seed": 202,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 7.908938000000489
+        },
+        {
+          "seed": 202,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 83.65206800000033
+        },
+        {
+          "seed": 202,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -2.993311999999605
+        },
+        {
+          "seed": 202,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 8.511764000000767
+        },
+        {
+          "seed": 202,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 16.561625000000276
+        },
+        {
+          "seed": 202,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -1.0847950000006676
+        },
+        {
+          "seed": 202,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -1.3396240000001853
+        },
+        {
+          "seed": 202,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -11.033284000001004
+        },
+        {
+          "seed": 202,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 0.7695260000000417
+        },
+        {
+          "seed": 202,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -53.00710499999968
+        },
+        {
+          "seed": 202,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -20.034922000000734
+        },
+        {
+          "seed": 202,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 37.56589900000017
+        },
+        {
+          "seed": 202,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 57.54209400000036
+        },
+        {
+          "seed": 202,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -1.4590089999992415
+        },
+        {
+          "seed": 202,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -28.182590000000346
+        },
+        {
+          "seed": 202,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 11.658346999999594
+        },
+        {
+          "seed": 202,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 19.38109599999916
+        },
+        {
+          "seed": 202,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -19.93456900000001
+        },
+        {
+          "seed": 203,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 0.034429000000272936
+        },
+        {
+          "seed": 203,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 38.82684900000004
+        },
+        {
+          "seed": 203,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 39.87779599999976
+        },
+        {
+          "seed": 203,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -72.9827890000006
+        },
+        {
+          "seed": 203,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -2.9098600000006627
+        },
+        {
+          "seed": 203,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -4.9423640000004525
+        },
+        {
+          "seed": 203,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -19.176934000000074
+        },
+        {
+          "seed": 203,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -13.736124000000018
+        },
+        {
+          "seed": 203,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -64.46340500000042
+        },
+        {
+          "seed": 203,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -15.233690999999453
+        },
+        {
+          "seed": 203,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 0.22592100000019855
+        },
+        {
+          "seed": 203,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 16.158026000000064
+        },
+        {
+          "seed": 203,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -10.362288999999691
+        },
+        {
+          "seed": 203,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 104.66386500000044
+        },
+        {
+          "seed": 203,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -1.4780540000001565
+        },
+        {
+          "seed": 203,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 0.6512849999999162
+        },
+        {
+          "seed": 203,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -33.457508999999845
+        },
+        {
+          "seed": 203,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 20.790247999999337
+        },
+        {
+          "seed": 203,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -9.767550999999912
+        },
+        {
+          "seed": 203,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -13.393356999999924
+        },
+        {
+          "seed": 204,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -9.5515290000003
+        },
+        {
+          "seed": 204,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -96.66317400000025
+        },
+        {
+          "seed": 204,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -38.15344400000049
+        },
+        {
+          "seed": 204,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 59.29841899999974
+        },
+        {
+          "seed": 204,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 5.185333000000355
+        },
+        {
+          "seed": 204,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 16.452995999999985
+        },
+        {
+          "seed": 204,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -19.971428000000742
+        },
+        {
+          "seed": 204,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -0.13376400000015565
+        },
+        {
+          "seed": 204,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -9.572887999998784
+        },
+        {
+          "seed": 204,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -13.733479999998963
+        },
+        {
+          "seed": 204,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 5.753027000000657
+        },
+        {
+          "seed": 204,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -100.92957799999931
+        },
+        {
+          "seed": 204,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -157.2558600000002
+        },
+        {
+          "seed": 204,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -135.5074620000005
+        },
+        {
+          "seed": 204,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -14.986562000000049
+        },
+        {
+          "seed": 204,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -7.5538589999996475
+        },
+        {
+          "seed": 204,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 14.056061999999656
+        },
+        {
+          "seed": 204,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -29.74802400000044
+        },
+        {
+          "seed": 204,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 12.007690999999795
+        },
+        {
+          "seed": 204,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 36.401560000000245
+        },
+        {
+          "seed": 205,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 2.290251000000353
+        },
+        {
+          "seed": 205,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 6.264212999998563
+        },
+        {
+          "seed": 205,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -33.47182499999872
+        },
+        {
+          "seed": 205,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 27.63596399999915
+        },
+        {
+          "seed": 205,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -3.1646179999988817
+        },
+        {
+          "seed": 205,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -15.402035999999498
+        },
+        {
+          "seed": 205,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -10.972137000000657
+        },
+        {
+          "seed": 205,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 13.840165999999954
+        },
+        {
+          "seed": 205,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -66.4809150000001
+        },
+        {
+          "seed": 205,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -7.68226500000128
+        },
+        {
+          "seed": 205,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -0.057690999999977066
+        },
+        {
+          "seed": 205,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 6.051621999999952
+        },
+        {
+          "seed": 205,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 5.2313539999995555
+        },
+        {
+          "seed": 205,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 66.76922899999954
+        },
+        {
+          "seed": 205,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -9.326772000000346
+        },
+        {
+          "seed": 205,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 3.2380410000005213
+        },
+        {
+          "seed": 205,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 6.245299999998679
+        },
+        {
+          "seed": 205,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 32.60661699999946
+        },
+        {
+          "seed": 205,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 86.18823100000009
+        },
+        {
+          "seed": 205,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 5.520844000000579
+        },
+        {
+          "seed": 206,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 0.0434449999993376
+        },
+        {
+          "seed": 206,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -51.55558000000019
+        },
+        {
+          "seed": 206,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 31.21206500000062
+        },
+        {
+          "seed": 206,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 41.06940400000076
+        },
+        {
+          "seed": 206,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 17.470499999999447
+        },
+        {
+          "seed": 206,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -1.6860390000001644
+        },
+        {
+          "seed": 206,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 4.806227000000035
+        },
+        {
+          "seed": 206,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -4.509012000000439
+        },
+        {
+          "seed": 206,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -19.620450999999775
+        },
+        {
+          "seed": 206,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -19.04996200000005
+        },
+        {
+          "seed": 206,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 0.12903800000003685
+        },
+        {
+          "seed": 206,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -40.78884999999991
+        },
+        {
+          "seed": 206,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -44.207312999999886
+        },
+        {
+          "seed": 206,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 28.457953999999518
+        },
+        {
+          "seed": 206,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -57.15557700000045
+        },
+        {
+          "seed": 206,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 0.5374300000003132
+        },
+        {
+          "seed": 206,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -35.1977710000001
+        },
+        {
+          "seed": 206,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -16.003061999999773
+        },
+        {
+          "seed": 206,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 23.953377999999248
+        },
+        {
+          "seed": 206,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -17.33319399999982
+        },
+        {
+          "seed": 207,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 0.5833810000003723
+        },
+        {
+          "seed": 207,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -17.83181599999989
+        },
+        {
+          "seed": 207,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -157.25327500000003
+        },
+        {
+          "seed": 207,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -9.024435999999696
+        },
+        {
+          "seed": 207,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -9.145104999999603
+        },
+        {
+          "seed": 207,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 28.850657999999385
+        },
+        {
+          "seed": 207,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 39.62871399999949
+        },
+        {
+          "seed": 207,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -14.109778000000006
+        },
+        {
+          "seed": 207,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -6.202878000000055
+        },
+        {
+          "seed": 207,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -1.1088620000000446
+        },
+        {
+          "seed": 207,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 20.09514500000023
+        },
+        {
+          "seed": 207,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 57.893145000000004
+        },
+        {
+          "seed": 207,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -32.052286000000095
+        },
+        {
+          "seed": 207,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 64.87799300000006
+        },
+        {
+          "seed": 207,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -51.73402900000019
+        },
+        {
+          "seed": 207,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 0.4314809999996214
+        },
+        {
+          "seed": 207,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 81.70061299999998
+        },
+        {
+          "seed": 207,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -5.665560999999798
+        },
+        {
+          "seed": 207,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -11.200412000000142
+        },
+        {
+          "seed": 207,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -19.459960000000137
+        },
+        {
+          "seed": 208,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 10.489333999999872
+        },
+        {
+          "seed": 208,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 0.9182460000010906
+        },
+        {
+          "seed": 208,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -56.902453999999125
+        },
+        {
+          "seed": 208,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -35.56311099999948
+        },
+        {
+          "seed": 208,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -4.166402000000744
+        },
+        {
+          "seed": 208,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -15.135916999999608
+        },
+        {
+          "seed": 208,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 8.618335000001025
+        },
+        {
+          "seed": 208,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -1.5732279999992898
+        },
+        {
+          "seed": 208,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -12.400389999998879
+        },
+        {
+          "seed": 208,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -1.05625499999951
+        },
+        {
+          "seed": 208,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -2.1173760000001494
+        },
+        {
+          "seed": 208,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 56.90322300000025
+        },
+        {
+          "seed": 208,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -19.131530999999995
+        },
+        {
+          "seed": 208,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 36.36477500000001
+        },
+        {
+          "seed": 208,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 2.747031999999308
+        },
+        {
+          "seed": 208,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -0.074931000000106
+        },
+        {
+          "seed": 208,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 0.11843000000044412
+        },
+        {
+          "seed": 208,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -17.485959000001458
+        },
+        {
+          "seed": 208,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 25.458184000000074
+        },
+        {
+          "seed": 208,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -15.29558999999972
+        },
+        {
+          "seed": 209,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -20.153737000000547
+        },
+        {
+          "seed": 209,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -35.354575999999724
+        },
+        {
+          "seed": 209,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -2.4990250000009837
+        },
+        {
+          "seed": 209,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -14.929371000000174
+        },
+        {
+          "seed": 209,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -6.780398999999306
+        },
+        {
+          "seed": 209,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -0.9893169999995735
+        },
+        {
+          "seed": 209,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 0.5915390000009211
+        },
+        {
+          "seed": 209,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -15.899906000000556
+        },
+        {
+          "seed": 209,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -8.700167000000874
+        },
+        {
+          "seed": 209,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -0.0060219999995752005
+        },
+        {
+          "seed": 209,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -4.9977859999999055
+        },
+        {
+          "seed": 209,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 39.67118699999992
+        },
+        {
+          "seed": 209,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 49.075558999999885
+        },
+        {
+          "seed": 209,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 193.9240749999999
+        },
+        {
+          "seed": 209,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -6.1324079999994865
+        },
+        {
+          "seed": 209,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 17.269870000000083
+        },
+        {
+          "seed": 209,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -10.942479999999705
+        },
+        {
+          "seed": 209,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -13.882012999998551
+        },
+        {
+          "seed": 209,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -10.123459000000366
+        },
+        {
+          "seed": 209,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 0.8538410000001022
+        },
+        {
+          "seed": 210,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 0.3297160000001895
+        },
+        {
+          "seed": 210,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 2.389271000000008
+        },
+        {
+          "seed": 210,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -71.02460299999984
+        },
+        {
+          "seed": 210,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -65.70813799999996
+        },
+        {
+          "seed": 210,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -1.4667950000002747
+        },
+        {
+          "seed": 210,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 8.225719000000026
+        },
+        {
+          "seed": 210,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -17.16655400000036
+        },
+        {
+          "seed": 210,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 1.4372880000000805
+        },
+        {
+          "seed": 210,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 30.79148299999997
+        },
+        {
+          "seed": 210,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -34.18423900000016
+        },
+        {
+          "seed": 210,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -0.14572300000054383
+        },
+        {
+          "seed": 210,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -5.889103999999861
+        },
+        {
+          "seed": 210,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -69.48870299999999
+        },
+        {
+          "seed": 210,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 1.7256739999993442
+        },
+        {
+          "seed": 210,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 19.732633999999962
+        },
+        {
+          "seed": 210,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -1.6505029999998442
+        },
+        {
+          "seed": 210,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 38.046933000000536
+        },
+        {
+          "seed": 210,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 22.603078000000096
+        },
+        {
+          "seed": 210,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 3.4054199999991397
+        },
+        {
+          "seed": 210,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -6.9113649999999325
+        },
+        {
+          "seed": 211,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 27.81796100000065
+        },
+        {
+          "seed": 211,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 49.66875700000037
+        },
+        {
+          "seed": 211,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 39.03599800000029
+        },
+        {
+          "seed": 211,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -1.4317330000003494
+        },
+        {
+          "seed": 211,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -22.939698000000135
+        },
+        {
+          "seed": 211,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 2.1974709999994957
+        },
+        {
+          "seed": 211,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 8.5727339999994
+        },
+        {
+          "seed": 211,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 59.82847600000059
+        },
+        {
+          "seed": 211,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 2.3050179999991087
+        },
+        {
+          "seed": 211,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 6.992355000000316
+        },
+        {
+          "seed": 211,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -5.168199000000641
+        },
+        {
+          "seed": 211,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 79.19850200000019
+        },
+        {
+          "seed": 211,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -25.996125000000575
+        },
+        {
+          "seed": 211,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 28.586186000000453
+        },
+        {
+          "seed": 211,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 13.498053000000255
+        },
+        {
+          "seed": 211,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 9.879629999999452
+        },
+        {
+          "seed": 211,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 12.359609000000091
+        },
+        {
+          "seed": 211,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 30.554197999999815
+        },
+        {
+          "seed": 211,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 6.83223099999941
+        },
+        {
+          "seed": 211,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 0.5003479999995761
+        },
+        {
+          "seed": 212,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -5.329976999999417
+        },
+        {
+          "seed": 212,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -8.381070999999793
+        },
+        {
+          "seed": 212,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -22.494410000000244
+        },
+        {
+          "seed": 212,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -43.49510400000054
+        },
+        {
+          "seed": 212,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 3.2772500000000946
+        },
+        {
+          "seed": 212,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 7.493238000000929
+        },
+        {
+          "seed": 212,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -11.506617000000915
+        },
+        {
+          "seed": 212,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -44.57386099999894
+        },
+        {
+          "seed": 212,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -9.41407099999924
+        },
+        {
+          "seed": 212,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 2.067048999999315
+        },
+        {
+          "seed": 212,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -0.08353399999941757
+        },
+        {
+          "seed": 212,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -6.705945000000611
+        },
+        {
+          "seed": 212,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -54.749315000000024
+        },
+        {
+          "seed": 212,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -58.77516099999957
+        },
+        {
+          "seed": 212,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -6.512407000000167
+        },
+        {
+          "seed": 212,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -0.10864300000048388
+        },
+        {
+          "seed": 212,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 18.813728999999512
+        },
+        {
+          "seed": 212,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -7.853017999999793
+        },
+        {
+          "seed": 212,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 28.296152000000802
+        },
+        {
+          "seed": 212,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 19.82487299999957
+        },
+        {
+          "seed": 213,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 0.26899799999955576
+        },
+        {
+          "seed": 213,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 45.68376100000023
+        },
+        {
+          "seed": 213,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 52.95107199999984
+        },
+        {
+          "seed": 213,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -33.47696999999971
+        },
+        {
+          "seed": 213,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 28.14509999999973
+        },
+        {
+          "seed": 213,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 0.10812599999917438
+        },
+        {
+          "seed": 213,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 0.879570999999487
+        },
+        {
+          "seed": 213,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -19.426110999998855
+        },
+        {
+          "seed": 213,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -6.670825999999579
+        },
+        {
+          "seed": 213,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -1.069805000000997
+        },
+        {
+          "seed": 213,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -2.2881139999999505
+        },
+        {
+          "seed": 213,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 9.74514100000033
+        },
+        {
+          "seed": 213,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 8.189527999999882
+        },
+        {
+          "seed": 213,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 23.627493999999388
+        },
+        {
+          "seed": 213,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -9.103103999999803
+        },
+        {
+          "seed": 213,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -0.0804070000003776
+        },
+        {
+          "seed": 213,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 38.26323299999967
+        },
+        {
+          "seed": 213,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 13.57721599999968
+        },
+        {
+          "seed": 213,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -30.04690699999992
+        },
+        {
+          "seed": 213,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -0.16146699999990233
+        },
+        {
+          "seed": 214,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -1.8159500000001572
+        },
+        {
+          "seed": 214,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -33.71152400000028
+        },
+        {
+          "seed": 214,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 27.99378500000057
+        },
+        {
+          "seed": 214,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -95.89524700000038
+        },
+        {
+          "seed": 214,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -1.3985560000000987
+        },
+        {
+          "seed": 214,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 2.705337999999756
+        },
+        {
+          "seed": 214,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -44.312543000000005
+        },
+        {
+          "seed": 214,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 6.064352999999755
+        },
+        {
+          "seed": 214,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 10.13253800000075
+        },
+        {
+          "seed": 214,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 10.355537000000368
+        },
+        {
+          "seed": 214,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -10.634778000000551
+        },
+        {
+          "seed": 214,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 16.517658000000665
+        },
+        {
+          "seed": 214,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -0.9234510000005685
+        },
+        {
+          "seed": 214,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 6.798706999999922
+        },
+        {
+          "seed": 214,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -0.730518000000302
+        },
+        {
+          "seed": 214,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -1.1234029999995983
+        },
+        {
+          "seed": 214,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -27.919880000000376
+        },
+        {
+          "seed": 214,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 16.475484999999026
+        },
+        {
+          "seed": 214,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 94.79421400000047
+        },
+        {
+          "seed": 214,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 10.55417000000034
+        },
+        {
+          "seed": 215,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -35.15758200000073
+        },
+        {
+          "seed": 215,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -9.466464000000087
+        },
+        {
+          "seed": 215,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -18.45160399999986
+        },
+        {
+          "seed": 215,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -106.96202099999937
+        },
+        {
+          "seed": 215,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -2.6697039999999106
+        },
+        {
+          "seed": 215,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -0.9805000000005748
+        },
+        {
+          "seed": 215,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 12.24458500000037
+        },
+        {
+          "seed": 215,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 4.734996000000137
+        },
+        {
+          "seed": 215,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -25.153900999999678
+        },
+        {
+          "seed": 215,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 11.81329199999982
+        },
+        {
+          "seed": 215,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -16.634265000000596
+        },
+        {
+          "seed": 215,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -76.55135799999971
+        },
+        {
+          "seed": 215,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 16.42334699999992
+        },
+        {
+          "seed": 215,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -51.211443999999574
+        },
+        {
+          "seed": 215,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 6.405789999999797
+        },
+        {
+          "seed": 215,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -8.581326000000445
+        },
+        {
+          "seed": 215,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 0.7522460000000137
+        },
+        {
+          "seed": 215,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -24.337626000000455
+        },
+        {
+          "seed": 215,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -5.997962000000371
+        },
+        {
+          "seed": 215,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -17.142172000000755
+        },
+        {
+          "seed": 216,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 0.9775009999993927
+        },
+        {
+          "seed": 216,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -57.21080999999958
+        },
+        {
+          "seed": 216,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -71.5313299999998
+        },
+        {
+          "seed": 216,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -7.784724000000097
+        },
+        {
+          "seed": 216,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 0.9159939999999551
+        },
+        {
+          "seed": 216,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -7.990952000000107
+        },
+        {
+          "seed": 216,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 20.680191999999806
+        },
+        {
+          "seed": 216,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 15.614788000000772
+        },
+        {
+          "seed": 216,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -37.11868499999946
+        },
+        {
+          "seed": 216,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 7.802147000000332
+        },
+        {
+          "seed": 216,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 8.069375999999465
+        },
+        {
+          "seed": 216,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -2.3636710000000676
+        },
+        {
+          "seed": 216,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 2.32220899999993
+        },
+        {
+          "seed": 216,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 53.380973999999696
+        },
+        {
+          "seed": 216,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 13.163144000000102
+        },
+        {
+          "seed": 216,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -1.5479679999998552
+        },
+        {
+          "seed": 216,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 51.106244999999944
+        },
+        {
+          "seed": 216,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 10.699864000000161
+        },
+        {
+          "seed": 216,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 1.2644019999997909
+        },
+        {
+          "seed": 216,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -13.912674000000152
+        },
+        {
+          "seed": 217,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 10.299892999999429
+        },
+        {
+          "seed": 217,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 0.34649700000045414
+        },
+        {
+          "seed": 217,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -42.07408699999996
+        },
+        {
+          "seed": 217,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 76.39099600000009
+        },
+        {
+          "seed": 217,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 38.29311899999993
+        },
+        {
+          "seed": 217,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 0.16844200000014098
+        },
+        {
+          "seed": 217,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 11.301352999998926
+        },
+        {
+          "seed": 217,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -53.663266999999905
+        },
+        {
+          "seed": 217,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -18.15687000000071
+        },
+        {
+          "seed": 217,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -1.31800099999964
+        },
+        {
+          "seed": 217,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 13.431622000000061
+        },
+        {
+          "seed": 217,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 17.959673999999723
+        },
+        {
+          "seed": 217,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -38.51137599999947
+        },
+        {
+          "seed": 217,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -25.65092800000002
+        },
+        {
+          "seed": 217,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -1.5197750000006636
+        },
+        {
+          "seed": 217,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 2.2927230000004784
+        },
+        {
+          "seed": 217,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 8.036902000000737
+        },
+        {
+          "seed": 217,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -4.091581000000588
+        },
+        {
+          "seed": 217,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -10.80809699999918
+        },
+        {
+          "seed": 217,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 22.791041999999834
+        },
+        {
+          "seed": 218,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 7.3445309999997335
+        },
+        {
+          "seed": 218,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 39.30716100000063
+        },
+        {
+          "seed": 218,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 25.611754000000474
+        },
+        {
+          "seed": 218,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 92.069074
+        },
+        {
+          "seed": 218,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -0.9961400000001959
+        },
+        {
+          "seed": 218,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -7.711120999999366
+        },
+        {
+          "seed": 218,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 5.550843999999415
+        },
+        {
+          "seed": 218,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -7.545900000000074
+        },
+        {
+          "seed": 218,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -7.260301999999683
+        },
+        {
+          "seed": 218,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -21.958010999999715
+        },
+        {
+          "seed": 218,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -0.006844999999884749
+        },
+        {
+          "seed": 218,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 36.385723999999755
+        },
+        {
+          "seed": 218,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 72.54221700000016
+        },
+        {
+          "seed": 218,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -14.44218600000022
+        },
+        {
+          "seed": 218,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -0.03268700000080571
+        },
+        {
+          "seed": 218,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 13.415101999999933
+        },
+        {
+          "seed": 218,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 17.735759000000144
+        },
+        {
+          "seed": 218,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -57.277312000000165
+        },
+        {
+          "seed": 218,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -17.94783499999994
+        },
+        {
+          "seed": 219,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 14.186906999999337
+        },
+        {
+          "seed": 219,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 23.973374999999578
+        },
+        {
+          "seed": 219,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -5.649930999999924
+        },
+        {
+          "seed": 219,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -111.31532000000152
+        },
+        {
+          "seed": 219,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -20.12067500000012
+        },
+        {
+          "seed": 219,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -7.552236999999877
+        },
+        {
+          "seed": 219,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 25.57119000000057
+        },
+        {
+          "seed": 219,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 2.0239309999997204
+        },
+        {
+          "seed": 219,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 40.44079999999849
+        },
+        {
+          "seed": 219,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -19.006515000000945
+        },
+        {
+          "seed": 219,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -21.6287540000003
+        },
+        {
+          "seed": 219,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -20.554697999999917
+        },
+        {
+          "seed": 219,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 27.032446999999593
+        },
+        {
+          "seed": 219,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -56.16363799999999
+        },
+        {
+          "seed": 219,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -17.723049000000174
+        },
+        {
+          "seed": 219,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -5.0133590000004915
+        },
+        {
+          "seed": 219,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -16.497855000000527
+        },
+        {
+          "seed": 219,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -46.83357799999976
+        },
+        {
+          "seed": 219,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 19.06473300000016
+        },
+        {
+          "seed": 219,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 6.003655000000435
+        }
+      ]
+    },
+    "mesh_baseline": {
+      "exact_time_cases": 4,
+      "changed_cases": 396,
+      "max_abs_delta_s": 192.75138999999945,
+      "by_error": {
+        "zero": 79,
+        "constant_positive": 80,
+        "constant_negative": 78,
+        "hashed": 80,
+        "smooth": 79
+      },
+      "changed": [
+        {
+          "seed": 200,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -0.6857710000003863
+        },
+        {
+          "seed": 200,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 22.22176000000036
+        },
+        {
+          "seed": 200,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 7.870193000000654
+        },
+        {
+          "seed": 200,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 1.778425000000425
+        },
+        {
+          "seed": 200,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -0.8200189999988652
+        },
+        {
+          "seed": 200,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -1.0334559999992052
+        },
+        {
+          "seed": 200,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -10.167727000000014
+        },
+        {
+          "seed": 200,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 6.277205000000322
+        },
+        {
+          "seed": 200,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -42.36962600000152
+        },
+        {
+          "seed": 200,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 0.2518769999987853
+        },
+        {
+          "seed": 200,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -0.16640000000006694
+        },
+        {
+          "seed": 200,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -15.451397999999244
+        },
+        {
+          "seed": 200,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -31.227617000000464
+        },
+        {
+          "seed": 200,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -38.40028100000018
+        },
+        {
+          "seed": 200,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -0.0824720000000525
+        },
+        {
+          "seed": 200,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -1.2470279999997729
+        },
+        {
+          "seed": 200,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 31.37305600000036
+        },
+        {
+          "seed": 200,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -48.0941559999992
+        },
+        {
+          "seed": 200,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -1.571429999999964
+        },
+        {
+          "seed": 201,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 5.227186999998594
+        },
+        {
+          "seed": 201,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 28.880339000001186
+        },
+        {
+          "seed": 201,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 4.315020000000004
+        },
+        {
+          "seed": 201,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -19.62385499999982
+        },
+        {
+          "seed": 201,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 0.9216310000010708
+        },
+        {
+          "seed": 201,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -28.85367899999983
+        },
+        {
+          "seed": 201,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -31.809046999998827
+        },
+        {
+          "seed": 201,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -34.64415000000008
+        },
+        {
+          "seed": 201,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -4.5083489999997255
+        },
+        {
+          "seed": 201,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -15.162990999999238
+        },
+        {
+          "seed": 201,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 0.022120000001450535
+        },
+        {
+          "seed": 201,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -40.51845300000059
+        },
+        {
+          "seed": 201,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -15.780312000000777
+        },
+        {
+          "seed": 201,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 13.637424000000465
+        },
+        {
+          "seed": 201,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -10.705371000000014
+        },
+        {
+          "seed": 201,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -3.4426710000007006
+        },
+        {
+          "seed": 201,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 6.668385000000853
+        },
+        {
+          "seed": 201,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -43.5307499999999
+        },
+        {
+          "seed": 201,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 22.891042999999627
+        },
+        {
+          "seed": 201,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 0.6048289999998815
+        },
+        {
+          "seed": 202,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -0.4740249999995285
+        },
+        {
+          "seed": 202,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -104.74279000000024
+        },
+        {
+          "seed": 202,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -34.94257600000128
+        },
+        {
+          "seed": 202,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -11.340851999999359
+        },
+        {
+          "seed": 202,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -34.08903099999952
+        },
+        {
+          "seed": 202,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -3.7234740000003512
+        },
+        {
+          "seed": 202,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 5.132837999999538
+        },
+        {
+          "seed": 202,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 28.006306000001132
+        },
+        {
+          "seed": 202,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 5.0544019999997545
+        },
+        {
+          "seed": 202,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -9.961890000000494
+        },
+        {
+          "seed": 202,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 0.20931299999938346
+        },
+        {
+          "seed": 202,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -142.31139799999983
+        },
+        {
+          "seed": 202,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 13.8915649999999
+        },
+        {
+          "seed": 202,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 8.467384000001402
+        },
+        {
+          "seed": 202,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 17.20277299999907
+        },
+        {
+          "seed": 202,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 0.2872750000005908
+        },
+        {
+          "seed": 202,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -1.8006559999994352
+        },
+        {
+          "seed": 202,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -35.55936500000098
+        },
+        {
+          "seed": 202,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -46.01107100000081
+        },
+        {
+          "seed": 202,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -7.870780000001105
+        },
+        {
+          "seed": 203,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 0.2942270000003191
+        },
+        {
+          "seed": 203,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 61.71994300000006
+        },
+        {
+          "seed": 203,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 9.392498999999589
+        },
+        {
+          "seed": 203,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -35.899429000000964
+        },
+        {
+          "seed": 203,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 22.568278000000646
+        },
+        {
+          "seed": 203,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 14.047364000000016
+        },
+        {
+          "seed": 203,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 0.12821900000017195
+        },
+        {
+          "seed": 203,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 6.003372999999556
+        },
+        {
+          "seed": 203,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -2.8773870000004536
+        },
+        {
+          "seed": 203,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 13.433974999999919
+        },
+        {
+          "seed": 203,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 0.31177000000025146
+        },
+        {
+          "seed": 203,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 16.845342000000528
+        },
+        {
+          "seed": 203,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -70.88801899999999
+        },
+        {
+          "seed": 203,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 11.248458999998547
+        },
+        {
+          "seed": 203,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -1.4733820000001288
+        },
+        {
+          "seed": 203,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -1.9743740000012622
+        },
+        {
+          "seed": 203,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 31.572355000000243
+        },
+        {
+          "seed": 203,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 6.393497999999454
+        },
+        {
+          "seed": 203,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -25.82075799999984
+        },
+        {
+          "seed": 203,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -16.895237999999154
+        },
+        {
+          "seed": 204,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -12.605794999999489
+        },
+        {
+          "seed": 204,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -13.882947000000058
+        },
+        {
+          "seed": 204,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -29.015244000000166
+        },
+        {
+          "seed": 204,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 5.15924399999858
+        },
+        {
+          "seed": 204,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -13.46455799999967
+        },
+        {
+          "seed": 204,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 8.83662799999911
+        },
+        {
+          "seed": 204,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 12.421783000001597
+        },
+        {
+          "seed": 204,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 27.585057000000234
+        },
+        {
+          "seed": 204,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -36.164027999999234
+        },
+        {
+          "seed": 204,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -11.292170000000624
+        },
+        {
+          "seed": 204,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 0.24680799999987357
+        },
+        {
+          "seed": 204,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -34.996083
+        },
+        {
+          "seed": 204,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -135.6081890000005
+        },
+        {
+          "seed": 204,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -102.5286529999994
+        },
+        {
+          "seed": 204,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 14.267275999998674
+        },
+        {
+          "seed": 204,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 7.3691859999999
+        },
+        {
+          "seed": 204,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -70.56193200000052
+        },
+        {
+          "seed": 204,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 25.75712299999941
+        },
+        {
+          "seed": 204,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -17.383216000000175
+        },
+        {
+          "seed": 204,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 6.012839999999414
+        },
+        {
+          "seed": 205,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 6.59571700000015
+        },
+        {
+          "seed": 205,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 0.03729700000076264
+        },
+        {
+          "seed": 205,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 24.81160799999998
+        },
+        {
+          "seed": 205,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 140.63896300000124
+        },
+        {
+          "seed": 205,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -25.24599499999931
+        },
+        {
+          "seed": 205,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 1.2523529999998573
+        },
+        {
+          "seed": 205,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -5.119981999998345
+        },
+        {
+          "seed": 205,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 0.5089769999995042
+        },
+        {
+          "seed": 205,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 7.274354999999559
+        },
+        {
+          "seed": 205,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 1.251525000001493
+        },
+        {
+          "seed": 205,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -27.621283999998923
+        },
+        {
+          "seed": 205,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 19.514618999999584
+        },
+        {
+          "seed": 205,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -22.368646999999328
+        },
+        {
+          "seed": 205,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -18.974350000000413
+        },
+        {
+          "seed": 205,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 15.175425999999788
+        },
+        {
+          "seed": 205,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -0.10066099999858125
+        },
+        {
+          "seed": 205,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -0.011833000000478933
+        },
+        {
+          "seed": 205,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -1.165993000000526
+        },
+        {
+          "seed": 205,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 2.9045980000009877
+        },
+        {
+          "seed": 205,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -0.011660000000119908
+        },
+        {
+          "seed": 206,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 0.08461899999929301
+        },
+        {
+          "seed": 206,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 55.73244800000066
+        },
+        {
+          "seed": 206,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -15.145731000000524
+        },
+        {
+          "seed": 206,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 82.8033800000012
+        },
+        {
+          "seed": 206,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -8.685284000001047
+        },
+        {
+          "seed": 206,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -0.2295090000006894
+        },
+        {
+          "seed": 206,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 17.418149999999514
+        },
+        {
+          "seed": 206,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 23.37155200000052
+        },
+        {
+          "seed": 206,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -53.45023899999978
+        },
+        {
+          "seed": 206,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 0.012116000001697103
+        },
+        {
+          "seed": 206,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 0.05266699999992852
+        },
+        {
+          "seed": 206,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -77.3758510000007
+        },
+        {
+          "seed": 206,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 33.379727999999886
+        },
+        {
+          "seed": 206,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -0.28994299999976647
+        },
+        {
+          "seed": 206,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -24.0182420000001
+        },
+        {
+          "seed": 206,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 2.412528000000748
+        },
+        {
+          "seed": 206,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -3.048228999999992
+        },
+        {
+          "seed": 206,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -50.99090099999921
+        },
+        {
+          "seed": 206,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -25.947148999999627
+        },
+        {
+          "seed": 206,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -2.0890830000007554
+        },
+        {
+          "seed": 207,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 1.4827679999998509
+        },
+        {
+          "seed": 207,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -6.463535999999294
+        },
+        {
+          "seed": 207,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -45.64355700000124
+        },
+        {
+          "seed": 207,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -23.49109099999987
+        },
+        {
+          "seed": 207,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -53.446358999999575
+        },
+        {
+          "seed": 207,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -7.86273600000095
+        },
+        {
+          "seed": 207,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 8.705560999998852
+        },
+        {
+          "seed": 207,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 47.612616000000344
+        },
+        {
+          "seed": 207,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -8.729777000000468
+        },
+        {
+          "seed": 207,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 20.430253000000448
+        },
+        {
+          "seed": 207,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 19.56520200000159
+        },
+        {
+          "seed": 207,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 13.334978000000774
+        },
+        {
+          "seed": 207,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -33.195871000001716
+        },
+        {
+          "seed": 207,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 80.55764900000031
+        },
+        {
+          "seed": 207,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -52.65183099999922
+        },
+        {
+          "seed": 207,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 8.168417000000773
+        },
+        {
+          "seed": 207,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -9.422561000001224
+        },
+        {
+          "seed": 207,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -4.962963999998465
+        },
+        {
+          "seed": 207,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 23.690802000000986
+        },
+        {
+          "seed": 207,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 11.024831000000631
+        },
+        {
+          "seed": 208,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 9.449565000000803
+        },
+        {
+          "seed": 208,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -18.99851999999919
+        },
+        {
+          "seed": 208,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 40.47397599999931
+        },
+        {
+          "seed": 208,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -3.4673149999998714
+        },
+        {
+          "seed": 208,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 7.476506000000882
+        },
+        {
+          "seed": 208,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 19.54374999999891
+        },
+        {
+          "seed": 208,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 7.997956999999587
+        },
+        {
+          "seed": 208,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 2.8939849999987928
+        },
+        {
+          "seed": 208,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 29.526691999999457
+        },
+        {
+          "seed": 208,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -19.727088999999978
+        },
+        {
+          "seed": 208,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 9.352516999999352
+        },
+        {
+          "seed": 208,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 26.18021299999964
+        },
+        {
+          "seed": 208,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 14.415936999999758
+        },
+        {
+          "seed": 208,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 32.68938100000014
+        },
+        {
+          "seed": 208,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 0.5530529999996361
+        },
+        {
+          "seed": 208,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 0.9871989999992365
+        },
+        {
+          "seed": 208,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 0.11897200000021257
+        },
+        {
+          "seed": 208,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -29.781623000000764
+        },
+        {
+          "seed": 208,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 0.008455000001049484
+        },
+        {
+          "seed": 208,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -6.484538000000612
+        },
+        {
+          "seed": 209,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 13.085885000000417
+        },
+        {
+          "seed": 209,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -25.870348000000376
+        },
+        {
+          "seed": 209,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 10.295219000001453
+        },
+        {
+          "seed": 209,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -25.03940700000021
+        },
+        {
+          "seed": 209,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 16.11980599999879
+        },
+        {
+          "seed": 209,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -1.6109169999999722
+        },
+        {
+          "seed": 209,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 14.905638000000181
+        },
+        {
+          "seed": 209,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 11.93548600000031
+        },
+        {
+          "seed": 209,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -20.688106999999945
+        },
+        {
+          "seed": 209,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -6.323281999999381
+        },
+        {
+          "seed": 209,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -0.16010199999982433
+        },
+        {
+          "seed": 209,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 46.93022299999939
+        },
+        {
+          "seed": 209,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 50.29869300000064
+        },
+        {
+          "seed": 209,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 8.068626000000222
+        },
+        {
+          "seed": 209,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -18.725271999999677
+        },
+        {
+          "seed": 209,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -1.2543000000005122
+        },
+        {
+          "seed": 209,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 0.9392829999997048
+        },
+        {
+          "seed": 209,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -24.976889000001393
+        },
+        {
+          "seed": 209,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 21.67041699999936
+        },
+        {
+          "seed": 209,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 6.054701999999452
+        },
+        {
+          "seed": 210,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -0.47754600000007486
+        },
+        {
+          "seed": 210,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -48.45757799999956
+        },
+        {
+          "seed": 210,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 33.80462600000101
+        },
+        {
+          "seed": 210,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 5.989058999999543
+        },
+        {
+          "seed": 210,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 9.12617599999976
+        },
+        {
+          "seed": 210,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 0.06523899999956484
+        },
+        {
+          "seed": 210,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 23.474443999999494
+        },
+        {
+          "seed": 210,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 2.2097020000001066
+        },
+        {
+          "seed": 210,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 32.84026099999937
+        },
+        {
+          "seed": 210,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 4.557392000000618
+        },
+        {
+          "seed": 210,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -0.02286199999980454
+        },
+        {
+          "seed": 210,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -35.52243300000009
+        },
+        {
+          "seed": 210,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -10.909947000000102
+        },
+        {
+          "seed": 210,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -9.051470000000336
+        },
+        {
+          "seed": 210,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 4.92606700000033
+        },
+        {
+          "seed": 210,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -2.128882999999405
+        },
+        {
+          "seed": 210,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 22.119316000000254
+        },
+        {
+          "seed": 210,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 34.19001300000127
+        },
+        {
+          "seed": 210,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -67.1885199999997
+        },
+        {
+          "seed": 210,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -6.717405999999755
+        },
+        {
+          "seed": 211,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 25.28218900000138
+        },
+        {
+          "seed": 211,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -14.46587400000135
+        },
+        {
+          "seed": 211,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 54.01954800000021
+        },
+        {
+          "seed": 211,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -4.355921000000308
+        },
+        {
+          "seed": 211,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 35.91939300000013
+        },
+        {
+          "seed": 211,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 3.97526100000141
+        },
+        {
+          "seed": 211,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -20.468919999999343
+        },
+        {
+          "seed": 211,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 8.966080000000147
+        },
+        {
+          "seed": 211,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -22.250615000000835
+        },
+        {
+          "seed": 211,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 28.837485999998535
+        },
+        {
+          "seed": 211,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -3.931650999998965
+        },
+        {
+          "seed": 211,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 73.76560900000004
+        },
+        {
+          "seed": 211,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -9.1716550000001
+        },
+        {
+          "seed": 211,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 24.420822000000044
+        },
+        {
+          "seed": 211,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 1.7821100000001024
+        },
+        {
+          "seed": 211,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 12.058460000000196
+        },
+        {
+          "seed": 211,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 7.415635999999722
+        },
+        {
+          "seed": 211,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 38.04101900000023
+        },
+        {
+          "seed": 211,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 4.452588000000105
+        },
+        {
+          "seed": 211,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 14.935543999999936
+        },
+        {
+          "seed": 212,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -5.6770180000003165
+        },
+        {
+          "seed": 212,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -7.077495999999883
+        },
+        {
+          "seed": 212,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -28.643056999999317
+        },
+        {
+          "seed": 212,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -5.1182950000002165
+        },
+        {
+          "seed": 212,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 0.14387499999975262
+        },
+        {
+          "seed": 212,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 36.73049800000081
+        },
+        {
+          "seed": 212,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 5.370617000000493
+        },
+        {
+          "seed": 212,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -16.386806000000433
+        },
+        {
+          "seed": 212,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 19.53623300000072
+        },
+        {
+          "seed": 212,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 0.5776679999999033
+        },
+        {
+          "seed": 212,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 11.107578999999532
+        },
+        {
+          "seed": 212,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -52.431108999999196
+        },
+        {
+          "seed": 212,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -34.34396199999901
+        },
+        {
+          "seed": 212,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -3.250127999999677
+        },
+        {
+          "seed": 212,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -7.639172999999573
+        },
+        {
+          "seed": 212,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -6.362204999999449
+        },
+        {
+          "seed": 212,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 2.9935550000009243
+        },
+        {
+          "seed": 212,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 42.47298799999953
+        },
+        {
+          "seed": 212,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 13.822881000000052
+        },
+        {
+          "seed": 213,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -1.1781519999985903
+        },
+        {
+          "seed": 213,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -47.38919300000089
+        },
+        {
+          "seed": 213,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 81.0642229999994
+        },
+        {
+          "seed": 213,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -34.34075900000062
+        },
+        {
+          "seed": 213,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -4.695609999998851
+        },
+        {
+          "seed": 213,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -8.767702999999528
+        },
+        {
+          "seed": 213,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 4.5787749999999505
+        },
+        {
+          "seed": 213,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 0.4432310000011057
+        },
+        {
+          "seed": 213,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -43.18763800000124
+        },
+        {
+          "seed": 213,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 1.8538879999996425
+        },
+        {
+          "seed": 213,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 0.13636099999894213
+        },
+        {
+          "seed": 213,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -7.969364999999016
+        },
+        {
+          "seed": 213,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 6.69861900000069
+        },
+        {
+          "seed": 213,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 1.1292670000002545
+        },
+        {
+          "seed": 213,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -1.8143110000000888
+        },
+        {
+          "seed": 213,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -1.641301999999996
+        },
+        {
+          "seed": 213,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -11.738563999999315
+        },
+        {
+          "seed": 213,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 1.1061200000003737
+        },
+        {
+          "seed": 213,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -12.146667000000889
+        },
+        {
+          "seed": 213,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 2.69204499999978
+        },
+        {
+          "seed": 214,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -0.2016860000003362
+        },
+        {
+          "seed": 214,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 98.35975299999882
+        },
+        {
+          "seed": 214,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 14.420288000001165
+        },
+        {
+          "seed": 214,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -26.333709000000454
+        },
+        {
+          "seed": 214,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 7.400394999998753
+        },
+        {
+          "seed": 214,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -5.40649300000041
+        },
+        {
+          "seed": 214,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -16.457994999998846
+        },
+        {
+          "seed": 214,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 11.013311000000613
+        },
+        {
+          "seed": 214,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 10.341949000001478
+        },
+        {
+          "seed": 214,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 0.7830039999989822
+        },
+        {
+          "seed": 214,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 9.938077999999223
+        },
+        {
+          "seed": 214,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 58.6475500000015
+        },
+        {
+          "seed": 214,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 94.52848900000026
+        },
+        {
+          "seed": 214,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -95.44161200000053
+        },
+        {
+          "seed": 214,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 7.178768999998283
+        },
+        {
+          "seed": 214,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 38.63199999999961
+        },
+        {
+          "seed": 214,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 0.7126570000000356
+        },
+        {
+          "seed": 214,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 63.38335499999994
+        },
+        {
+          "seed": 214,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 13.387871000000814
+        },
+        {
+          "seed": 215,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": -34.86720299999979
+        },
+        {
+          "seed": 215,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -10.701825000000099
+        },
+        {
+          "seed": 215,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -8.69348700000046
+        },
+        {
+          "seed": 215,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -101.53327499999978
+        },
+        {
+          "seed": 215,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -2.4027720000012778
+        },
+        {
+          "seed": 215,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 6.9789809999983845
+        },
+        {
+          "seed": 215,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 0.05706800000007206
+        },
+        {
+          "seed": 215,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 8.15979900000093
+        },
+        {
+          "seed": 215,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -5.094395000000077
+        },
+        {
+          "seed": 215,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 27.050090000000637
+        },
+        {
+          "seed": 215,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -17.68141099999957
+        },
+        {
+          "seed": 215,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -83.87039900000127
+        },
+        {
+          "seed": 215,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -4.578617999999551
+        },
+        {
+          "seed": 215,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -76.23548099999971
+        },
+        {
+          "seed": 215,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 26.311545999998998
+        },
+        {
+          "seed": 215,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -18.56008600000132
+        },
+        {
+          "seed": 215,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -61.990631000000576
+        },
+        {
+          "seed": 215,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": 13.743484999999055
+        },
+        {
+          "seed": 215,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -54.36052100000052
+        },
+        {
+          "seed": 215,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -2.223570000000109
+        },
+        {
+          "seed": 216,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 10.067579999998998
+        },
+        {
+          "seed": 216,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 192.75138999999945
+        },
+        {
+          "seed": 216,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -24.827457000001232
+        },
+        {
+          "seed": 216,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -70.57977199999914
+        },
+        {
+          "seed": 216,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": 75.8985560000001
+        },
+        {
+          "seed": 216,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": -0.29568600000129663
+        },
+        {
+          "seed": 216,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -1.7484330000006594
+        },
+        {
+          "seed": 216,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -6.3615759999993315
+        },
+        {
+          "seed": 216,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -32.56440300000031
+        },
+        {
+          "seed": 216,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -2.8624440000003233
+        },
+        {
+          "seed": 216,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": 0.6314959999999701
+        },
+        {
+          "seed": 216,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 51.8629009999986
+        },
+        {
+          "seed": 216,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -0.562169000000722
+        },
+        {
+          "seed": 216,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 100.07019199999922
+        },
+        {
+          "seed": 216,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 5.772041000000172
+        },
+        {
+          "seed": 216,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 2.635759999999209
+        },
+        {
+          "seed": 216,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 2.2690570000013395
+        },
+        {
+          "seed": 216,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -2.021828999999343
+        },
+        {
+          "seed": 216,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -29.051904999998442
+        },
+        {
+          "seed": 216,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 14.585669000000053
+        },
+        {
+          "seed": 217,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 1.436225999999806
+        },
+        {
+          "seed": 217,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 53.09096600000157
+        },
+        {
+          "seed": 217,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 16.971229999999196
+        },
+        {
+          "seed": 217,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": 54.592986999999994
+        },
+        {
+          "seed": 217,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -31.739762000001065
+        },
+        {
+          "seed": 217,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 1.1019770000002609
+        },
+        {
+          "seed": 217,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 7.055083999999624
+        },
+        {
+          "seed": 217,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": 31.199602999999115
+        },
+        {
+          "seed": 217,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -6.384856000000582
+        },
+        {
+          "seed": 217,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": -14.828392999999778
+        },
+        {
+          "seed": 217,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -0.6124679999993532
+        },
+        {
+          "seed": 217,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 33.57372299999952
+        },
+        {
+          "seed": 217,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -26.80111399999987
+        },
+        {
+          "seed": 217,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 13.249213999999483
+        },
+        {
+          "seed": 217,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": 17.409401999999318
+        },
+        {
+          "seed": 217,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": 1.0888419999992038
+        },
+        {
+          "seed": 217,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -21.400841999999102
+        },
+        {
+          "seed": 217,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -14.57652600000074
+        },
+        {
+          "seed": 217,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 31.50903599999947
+        },
+        {
+          "seed": 217,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 8.13832100000036
+        },
+        {
+          "seed": 218,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 0.1932329999999638
+        },
+        {
+          "seed": 218,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": 7.944837999999436
+        },
+        {
+          "seed": 218,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": 42.931305000000066
+        },
+        {
+          "seed": 218,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -5.472093999998833
+        },
+        {
+          "seed": 218,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -12.034021999999823
+        },
+        {
+          "seed": 218,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 4.079326999999466
+        },
+        {
+          "seed": 218,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": -8.70551499999965
+        },
+        {
+          "seed": 218,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -5.9514429999999265
+        },
+        {
+          "seed": 218,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": 18.099935000000187
+        },
+        {
+          "seed": 218,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 4.296109999999317
+        },
+        {
+          "seed": 218,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": 83.91372600000068
+        },
+        {
+          "seed": 218,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": 64.56799800000044
+        },
+        {
+          "seed": 218,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": 16.93434900000102
+        },
+        {
+          "seed": 218,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -11.880967000000965
+        },
+        {
+          "seed": 218,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -1.0408239999997022
+        },
+        {
+          "seed": 218,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": 3.7070370000001276
+        },
+        {
+          "seed": 218,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -4.236383000001297
+        },
+        {
+          "seed": 218,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": -65.22009400000024
+        },
+        {
+          "seed": 218,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": -17.338870999999926
+        },
+        {
+          "seed": 219,
+          "layout": "uniform",
+          "error_model": "zero",
+          "delta_s": 15.693465000000288
+        },
+        {
+          "seed": 219,
+          "layout": "uniform",
+          "error_model": "constant_positive",
+          "delta_s": -16.24008099999992
+        },
+        {
+          "seed": 219,
+          "layout": "uniform",
+          "error_model": "constant_negative",
+          "delta_s": -3.631481000000349
+        },
+        {
+          "seed": 219,
+          "layout": "uniform",
+          "error_model": "hashed",
+          "delta_s": -38.450918000000456
+        },
+        {
+          "seed": 219,
+          "layout": "uniform",
+          "error_model": "smooth",
+          "delta_s": -31.676448000000164
+        },
+        {
+          "seed": 219,
+          "layout": "boundary",
+          "error_model": "zero",
+          "delta_s": 0.23614399999860325
+        },
+        {
+          "seed": 219,
+          "layout": "boundary",
+          "error_model": "constant_positive",
+          "delta_s": 40.8495010000006
+        },
+        {
+          "seed": 219,
+          "layout": "boundary",
+          "error_model": "constant_negative",
+          "delta_s": -4.904550000001109
+        },
+        {
+          "seed": 219,
+          "layout": "boundary",
+          "error_model": "hashed",
+          "delta_s": -14.29630300000099
+        },
+        {
+          "seed": 219,
+          "layout": "boundary",
+          "error_model": "smooth",
+          "delta_s": 4.931065000000672
+        },
+        {
+          "seed": 219,
+          "layout": "clustered",
+          "error_model": "zero",
+          "delta_s": -21.376701999999568
+        },
+        {
+          "seed": 219,
+          "layout": "clustered",
+          "error_model": "constant_positive",
+          "delta_s": -13.713589000000866
+        },
+        {
+          "seed": 219,
+          "layout": "clustered",
+          "error_model": "constant_negative",
+          "delta_s": -54.351371000000654
+        },
+        {
+          "seed": 219,
+          "layout": "clustered",
+          "error_model": "hashed",
+          "delta_s": -54.49307100000078
+        },
+        {
+          "seed": 219,
+          "layout": "clustered",
+          "error_model": "smooth",
+          "delta_s": -19.63677699999971
+        },
+        {
+          "seed": 219,
+          "layout": "minimum_radius",
+          "error_model": "zero",
+          "delta_s": -4.664805000000342
+        },
+        {
+          "seed": 219,
+          "layout": "minimum_radius",
+          "error_model": "constant_positive",
+          "delta_s": -1.574612000000343
+        },
+        {
+          "seed": 219,
+          "layout": "minimum_radius",
+          "error_model": "constant_negative",
+          "delta_s": -23.87273400000049
+        },
+        {
+          "seed": 219,
+          "layout": "minimum_radius",
+          "error_model": "hashed",
+          "delta_s": 27.714866000000256
+        },
+        {
+          "seed": 219,
+          "layout": "minimum_radius",
+          "error_model": "smooth",
+          "delta_s": 8.045662999998967
+        }
+      ]
+    }
+  },
+  "benchmark": {
+    "local": {
+      "1": {
+        "median_wall_s": 3.6001072080107406,
+        "runs": [
+          3.5186401250539348,
+          3.6001072080107406,
+          3.647971500060521
+        ]
+      },
+      "4": {
+        "median_wall_s": 1.4361963749397546,
+        "runs": [
+          1.5557101250160486,
+          1.3739024579990655,
+          1.4361963749397546
+        ]
+      },
+      "8": {
+        "median_wall_s": 1.5835758328903466,
+        "runs": [
+          1.5835758328903466,
+          1.5620823330245912,
+          1.625680833007209
+        ]
+      }
+    },
+    "server": {
+      "1": {
+        "median_wall_s": 9.620530869113281,
+        "runs": [
+          9.586870452854782,
+          10.027253908105195,
+          9.620530869113281
+        ]
+      },
+      "4": {
+        "median_wall_s": 2.741361763095483,
+        "runs": [
+          2.8128861971199512,
+          2.7151012520771474,
+          2.741361763095483
+        ]
+      },
+      "8": {
+        "median_wall_s": 1.6338675308506936,
+        "runs": [
+          1.6338675308506936,
+          1.5839411818888038,
+          1.6724307960830629
+        ]
+      }
+    },
+    "cross_host_20_case_max_delta_s": 149.94448100000045,
+    "server_best_workers": 8,
+    "local_best_workers": 4
+  },
+  "improvement_vs_ring": 0.23853448224543417,
+  "same_runtime_backend_equivalence_cases": 20
+}

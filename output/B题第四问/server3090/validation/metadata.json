@@ -1,0 +1,44 @@
+{
+  "host": "capricornus",
+  "platform": "Linux-5.15.0-190-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12 (main, Jun 22 2026, 18:55:27) [GCC 11.4.0]",
+  "cpu_count": 56,
+  "engine_file": "/mnt/sdg/lc/home/b3-simulator-v2-cDGIOb/simulator_v2/jammer_sim/engine.py",
+  "config": {
+    "policy": "adaptive",
+    "local": "pair",
+    "fraction": 0.4,
+    "share": true,
+    "opportunistic": false,
+    "prune": false,
+    "spacing": 999.0,
+    "offset_x": 0.0,
+    "offset_y": 0.0,
+    "rotation": 0.0,
+    "optical_threshold": 50,
+    "improve_route": true,
+    "search": "ring",
+    "inner_n": 8,
+    "outer_n": 12,
+    "inner_radius": 995.0,
+    "outer_radius": 1866.0,
+    "route_starts": 6,
+    "optical_fail_pair": true
+  },
+  "source": "synthetic_not_official",
+  "gpu_used": false,
+  "versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "shapely": "2.1.2"
+  },
+  "sha256": {
+    "/mnt/sdg/lc/home/b4-validation-20260911/validate_server4.py": "08a796cc8be2de6852e418cbdb5f0d6a231a0e099abda47bfdf1eeebaddbd0a8",
+    "/mnt/sdg/lc/home/b3-simulator-v2-cDGIOb/simulator_v2/jammer_sim/engine.py": "0b849a690146e5c0d28218e3b34dafdb2acdc754ef8f11e5f8525175a7341eb2",
+    "/mnt/sdg/lc/home/b3-simulator-v2-cDGIOb/simulator_v2/jammer_sim/scenario.py": "1ce83db860fb579ac7d4079e62e420bc0abbe4aabedbf49ec5b291a309493bd7",
+    "/mnt/sdg/lc/home/b3-simulator-v2-cDGIOb/simulator_v2/jammer_sim/client.py": "29e4907b43eb70cf274e10e8a57405e3a3cb684dd6891c088d241f43782e4ce6",
+    "/mnt/sdg/lc/home/b4-validation-20260911/B4\u7b97\u6cd5\u8fd0\u884c\u5305/output/B\u9898\u7b2c\u56db\u95ee/code/controller4.py": "44bfc4d3b93b66916e9e6f2ae96be69fe85d8e970c9519c192baa6e7c6324d0f",
+    "/mnt/sdg/lc/home/b4-validation-20260911/B4\u7b97\u6cd5\u8fd0\u884c\u5305/output/B\u9898\u7b2c\u56db\u95ee/code/geometry4.py": "90292627df9219702bb80622b40f9e5f73e87944dce03f861f1c8a0a95a8fe66",
+    "/mnt/sdg/lc/home/b4-validation-20260911/B4\u7b97\u6cd5\u8fd0\u884c\u5305/output/B\u9898\u7b2c\u56db\u95ee/results/selected_config.json": "6bd4ccedbd57a3207f7a2bd0664a271b73c5bb2bbf2a0f06757db02f9200d6fd"
+  }
+}

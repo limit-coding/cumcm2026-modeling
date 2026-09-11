@@ -1,0 +1,295 @@
+{
+  "measurement_checks": [
+    {
+      "position": [
+        1000.0,
+        0.0
+      ],
+      "expected": "direction",
+      "actual": "direction"
+    },
+    {
+      "position": [
+        1000.00001,
+        0.0
+      ],
+      "expected": "no_signal",
+      "actual": "no_signal"
+    },
+    {
+      "position": [
+        0.0,
+        1000.0
+      ],
+      "expected": "direction",
+      "actual": "direction"
+    },
+    {
+      "position": [
+        -0.001,
+        100.0
+      ],
+      "expected": "no_signal",
+      "actual": "no_signal"
+    },
+    {
+      "position": [
+        0.0,
+        5.0
+      ],
+      "expected": "near",
+      "actual": "near"
+    },
+    {
+      "position": [
+        -1.0,
+        0.0
+      ],
+      "expected": "no_signal",
+      "actual": "no_signal"
+    },
+    {
+      "position": [
+        1.0,
+        0.0
+      ],
+      "expected": "near",
+      "actual": "near"
+    }
+  ],
+  "rear_optical_clear": true,
+  "http": [
+    {
+      "seed": 700,
+      "equivalent": true,
+      "results": [
+        {
+          "source": "policy_observations",
+          "config": {
+            "policy": "adaptive",
+            "local": "pair",
+            "fraction": 0.4,
+            "share": true,
+            "opportunistic": false,
+            "prune": false,
+            "spacing": 999.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation": 0.0,
+            "optical_threshold": 50,
+            "improve_route": true,
+            "search": "ring",
+            "inner_n": 8,
+            "outer_n": 12,
+            "inner_radius": 995.0,
+            "outer_radius": 1866.0,
+            "route_starts": 6,
+            "optical_fail_pair": true
+          },
+          "complete": true,
+          "stop_reason": "directional_triangle_certificate",
+          "cleared_count": 11,
+          "cleared_channels": [
+            1,
+            2,
+            3,
+            7,
+            9,
+            10,
+            11,
+            14,
+            15,
+            17,
+            20
+          ],
+          "virtual_time_s": 7791.659851,
+          "average_time_s": 708.3327137272728,
+          "program_time_s": 0.6315041179768741,
+          "move_m": 26898.299260453594,
+          "measure_count": 399,
+          "switch_count": 344,
+          "failed_clears": 6,
+          "scan_count": 21,
+          "pair_negative_cuts": 19,
+          "optical_fallbacks": 0,
+          "directional_silences": 47,
+          "remaining_area_m2": 0.0,
+          "initial_mesh_nodes": 21
+        },
+        {
+          "source": "policy_observations",
+          "config": {
+            "policy": "adaptive",
+            "local": "pair",
+            "fraction": 0.4,
+            "share": true,
+            "opportunistic": false,
+            "prune": false,
+            "spacing": 999.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation": 0.0,
+            "optical_threshold": 50,
+            "improve_route": true,
+            "search": "ring",
+            "inner_n": 8,
+            "outer_n": 12,
+            "inner_radius": 995.0,
+            "outer_radius": 1866.0,
+            "route_starts": 6,
+            "optical_fail_pair": true
+          },
+          "complete": true,
+          "stop_reason": "directional_triangle_certificate",
+          "cleared_count": 11,
+          "cleared_channels": [
+            1,
+            2,
+            3,
+            7,
+            9,
+            10,
+            11,
+            14,
+            15,
+            17,
+            20
+          ],
+          "virtual_time_s": 7791.659851,
+          "average_time_s": 708.3327137272728,
+          "program_time_s": 0.9956686950754374,
+          "move_m": 26898.299260453594,
+          "measure_count": 399,
+          "switch_count": 344,
+          "failed_clears": 6,
+          "scan_count": 21,
+          "pair_negative_cuts": 19,
+          "optical_fallbacks": 0,
+          "directional_silences": 47,
+          "remaining_area_m2": 0.0,
+          "initial_mesh_nodes": 21
+        }
+      ]
+    },
+    {
+      "seed": 701,
+      "equivalent": true,
+      "results": [
+        {
+          "source": "policy_observations",
+          "config": {
+            "policy": "adaptive",
+            "local": "pair",
+            "fraction": 0.4,
+            "share": true,
+            "opportunistic": false,
+            "prune": false,
+            "spacing": 999.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation": 0.0,
+            "optical_threshold": 50,
+            "improve_route": true,
+            "search": "ring",
+            "inner_n": 8,
+            "outer_n": 12,
+            "inner_radius": 995.0,
+            "outer_radius": 1866.0,
+            "route_starts": 6,
+            "optical_fail_pair": true
+          },
+          "complete": true,
+          "stop_reason": "directional_triangle_certificate",
+          "cleared_count": 15,
+          "cleared_channels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "virtual_time_s": 6894.784327,
+          "average_time_s": 459.6522884666667,
+          "program_time_s": 0.6238207560963929,
+          "move_m": 26088.921642169702,
+          "measure_count": 270,
+          "switch_count": 240,
+          "failed_clears": 4,
+          "scan_count": 21,
+          "pair_negative_cuts": 4,
+          "optical_fallbacks": 0,
+          "directional_silences": 13,
+          "remaining_area_m2": 1.4349296274686127e-42,
+          "initial_mesh_nodes": 21
+        },
+        {
+          "source": "policy_observations",
+          "config": {
+            "policy": "adaptive",
+            "local": "pair",
+            "fraction": 0.4,
+            "share": true,
+            "opportunistic": false,
+            "prune": false,
+            "spacing": 999.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0,
+            "rotation": 0.0,
+            "optical_threshold": 50,
+            "improve_route": true,
+            "search": "ring",
+            "inner_n": 8,
+            "outer_n": 12,
+            "inner_radius": 995.0,
+            "outer_radius": 1866.0,
+            "route_starts": 6,
+            "optical_fail_pair": true
+          },
+          "complete": true,
+          "stop_reason": "directional_triangle_certificate",
+          "cleared_count": 15,
+          "cleared_channels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "virtual_time_s": 6894.784327,
+          "average_time_s": 459.6522884666667,
+          "program_time_s": 1.0558192820753902,
+          "move_m": 26088.921642169702,
+          "measure_count": 270,
+          "switch_count": 240,
+          "failed_clears": 4,
+          "scan_count": 21,
+          "pair_negative_cuts": 4,
+          "optical_fallbacks": 0,
+          "directional_silences": 13,
+          "remaining_area_m2": 1.4349296274686127e-42,
+          "initial_mesh_nodes": 21
+        }
+      ]
+    }
+  ]
+}

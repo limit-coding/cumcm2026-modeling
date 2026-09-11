@@ -1,0 +1,44 @@
+{
+  "host": "limitdeMacBook-Pro-5.local",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.5 (v3.12.5:ff3bc82f7c9, Aug  7 2024, 05:32:06) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "cpu_count": 8,
+  "engine_file": "/Users/limit/\u6570\u5b66\u5efa\u6a21\u4f5c\u4e1a/new/output/B\u9898\u7b2c\u4e09\u95ee/simulator_v2/jammer_sim/engine.py",
+  "config": {
+    "policy": "adaptive",
+    "local": "pair",
+    "fraction": 0.4,
+    "share": true,
+    "opportunistic": false,
+    "prune": false,
+    "spacing": 999.0,
+    "offset_x": 0.0,
+    "offset_y": 0.0,
+    "rotation": 0.0,
+    "optical_threshold": 50,
+    "improve_route": true,
+    "search": "ring",
+    "inner_n": 8,
+    "outer_n": 12,
+    "inner_radius": 995.0,
+    "outer_radius": 1866.0,
+    "route_starts": 6,
+    "optical_fail_pair": true
+  },
+  "source": "synthetic_not_official",
+  "gpu_used": false,
+  "versions": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "shapely": "2.1.2"
+  },
+  "sha256": {
+    "/Users/limit/\u6570\u5b66\u5efa\u6a21\u4f5c\u4e1a/new/output/B\u9898\u7b2c\u56db\u95ee/server3090/code/validate_server4.py": "08a796cc8be2de6852e418cbdb5f0d6a231a0e099abda47bfdf1eeebaddbd0a8",
+    "/Users/limit/\u6570\u5b66\u5efa\u6a21\u4f5c\u4e1a/new/output/B\u9898\u7b2c\u4e09\u95ee/simulator_v2/jammer_sim/engine.py": "0b849a690146e5c0d28218e3b34dafdb2acdc754ef8f11e5f8525175a7341eb2",
+    "/Users/limit/\u6570\u5b66\u5efa\u6a21\u4f5c\u4e1a/new/output/B\u9898\u7b2c\u4e09\u95ee/simulator_v2/jammer_sim/scenario.py": "1ce83db860fb579ac7d4079e62e420bc0abbe4aabedbf49ec5b291a309493bd7",
+    "/Users/limit/\u6570\u5b66\u5efa\u6a21\u4f5c\u4e1a/new/output/B\u9898\u7b2c\u4e09\u95ee/simulator_v2/jammer_sim/client.py": "29e4907b43eb70cf274e10e8a57405e3a3cb684dd6891c088d241f43782e4ce6",
+    "/Users/limit/\u6570\u5b66\u5efa\u6a21\u4f5c\u4e1a/new/output/B\u9898\u7b2c\u56db\u95ee/code/controller4.py": "44bfc4d3b93b66916e9e6f2ae96be69fe85d8e970c9519c192baa6e7c6324d0f",
+    "/Users/limit/\u6570\u5b66\u5efa\u6a21\u4f5c\u4e1a/new/output/B\u9898\u7b2c\u56db\u95ee/code/geometry4.py": "90292627df9219702bb80622b40f9e5f73e87944dce03f861f1c8a0a95a8fe66",
+    "/Users/limit/\u6570\u5b66\u5efa\u6a21\u4f5c\u4e1a/new/output/B\u9898\u7b2c\u56db\u95ee/results/selected_config.json": "6bd4ccedbd57a3207f7a2bd0664a271b73c5bb2bbf2a0f06757db02f9200d6fd"
+  }
+}

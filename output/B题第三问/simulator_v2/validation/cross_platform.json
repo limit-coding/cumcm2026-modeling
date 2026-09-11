@@ -1,0 +1,50 @@
+{
+  "matched_jobs": 800,
+  "all_passed_both": true,
+  "evaluation_differences_excluding_wall_runtime": {
+    "movement_distance_m": {
+      "jobs": 292,
+      "sample_mac": 24273.55057133503,
+      "sample_linux": 24273.550571335025,
+      "max_abs_diff": 43.83001966017764
+    },
+    "average_clear_time_s": {
+      "jobs": 83,
+      "sample_mac": 428.707176125,
+      "sample_linux": 428.6571646875,
+      "max_abs_diff": 0.9228751875000398
+    },
+    "cost_seconds": {
+      "jobs": 83,
+      "sample_mac": {
+        "laser": 32.0,
+        "measure": 495.0,
+        "move": 5937.314818,
+        "optical": 297.0,
+        "switch": 98.0
+      },
+      "sample_linux": {
+        "laser": 32.0,
+        "measure": 495.0,
+        "move": 5936.514635,
+        "optical": 297.0,
+        "switch": 98.0
+      }
+    },
+    "virtual_time_s": {
+      "jobs": 83,
+      "sample_mac": 6859.314818,
+      "sample_linux": 6858.514635,
+      "max_abs_diff": 14.766003000000637
+    },
+    "accepted_actions": {
+      "jobs": 30,
+      "sample_mac": 230,
+      "sample_linux": 231,
+      "max_abs_diff": 2
+    }
+  },
+  "virtual_time_differences_by_error_model": {
+    "hashed": 83
+  }
+}

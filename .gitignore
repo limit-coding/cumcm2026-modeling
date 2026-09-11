@@ -1,0 +1,38 @@
+# Local configuration and credentials
+/new.yaml
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.claude/settings.local.json
+
+# OS, Python and tool caches
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+*.log
+*.cache-9
+fontcache/
+
+# Temporary work, downloads and packaged copies
+/tmp/
+*.downloading
+*.part
+*.zip
+*.7z
+*.whl
+*.mp4
+/output/Windows交接包/CUMCM2026B-Workspace/
+/output/B题第三问/交付包/B3算法运行包/
+
+# Bundled Windows simulator and browser runtime (install separately)
+/CUMCM2026Problems/B题/CUMCM2026B/Jammers-simulator-full/
+/CUMCM2026Problems/B题/CUMCM2026B/Jammers-simulator/

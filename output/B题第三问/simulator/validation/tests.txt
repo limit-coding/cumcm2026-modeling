@@ -1,0 +1,50 @@
+test_baseline_all_layouts_and_error_models (test_simulator.EndToEndTests.test_baseline_all_layouts_and_error_models) ... ok
+test_boundary_targets_and_near_origin (test_simulator.EndToEndTests.test_boundary_targets_and_near_origin) ... ok
+test_continuous_coverage_cell_corners (test_simulator.EndToEndTests.test_continuous_coverage_cell_corners) ... ok
+test_lost_response_retry_preserves_id_and_counts_once (test_simulator.EndToEndTests.test_lost_response_retry_preserves_id_and_counts_once) ... ok
+test_network_failure_remains_unknown (test_simulator.EndToEndTests.test_network_failure_remains_unknown) ... ok
+test_policy_never_receives_truth_bearing_error_or_radius (test_simulator.EndToEndTests.test_policy_never_receives_truth_bearing_error_or_radius) ... ok
+test_rejection_does_not_reset_client_state (test_simulator.EndToEndTests.test_rejection_does_not_reset_client_state) ... ok
+test_second_station_geometric_margin (test_simulator.EndToEndTests.test_second_station_geometric_margin) ... ok
+test_summary_detects_missing_and_corrupted_records (test_simulator.EndToEndTests.test_summary_detects_missing_and_corrupted_records) ... ok
+test_full_http_policy_matches_local (test_simulator.HttpTests.test_full_http_policy_matches_local) ... ok
+test_raw_http_contract (test_simulator.HttpTests.test_raw_http_contract) ... ok
+test_admitted_action_completes_when_real_deadline_crossed (test_simulator.LifecycleTests.test_admitted_action_completes_when_real_deadline_crossed) ... ok
+test_audit_disk_failure_ends_after_committed_action (test_simulator.LifecycleTests.test_audit_disk_failure_ends_after_committed_action) ... ok
+test_before_enter_and_repeated_enter (test_simulator.LifecycleTests.test_before_enter_and_repeated_enter) ... ok
+test_crossing_virtual_limit_completes_one_action (test_simulator.LifecycleTests.test_crossing_virtual_limit_completes_one_action) ... ok
+test_late_enter_returns_actual_remaining_seconds (test_simulator.LifecycleTests.test_late_enter_returns_actual_remaining_seconds) ... ok
+test_no_automatic_exit_when_all_targets_cleared (test_simulator.LifecycleTests.test_no_automatic_exit_when_all_targets_cleared) ... ok
+test_real_deadline_exactly (test_simulator.LifecycleTests.test_real_deadline_exactly) ... ok
+test_window_timeout_before_enter (test_simulator.LifecycleTests.test_window_timeout_before_enter) ... ok
+test_zero_clear_average_is_undefined (test_simulator.LifecycleTests.test_zero_clear_average_is_undefined) ... ok
+test_clear_boundary_and_single_removal (test_simulator.PhysicsTests.test_clear_boundary_and_single_removal) ... ok
+test_compass_and_wrap_rounding (test_simulator.PhysicsTests.test_compass_and_wrap_rounding) ... ok
+test_movement_is_microsecond_accumulation (test_simulator.PhysicsTests.test_movement_is_microsecond_accumulation) ... ok
+test_movement_uses_previous_clear_position (test_simulator.PhysicsTests.test_movement_uses_previous_clear_position) ... ok
+test_near_boundary (test_simulator.PhysicsTests.test_near_boundary) ... ok
+test_official_199_second_example (test_simulator.PhysicsTests.test_official_199_second_example) ... ok
+test_only_requested_channel_is_cleared (test_simulator.PhysicsTests.test_only_requested_channel_is_cleared) ... ok
+test_outside_domain_allowed (test_simulator.PhysicsTests.test_outside_domain_allowed) ... ok
+test_public_response_has_no_truth (test_simulator.PhysicsTests.test_public_response_has_no_truth) ... ok
+test_reception_boundary_and_fixed_radius (test_simulator.PhysicsTests.test_reception_boundary_and_fixed_radius) ... ok
+test_bad_channels (test_simulator.ProtocolTests.test_bad_channels) ... ok
+test_bad_coordinates (test_simulator.ProtocolTests.test_bad_coordinates) ... ok
+test_concurrent_different_action_rejected_same_action_waits (test_simulator.ProtocolTests.test_concurrent_different_action_rejected_same_action_waits) ... ok
+test_idempotency_immutable_response_and_conflicts (test_simulator.ProtocolTests.test_idempotency_immutable_response_and_conflicts) ... ok
+test_identifier_limits_and_format (test_simulator.ProtocolTests.test_identifier_limits_and_format) ... ok
+test_missing_unknown_and_mismatched_fields (test_simulator.ProtocolTests.test_missing_unknown_and_mismatched_fields) ... ok
+test_path_method_and_media (test_simulator.ProtocolTests.test_path_method_and_media) ... ok
+test_record_cap_local_assumption (test_simulator.ProtocolTests.test_record_cap_local_assumption) ... ok
+test_retried_clear_is_only_charged_once (test_simulator.ProtocolTests.test_retried_clear_is_only_charged_once) ... ok
+test_strict_json (test_simulator.ProtocolTests.test_strict_json) ... ok
+test_all_generated_scenarios_obey_q3 (test_simulator.ScenarioTests.test_all_generated_scenarios_obey_q3) ... ok
+test_error_stationarity_bound_and_channel_assumptions (test_simulator.ScenarioTests.test_error_stationarity_bound_and_channel_assumptions) ... ok
+test_invalid_scenes_rejected (test_simulator.ScenarioTests.test_invalid_scenes_rejected) ... ok
+test_repeated_observation_unchanged_after_other_actions (test_simulator.ScenarioTests.test_repeated_observation_unchanged_after_other_actions) ... ok
+test_scene_serialization_reproduces_all_data (test_simulator.ScenarioTests.test_scene_serialization_reproduces_all_data) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.474s
+
+OK
