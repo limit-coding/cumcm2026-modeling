@@ -1,0 +1,125 @@
+{
+  "valid": true,
+  "matched_files": [
+    "output/B题第三问/code/controller.py",
+    "output/B题第三问/code/geometry3.py",
+    "output/B题第一问/code/geometry.py",
+    "output/融合优化实验/guarded_policy.py"
+  ],
+  "reference41_sha256": "2f275bdde4e6e6699841658873f19f38336602cecac84e4facd25616bccec333",
+  "recipe01": {
+    "number": 1,
+    "id": "frozen",
+    "title": "当前主策略",
+    "description": "跨频道搜索与定位交错，共享测向、负信息裁剪、灵活搜索站和路径优化。",
+    "kind": "controller",
+    "aliases": [
+      "output/B题第三问/results/ranking_final.json#negative_lookahead_30"
+    ],
+    "evidence": [
+      {
+        "source": "output/B题第三问/results/ranking_final.json",
+        "name": "negative_lookahead_30",
+        "cases": 48,
+        "mean_s": 249.1462812711073,
+        "success_rate": 1.0
+      }
+    ],
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  "recipe41": {
+    "number": 41,
+    "id": "active_b_cost",
+    "title": "推荐：已验证 Policy B / λ=0",
+    "description": "原报告400场配对全清，平均245.10秒/目标，对照A为254.72；此入口使用相同锁定代码和参数。动态测向、多目标测量包和有界信息航点；本地体验仍使用自建v2，单局成绩不等于400场均值。",
+    "kind": "active",
+    "aliases": [],
+    "evidence": [],
+    "options": {
+      "lambda_info": 0.0,
+      "future_weight": 1.0,
+      "information_waypoints": true,
+      "dynamic_placement": true,
+      "voi": true,
+      "max_detour_m": 120.0,
+      "min_saving_s": 2.0,
+      "max_insertions": 2,
+      "risk_weight": 0.25,
+      "shortlist": 12
+    },
+    "version": "locked_b_v2",
+    "source_sha256": "2f275bdde4e6e6699841658873f19f38336602cecac84e4facd25616bccec333",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  "baseline_identity": [
+    {
+      "n": 13,
+      "seed": 110003000,
+      "valid": true,
+      "action_trace_sha256": "d53220b33ac951b518081d4eeca79f8725c0d2f60903a3473c1fe463d2dd9327"
+    },
+    {
+      "n": 15,
+      "seed": 110005000,
+      "valid": true,
+      "action_trace_sha256": "e71f2e520ca460f863244dcdb1410891500920a4abd543fe0f919845a6b31c72"
+    },
+    {
+      "n": 16,
+      "seed": 110006000,
+      "valid": true,
+      "action_trace_sha256": "4251a0621e592a1d10e4777e1a648fb690f14f846470108d80ffc294694a12f4"
+    },
+    {
+      "n": 10,
+      "seed": 110000000,
+      "valid": true,
+      "action_trace_sha256": "e6f321fc9c0d2f96118139d357c9cfe7ec086d19afbedc4373c0695e873a40d2"
+    },
+    {
+      "n": 11,
+      "seed": 110001000,
+      "valid": true,
+      "action_trace_sha256": "b58f4c861dbf06ee54cd780f886d45792b814f7204f93eb11a67fa48ab7d2715"
+    },
+    {
+      "n": 14,
+      "seed": 110004000,
+      "valid": true,
+      "action_trace_sha256": "34fa3bf5ee3d1eee9881432c515d6a547f9afbeef5bd3f4755a2d9d3b4d491e6"
+    },
+    {
+      "n": 12,
+      "seed": 110002000,
+      "valid": true,
+      "action_trace_sha256": "6d9c9344c341632f85684130e5e536a46348b0a8717732fd38b30153f6f9168d"
+    }
+  ],
+  "additional_runs": 7
+}
