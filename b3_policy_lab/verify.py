@@ -30,6 +30,7 @@ def main():
     dest.mkdir(exist_ok=True)
     parser=argparse.ArgumentParser()
     parser.add_argument('--policies', nargs='+')
+    parser.add_argument('--output', type=Path, help='Save new check evidence without replacing earlier reports')
     args=parser.parse_args()
     rows=[]
     policies=entries()
@@ -90,7 +91,7 @@ def main():
             pass
         else:
             raise AssertionError('Existing run must never be overwritten')
-    save(dest/('checks_additional.json' if args.policies else 'checks.json'),dict(scope='integration_smoke_not_benchmark',seed=42,layout='uniform',error_model='smooth',
+    save(args.output or dest/('checks_additional.json' if args.policies else 'checks.json'),dict(scope='integration_smoke_not_benchmark',seed=42,layout='uniform',error_model='smooth',
          policies=rows,historical_aliases_checked=29,network_failure_logging=True,no_overwrite=True,
          official_mode_tested='mock_http_only_not_native_windows_or_official_app'))
     print('All integration checks passed. Windows .cmd requires native verification by the user.')

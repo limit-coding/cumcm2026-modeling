@@ -143,12 +143,17 @@ class PolicyB(Controller):
                 if circle(bearing_clip(p,q,a))[1]>.85*r:continue
             prediction=self.prediction(ch,q)
             gain=self.options.future_weight*(overhead(p)-prediction['overhead'])+self.options.lambda_info*prediction['gain']
-            fee=5.+float(ch!=self.channel) # conservative per-extra switch allowance
+            # A mandatory primary is executed first, so it changes the channel
+            # before the extra bundle. With no primary, put the current channel
+            # first below; every subsequent distinct channel incurs one switch.
+            bundle_start=self.channel if exclude is None else exclude
+            fee=5.+float(ch!=bundle_start)
             worth=gain-fee
             if (self.options.voi and worth>self.options.min_saving_s) or (not self.options.voi and prediction['gain']>math.log(2) and r-prediction['radius']>35):
                 channels.append(ch);net+=fee-gain
                 detail.append(dict(channel=ch,benefit_s=gain,fee_s=fee,**prediction))
-        if self.channel in channels:channels.remove(self.channel);channels.insert(0,self.channel)
+        bundle_start=self.channel if exclude is None else exclude
+        if bundle_start in channels:channels.remove(bundle_start);channels.insert(0,bundle_start)
         return channels,net,detail
 
     def measured(self,ch,q):

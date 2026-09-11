@@ -20,7 +20,7 @@ def save(path, data):
 
 
 def source_hashes():
-    paths = list(HERE.glob('*.py')) + [HERE/'catalog.json', ROOT/'run_b3_policy.py']
+    paths = list(HERE.glob('*.py')) + [HERE/'catalog.json', HERE/'active_snapshot_source.json', ROOT/'run_b3_policy.py']
     paths += list((ROOT/'policy_experiments').glob('*.py'))
     paths += list((B3/'simulator_v2/jammer_sim').glob('*.py'))
     paths += [B3/'code/controller.py', B3/'code/geometry3.py', ROOT/'output/B题第一问/code/geometry.py']

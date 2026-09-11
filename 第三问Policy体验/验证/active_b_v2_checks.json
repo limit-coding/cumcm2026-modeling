@@ -1,0 +1,39 @@
+{
+  "scope": "integration_smoke_not_benchmark",
+  "seed": 42,
+  "layout": "uniform",
+  "error_model": "smooth",
+  "policies": [
+    {
+      "policy": "active_b_cost",
+      "local_passed": true,
+      "official_mock_passed": true,
+      "equivalent_actions_and_observations": true,
+      "cleared_count": 15,
+      "average_time_s": 187.02605146666667,
+      "failed_clear_count": 0
+    },
+    {
+      "policy": "active_b_balanced",
+      "local_passed": true,
+      "official_mock_passed": true,
+      "equivalent_actions_and_observations": true,
+      "cleared_count": 15,
+      "average_time_s": 187.09735659999998,
+      "failed_clear_count": 0
+    },
+    {
+      "policy": "active_b_information",
+      "local_passed": true,
+      "official_mock_passed": true,
+      "equivalent_actions_and_observations": true,
+      "cleared_count": 15,
+      "average_time_s": 187.09735659999998,
+      "failed_clear_count": 0
+    }
+  ],
+  "historical_aliases_checked": 29,
+  "network_failure_logging": true,
+  "no_overwrite": true,
+  "official_mode_tested": "mock_http_only_not_native_windows_or_official_app"
+}

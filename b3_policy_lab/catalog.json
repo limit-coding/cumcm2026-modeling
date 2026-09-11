@@ -1180,8 +1180,8 @@
   {
     "number": 41,
     "id": "active_b_cost",
-    "title": "主动感知 B / 信息权重0",
-    "description": "动态测向位置、多目标测量包和有界信息航点；体验快照，尚不代表正式优胜配置。保持保证接收，不是第二问主动no_signal。",
+    "title": "推荐：已验证 Policy B / λ=0",
+    "description": "原报告400场配对全清，平均245.10秒/目标，对照A为254.72；此入口使用相同锁定代码和参数。动态测向、多目标测量包和有界信息航点；本地体验仍使用自建v2，单局成绩不等于400场均值。",
     "kind": "active",
     "aliases": [],
     "evidence": [],
@@ -1197,6 +1197,8 @@
       "risk_weight": 0.25,
       "shortlist": 12
     },
+    "version": "locked_b_v2",
+    "source_sha256": "2f275bdde4e6e6699841658873f19f38336602cecac84e4facd25616bccec333",
     "config": {
       "policy": "adaptive",
       "local": "lookahead",
@@ -1215,8 +1217,8 @@
   {
     "number": 42,
     "id": "active_b_balanced",
-    "title": "主动感知 B / 信息权重2",
-    "description": "动态测向位置、多目标测量包和有界信息航点；体验快照，尚不代表正式优胜配置。保持保证接收，不是第二问主动no_signal。",
+    "title": "Policy B 权重对照 / λ=2",
+    "description": "与41号共用锁定B代码，仅改变额外信息奖励权重；用于体验对照，不是400场正式胜者配置。动态测向、多目标测量包和有界信息航点；本地体验仍使用自建v2，单局成绩不等于400场均值。",
     "kind": "active",
     "aliases": [],
     "evidence": [],
@@ -1232,6 +1234,8 @@
       "risk_weight": 0.25,
       "shortlist": 12
     },
+    "version": "locked_b_v2",
+    "source_sha256": "2f275bdde4e6e6699841658873f19f38336602cecac84e4facd25616bccec333",
     "config": {
       "policy": "adaptive",
       "local": "lookahead",
@@ -1250,8 +1254,8 @@
   {
     "number": 43,
     "id": "active_b_information",
-    "title": "主动感知 B / 信息权重5",
-    "description": "动态测向位置、多目标测量包和有界信息航点；体验快照，尚不代表正式优胜配置。保持保证接收，不是第二问主动no_signal。",
+    "title": "Policy B 权重对照 / λ=5",
+    "description": "与41号共用锁定B代码，仅改变额外信息奖励权重；用于体验对照，不是400场正式胜者配置。动态测向、多目标测量包和有界信息航点；本地体验仍使用自建v2，单局成绩不等于400场均值。",
     "kind": "active",
     "aliases": [],
     "evidence": [],
@@ -1267,6 +1271,8 @@
       "risk_weight": 0.25,
       "shortlist": 12
     },
+    "version": "locked_b_v2",
+    "source_sha256": "2f275bdde4e6e6699841658873f19f38336602cecac84e4facd25616bccec333",
     "config": {
       "policy": "adaptive",
       "local": "lookahead",

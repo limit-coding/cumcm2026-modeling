@@ -46,9 +46,9 @@
 | 38 | [38_history_negative_lookahead_160](Mac/38_history_negative_lookahead_160.command) | 负信息裁剪 / lookahead / 侧移160m | negative_lookahead_160：48场均值258.06s，成功率100% |
 | 39 | [39_history_negative_center_60](Mac/39_history_negative_center_60.command) | 负信息裁剪 / center / 侧移60m | negative_center_60：48场均值260.11s，成功率100% |
 | 40 | [40_controller_defaults](Mac/40_controller_defaults.command) | 控制器代码默认参数 | 代码默认配置，不视为独立调优结果 |
-| 41 | [41_active_b_cost](Mac/41_active_b_cost.command) | 主动感知 B / 信息权重0 | 新主动感知体验快照；权重来自 active_policy_b/train_options.json，非正式胜者 |
-| 42 | [42_active_b_balanced](Mac/42_active_b_balanced.command) | 主动感知 B / 信息权重2 | 新主动感知体验快照；权重来自 active_policy_b/train_options.json，非正式胜者 |
-| 43 | [43_active_b_information](Mac/43_active_b_information.command) | 主动感知 B / 信息权重5 | 新主动感知体验快照；权重来自 active_policy_b/train_options.json，非正式胜者 |
+| 41 | [41_active_b_cost](Mac/41_active_b_cost.command) | 推荐：已验证 Policy B / λ=0 | 锁定B：原报告400场全清，245.10s/目标，357胜43负；推荐先体验 |
+| 42 | [42_active_b_balanced](Mac/42_active_b_balanced.command) | Policy B 权重对照 / λ=2 | 锁定B同源权重对照；λ=2/5来自48场训练，不冒用λ=0的400场成绩 |
+| 43 | [43_active_b_information](Mac/43_active_b_information.command) | Policy B 权重对照 / λ=5 | 锁定B同源权重对照；λ=2/5来自48场训练，不冒用λ=0的400场成绩 |
 
 ## 去重与命名说明
 
@@ -56,7 +56,8 @@
 - 两批的 `baseline` 参数相同，均指七点扫描控制器；不是原始九点网格基线。
 - 第二批 `full_a2400` = 第三批 `previous_best`。
 - 第三批 `negative_lookahead_30` = 当前 `frozen`。
-- 41–43 是 `active_policy_b/policy.py` 的体验快照，指纹见 `b3_policy_lab/active_snapshot_source.json`；不随正在开发的原文件自动变化。它保持保证接收，与第二问允许 no_signal 的 Policy B 不同。
+- 41 是本轮400场验证过的锁定B（λ=0），42–43保留λ=2/5权重对照；源码和完整参数指纹见 `b3_policy_lab/active_snapshot_source.json`。保持保证接收，与第二问允许 no_signal 的 Policy B 不同。
+- 历史 Benchmark1000 对应更新前快照，不是新版本的重新测评；旧实现和配方保存在 `b3_policy_lab/archive/pre_locked_b/`。
 - `controller_defaults` 只代表当前代码默认值，不冒充已跑过的历史配置。
 - 环搜索半径、补扫阈值、侧移长度等参数变体也逐个提供脚本，方便完整体验。
 
@@ -66,13 +67,14 @@
 |---|---|
 | 第二问 Policy A（保证接收） | 第二問已有固定第二点优化；第三问主策略包含保证接收的定位思路，但不能把第二问最优第二点等同于整局最短时间。 |
 | 第二问 Policy B（主动允许 no_signal） | `output/B题第二问/code/active_policy.py` 有联合状态和首次扇形选点；对应报告第7节明确尚未完成第三问控制器。需要后续非凸/联合状态更新、连续清除证书和搜索调度。 |
-| 主动感知 B 后续消融 | 41–43 已接入本次出现的完整实现快照；原 PROTOCOL 还讨论了禁航点、禁动态位置、禁 VOI 消融，尚未作为已完成实验宣称效果。 |
+| Policy C / 主动感知后续改进 | B 已完成400场配对及1600次消融。动态布站和航点有总体收益；C尚未实现，41号仍为已验证B。 |
 | 面积代理 / 第二问 FIM固定选点迁移 | 第二问相关几何目标尚未独立接入整局；主动感知 B 已将 FIM 用作候选位置排序，见41–43，不能混称为同一实现。 |
 
 这些方向保留供体验后讨论，不放置会悄悄退回主策略的假入口。本次范围是整理并打通已有实现；未联网扩展文献，也未声称穷尽所有可能策略。
 
 ## 证据入口
 
+- [锁定B版本说明与成绩口径](../b3_policy_lab/ACTIVE_B.md)
 - [12策略既有配对报告](../policy_experiments/FINAL_REPORT.md)
 - [三批原优化脚本](../output/B题第三问/code/optimize3.py)（不要为体验运行优化脚本，它们会重写选定配置）
 - [完整参数、别名和成绩来源](../b3_policy_lab/catalog.json)
