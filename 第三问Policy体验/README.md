@@ -1,8 +1,8 @@
 # 第三问：自己跑 Policy
 
-已有便携压缩包 `第三问Policy体验包.zip`，解压即可获得运行所需代码、两平台入口和说明；不含 Python 环境、官方模拟器及旧实验大日志。解压后在 `B3-Policy-Experience` 根目录安装依赖，再打开其中的 `第三问Policy体验`。
+便携压缩包 `第三问Policy体验包.zip` 已更新为 72 策略版本，包含新增 44–72 号的完整依赖。解压可获得运行所需代码、两平台入口和说明；不含 Python 环境、官方模拟器及旧实验大日志。解压后在 `B3-Policy-Experience` 根目录安装依赖，再打开其中的 `第三问Policy体验`。
 
-已经整理出 **43 种可运行 Policy，Mac 和 Windows 各有 43 个独立启动脚本**。历史上快的、慢的、简单基线、调参变体都保留；同配置的旧名字合并为别名。完整解释见 [Policy 完整清单](Policy完整清单.md)。
+已经整理出 **72 种可运行 Policy，Mac 和 Windows 各有 72 个独立启动脚本**。历史上快的、慢的、简单基线、调参变体都保留；同配置的旧名字合并为别名。完整解释见 [Policy 完整清单](Policy完整清单.md)。
 
 **现在先体验 41 号：已更新为这次验证过的 Policy B（λ=0）。** Mac 双击 [41_active_b_cost.command](Mac/41_active_b_cost.command)，Windows 双击 [41_active_b_cost.cmd](Windows/41_active_b_cost.cmd)。原报告400场中全清，平均245.10秒/目标，A为254.72；01号A继续保留，方便在相同场景对比。
 
@@ -21,6 +21,18 @@
 | 7 | 10 `pdf_hybrid_frozen` | 顺路则清除，否则留到最后 |
 
 13、14 是原始九点扫描/网格尝试基线，可能发生多次失败清除；这些是策略行为，会照实计入耗时。15–40 是历史调参方案。41–43 是独立主动感知 B 的三个信息权重（0、2、5）；它保持保证接收，和第二问主动 no_signal 方案不同。B的400场成绩来自原模拟器；这里Mac体验沿用自建v2，不将两套场景成绩混为一谈。
+
+## GitHub 新增策略（2026-09-11）
+
+新增 44–72 号，01–43 的编号和配方保持原样。包括 3 种定位增量、4 种扫描密度、4 种逐频道双 Policy、7 种交替点组、8 种融合消融和 3 种数量上界/最终融合策略。上游重复出现的 strong7/base7 共用 01 号；tri_pool 只登记一次。
+
+最终融合版为 [72_github_guarded_all.command](Mac/72_github_guarded_all.command)，Windows 对应 [72_github_guarded_all.cmd](Windows/72_github_guarded_all.cmd)。新策略统一使用自建 v2，31 策略 × 200 场景的本次测评见 [新增策略测评](Benchmark新增策略/README.md)。原上游 Windows 成绩保存在各实验目录，不能直接与 v2 本轮分数混排。
+
+```bash
+python3 -B run_b3_policy.py --policy github_guarded_all --seed 42 --no-open
+```
+
+新增模块也需随项目完整复制；可使用已更新的便携包，或执行 `python3 -B -m b3_policy_lab.build_bundle` 重新生成。
 
 ## Mac：双击一局，打开回放
 
@@ -72,7 +84,7 @@ py -3 -m venv .venv
 .\.venv\Scripts\python.exe -B -X utf8 run_b3_policy.py --policy pdf_deferred_gain --backend official --check
 ```
 
-**验证边界：这次在 Mac 上验证了共同 Python 入口与模拟的官方 HTTP 连接方式；未在原生 Windows 或真实官方模拟器上替你跑这 43 个新入口。** 因此官方效果留给你手动体验，不能把自建结果当成官方成绩。
+**验证边界：这次在 Mac 上验证了共同 Python 入口与模拟的官方 HTTP 连接方式；未在原生 Windows 或真实官方模拟器上替你跑这些入口。** 因此官方效果留给你手动体验，不能把自建结果当成官方成绩。
 
 ## 结果在哪里，之后发我什么
 

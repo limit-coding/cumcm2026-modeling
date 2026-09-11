@@ -20,10 +20,12 @@ def save(path, data):
 
 
 def source_hashes():
+    from .github_strategies import source_files as github_sources
     paths = list(HERE.glob('*.py')) + [HERE/'catalog.json', HERE/'active_snapshot_source.json', ROOT/'run_b3_policy.py']
     paths += list((ROOT/'policy_experiments').glob('*.py'))
     paths += list((B3/'simulator_v2/jammer_sim').glob('*.py'))
     paths += [B3/'code/controller.py', B3/'code/geometry3.py', ROOT/'output/B题第一问/code/geometry.py']
+    paths += github_sources() + list((ROOT/'output/B题第四问/code').glob('*.py'))
     return {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
 
 
@@ -72,6 +74,9 @@ def execute(entry, out, *, scenario=None, base_url=None, robot_id='local-robot',
         robot = Robot(HttpTransport(base_url, timeout=5), robot_id=robot_id, log=event_log)
         policy = build(entry, robot, decisions)
         result = policy.run()
+        if not result.get('complete'):
+            error = str(result.get('stop_reason') or 'Policy returned incomplete without a reason')
+            (out/'error.txt').write_text(error + '\n', encoding='utf-8')
     except (Exception, KeyboardInterrupt) as exc:
         interrupted = isinstance(exc, KeyboardInterrupt)
         error = f'{type(exc).__name__}: {exc}'

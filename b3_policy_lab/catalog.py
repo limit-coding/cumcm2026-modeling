@@ -15,6 +15,9 @@ def get(name):
 
 
 def build(entry, robot, log):
+    if entry['kind'] == 'github':
+        from .github_strategies import build as build_github
+        return build_github(entry, robot, log)
     if entry['kind'] == 'grid':
         from jammer_sim.baseline import run
 

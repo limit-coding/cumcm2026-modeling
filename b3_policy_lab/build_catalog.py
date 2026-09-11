@@ -67,6 +67,8 @@ def main():
         add('active_b_'+name, title, description+'动态测向、多目标测量包和有界信息航点；本地体验仍使用自建v2，单局成绩不等于400场均值。',
             'active', frozen, options={**provenance['selected_options'], 'lambda_info': weight},
             version=provenance['version'], source_sha256=provenance['sha256'])
+    from .github_strategies import add_recipes
+    add_recipes(add, frozen)
     (HERE/'catalog.json').write_text(json.dumps(items,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     dest = ROOT/'第三问Policy体验'
     rows = ['# 第三问 Policy 完整清单', '',
@@ -87,7 +89,8 @@ def main():
             evidence=('锁定B：原报告400场全清，245.10s/目标，357胜43负；推荐先体验' if row['id']=='active_b_cost' else
                       '锁定B同源权重对照；λ=2/5来自48场训练，不冒用λ=0的400场成绩')
         if not evidence:
-            evidence='旧模拟器基线（有意允许多次试清除）' if row['kind']=='grid' else '代码默认配置，不视为独立调优结果'
+            evidence=('GitHub 新增；v2 配对测评见 Benchmark新增策略' if row['kind']=='github' else
+                      '旧模拟器基线（有意允许多次试清除）' if row['kind']=='grid' else '代码默认配置，不视为独立调优结果')
         rows.append(f"| {row['number']:02d} | [{stem}](Mac/{stem}.command) | {row['title']} | {evidence} |")
     rows += ['', '## 去重与命名说明', '',
              '- 第一批 `r1125_a2400` = 第二批 `fixed_selected`。',

@@ -6,7 +6,10 @@ from . import ROOT, B3, HERE
 
 
 def main():
-    paths={ROOT/'run_b3_policy.py'}
+    from .github_strategies import source_files as github_sources
+    paths={ROOT/'run_b3_policy.py', ROOT/'启动第三问融合版官方演练.cmd', ROOT/'Windows一键运行说明.md'}
+    paths.update(github_sources())
+    paths.update((ROOT/'output/B题第四问/code').glob('*.py'))
     for directory in [HERE, ROOT/'policy_experiments', B3/'code', B3/'simulator_v2/jammer_sim']:
         paths.update(directory.glob('*.py'))
     paths.update(HERE.glob('*.json'))

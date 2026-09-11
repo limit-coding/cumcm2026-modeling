@@ -1,5 +1,23 @@
 # Windows 一键运行
 
+## 新融合策略：72 号 guarded_all
+
+更新仓库后，在官方模拟器登录并开始「问题3演练测试」，等倒计时结束，再双击根目录 [启动第三问融合版官方演练.cmd](启动第三问融合版官方演练.cmd)。这个入口运行 72 号 `github_guarded_all`；也可直接打开 `第三问Policy体验/Windows/72_github_guarded_all.cmd`。
+
+已有可用 `.venv` 时直接运行。首次使用可执行：
+
+```powershell
+py -3 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r "output\B题第三问\requirements.txt"
+.\.venv\Scripts\python.exe -B -X utf8 run_b3_policy.py --policy github_guarded_all --backend official --check
+```
+
+脚本按提示填写队号、案例编码并确认接口就绪后运行。结果保存在 `第三问Policy体验/运行结果/official/github_guarded_all/`。下一局先在官方界面重新启动演练，再运行脚本。
+
+根目录原有 `启动第三问融合优化.cmd` 用于本地合成场景。72 号本轮完成 200 场 v2 测评和本地模拟的官方 HTTP 接口等价检查，尚未在真实 Windows 官方模拟器上验证；[本轮结果](第三问Policy体验/Benchmark新增策略/README.md)单独保存。
+
+## 原有入口
+
 需要连续自动测试时，双击根目录 `自动批量官方演练.cmd`。登录官方模拟器后，可自动开始下一局、切换第三问策略、核对官方总数并保存汇总；也支持第四问连续演练。详见 [自动批量演练说明](official_batch/README.md)。以下四个入口仍用于单局运行。
 
 四个启动脚本都在项目根目录，双击即可。当前电脑的 Python 环境已配好。

@@ -101,8 +101,8 @@ def write_report(suite, result, manifest):
     def label(name):
         if name is None:return '无合格候选'
         p=by_name[name];return f"{p['number']:02d} `{name}`"
-    lines=['# 第三问 43 Policy 配对 Benchmark','',
-        f'本次使用自建 v2，**{n} 个 Policy × {cases} 个相同场景 = {n*cases:,} 局**。策略是已交付43个体验入口对应的原配方与主动感知快照。没有在本批测试中调参、剔除弱策略或修改模拟器规则。','',
+    lines=[f'# 第三问 {n} Policy 配对 Benchmark','',
+        f'本次使用自建 v2，**{n} 个 Policy × {cases} 个相同场景 = {n*cases:,} 局**。策略及来源以本次 manifest 的完整配方为准，对应体验入口编号。没有在本批测试中调参、剔除弱策略或修改模拟器规则。','',
         f"- 平均效率最佳：{label(w['mean'])}。",
         f"- 尾部稳定性最佳（P95最低）：{label(w['p95'])}。",
         f"- 本批最坏场景耗时最低：{label(w['worst'])}。",
@@ -123,7 +123,7 @@ def write_report(suite, result, manifest):
         a,b=p['halves'];ci=p['vs_frozen']['improvement_ci95_pct']
         ci_text=f'[{f(ci[0])}%, {f(ci[1])}%]' if ci else '—'
         lines.append(f"| {p['number']:02d} `{p['policy']}` | {a.get('mean_rank','—')} | {f(a['mean'])} | {b.get('mean_rank','—')} | {f(b['mean'])} | {f(a['improvement_pct'])}% | {f(b['improvement_pct'])}% | {ci_text} |")
-    lines += ['', '正改善表示更快。区间按种子簇进行10000次配对bootstrap，保留同种子下布局/误差相关性；43个候选属于探索性比较，未做多重比较校正。少量领先、区间跨零或两半方向反复，均不应当作稳定升级证据。', '',
+    lines += ['', '正改善表示更快。区间按种子簇进行10000次配对bootstrap，保留同种子下布局/误差相关性；多个候选属于探索性比较，未做多重比较校正。少量领先、区间跨零或两半方向反复，均不应当作稳定升级证据。', '',
               '## 分层与最坏退化','',
               '| 编号 / Policy | uniform mean | boundary mean | clustered mean | minimum radius mean | 对主策略最坏退化 s/目标 |',
               '|---|---:|---:|---:|---:|---:|']
@@ -135,15 +135,15 @@ def write_report(suite, result, manifest):
               f"- 新种子 {manifest['spec']['seed_start']}–{manifest['spec']['seed_start']+manifest['spec']['seed_count']-1}，共{result['seed_clusters']}个种子簇；每种布局/误差等权，不代表官方隐藏场景分布。",
               '- 不在相同确定性种子上机械重复1000次；本轮使用不同场景。相同地点的误差固定，策略的排名采样种子也固定。',
               '- 100%测试通过只表示本批观测结果，不等于所有可能场景可靠性保证；1000场也不是1000个独立种子，统计按种子簇处理。',
-              '- 保留原1200秒程序时限、360000秒虚拟时限及全部动作计时。主批量使用同一个Session的LocalTransport减少HTTP开销；服务器pilot对HTTP做动作/观测/虚拟时间等价核验。',
+              '- 保留原1200秒程序时限、360000秒虚拟时限及全部动作计时。主批量使用同一个Session的LocalTransport减少HTTP开销；传输等价检查另存于验证目录。',
               '- 策略只接收公开动作接口；独立评估器在结束后核对总数、清除率、日志与微秒计账。每个策略读取同一份落盘场景，场景哈希逐场核对。',
-              '- 程序实际耗时含服务器并发负载与日志收集；与虚拟耗时分开，不能直接外推Windows HTTP墙钟时间。',
+              '- 程序实际耗时含本机并发负载与日志收集；与虚拟耗时分开，不能直接外推Windows HTTP墙钟时间。',
               '- 用户在官方观察到的180–280秒来自另一批未知场景，本榜不将其当作配对参照，也不声称模拟器已精准复刻官方分布。', '',
               '## 复核材料','',
               '- `leaderboard.json`：全部指标与失败清单。',
               '- `../rows.json`：全部逐场指标与场景/策略/日志哈希。',
               '- `../manifest.json`、`../case_manifest.json`、`../source/`：运行规格、环境、场景索引与冻结源码。',
-              '- 服务器 `../runs/<policy>/<case>/trace.json.gz`：完整动作、响应、决策和独立真值，保留失败局。',
+              '- `../runs/<policy>/<case>/trace.json.gz`：完整动作、响应、决策和独立真值，保留失败局。',
               '- `../audit.json`：全量日志重算和计账核验。',
               '',f"环境：Python {manifest['environment']['python'].split()[0]}，NumPy {manifest['environment']['numpy']}，SciPy {manifest['environment']['scipy']}，Shapely {manifest['environment']['shapely']}。",'']
     (out/'Benchmark.md').write_text('\n'.join(lines),encoding='utf-8')
@@ -159,7 +159,7 @@ def charts(out,result):
     mean=[p['metrics']['average_time_s']['mean'] for p in ps]
     p95=[p['metrics']['average_time_s']['p95'] for p in ps]
     y=np.arange(len(ps))
-    colors=[{'controller':'#3976ac','experiment':'#bd7533','grid':'#878d94','active':'#349775'}[p['kind']] for p in ps]
+    colors=[{'controller':'#3976ac','experiment':'#bd7533','grid':'#878d94','active':'#349775','github':'#9467bd'}[p['kind']] for p in ps]
     with plt.rc_context({'font.family':'DejaVu Sans','font.size':9}):
         fig,ax=plt.subplots(figsize=(12,15),layout='constrained')
         ax.hlines(y,mean,p95,color=colors,alpha=.55,lw=2)

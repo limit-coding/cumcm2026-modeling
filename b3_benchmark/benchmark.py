@@ -35,11 +35,14 @@ def atomic_json(path, data):
 
 
 def source_files():
+    from b3_policy_lab.github_strategies import source_files as github_sources
     paths=[]
     for folder in ('b3_benchmark','b3_policy_lab','policy_experiments','output/B题第三问/simulator_v2/jammer_sim'):
         paths.extend((ROOT/folder).glob('*.py'))
     paths += [ROOT/'b3_benchmark/pre_registration.json', ROOT/'b3_policy_lab/catalog.json', B3/'code/controller.py', B3/'code/geometry3.py',ROOT/'output/B题第一问/code/geometry.py']
-    return sorted(paths)
+    paths += github_sources()
+    paths += list((ROOT/'output/B题第四问/code').glob('*.py'))
+    return sorted(set(paths))
 
 
 def fingerprint():
@@ -77,13 +80,13 @@ def run_one(suite, recipe, case_name, backend='local'):
     else:
         transport=LocalTransport(session.dispatch)
     robot=Robot(transport,log=events.append,prefix='benchmark')
-    policy=build(recipe,robot,decisions.append)
     started=time.monotonic()
     result={'complete':False,'stop_reason':'not_started'}
     error=None
     old_signal=signal.signal(signal.SIGALRM,timeout_handler)
     signal.setitimer(signal.ITIMER_REAL,Limits().real_s+30)
     try:
+        policy=build(recipe,robot,decisions.append)
         result=policy.run()
     except (Exception,HardTimeout) as exc:
         error=traceback.format_exc()

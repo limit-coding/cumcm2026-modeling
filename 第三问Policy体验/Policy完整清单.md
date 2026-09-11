@@ -1,6 +1,6 @@
 # 第三问 Policy 完整清单
 
-共 43 种可运行策略。每行都有同编号 Mac `.command` 和 Windows `.cmd`。历史参数按 Config 补全后去重，原名全部保留在 catalog.json。
+共 72 种可运行策略。每行都有同编号 Mac `.command` 和 Windows `.cmd`。历史参数按 Config 补全后去重，原名全部保留在 catalog.json。
 
 下表的历史均值来自不同训练集或验证集，**不能跨批次直接排名**。只用于了解既往尝试；实际比较请亲自跑相同场景。
 
@@ -49,6 +49,35 @@
 | 41 | [41_active_b_cost](Mac/41_active_b_cost.command) | 推荐：已验证 Policy B / λ=0 | 锁定B：原报告400场全清，245.10s/目标，357胜43负；推荐先体验 |
 | 42 | [42_active_b_balanced](Mac/42_active_b_balanced.command) | Policy B 权重对照 / λ=2 | 锁定B同源权重对照；λ=2/5来自48场训练，不冒用λ=0的400场成绩 |
 | 43 | [43_active_b_information](Mac/43_active_b_information.command) | Policy B 权重对照 / λ=5 | 锁定B同源权重对照；λ=2/5来自48场训练，不冒用λ=0的400场成绩 |
+| 44 | [44_github_exact](Mac/44_github_exact.command) | 定位增量 / exact | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 45 | [45_github_center](Mac/45_github_center.command) | 定位增量 / center | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 46 | [46_github_center_exact](Mac/46_github_center_exact.command) | 定位增量 / center_exact | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 47 | [47_github_common8](Mac/47_github_common8.command) | 扫描点密度 / common8 | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 48 | [48_github_common9](Mac/48_github_common9.command) | 扫描点密度 / common9 | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 49 | [49_github_free8](Mac/49_github_free8.command) | 扫描点密度 / free8 | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 50 | [50_github_free9](Mac/50_github_free9.command) | 扫描点密度 / free9 | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 51 | [51_github_p1_fixed](Mac/51_github_p1_fixed.command) | 逐频道双 Policy / p1_fixed | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 52 | [52_github_p2_fixed](Mac/52_github_p2_fixed.command) | 逐频道双 Policy / p2_fixed | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 53 | [53_github_p1_dynamic](Mac/53_github_p1_dynamic.command) | 逐频道双 Policy / p1_dynamic | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 54 | [54_github_p2_dynamic](Mac/54_github_p2_dynamic.command) | 逐频道双 Policy / p2_dynamic | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 55 | [55_github_tri_pool](Mac/55_github_tri_pool.command) | 交替点组 / tri_pool | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 56 | [56_github_tri_stage](Mac/56_github_tri_stage.command) | 交替点组 / tri_stage | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 57 | [57_github_tri_adaptive](Mac/57_github_tri_adaptive.command) | 交替点组 / tri_adaptive | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 58 | [58_github_square_pool](Mac/58_github_square_pool.command) | 交替点组 / square_pool | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 59 | [59_github_square_stage](Mac/59_github_square_stage.command) | 交替点组 / square_stage | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 60 | [60_github_square_adaptive](Mac/60_github_square_adaptive.command) | 交替点组 / square_adaptive | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 61 | [61_github_square_rr](Mac/61_github_square_rr.command) | 交替点组 / square_rr | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 62 | [62_github_hybrid](Mac/62_github_hybrid.command) | 融合优化消融 / hybrid | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 63 | [63_github_region](Mac/63_github_region.command) | 融合优化消融 / region | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 64 | [64_github_route](Mac/64_github_route.command) | 融合优化消融 / route | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 65 | [65_github_step](Mac/65_github_step.command) | 融合优化消融 / step | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 66 | [66_github_region_route](Mac/66_github_region_route.command) | 融合优化消融 / region_route | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 67 | [67_github_region_step](Mac/67_github_region_step.command) | 融合优化消融 / region_step | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 68 | [68_github_route_step](Mac/68_github_route_step.command) | 融合优化消融 / route_step | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 69 | [69_github_all](Mac/69_github_all.command) | 融合优化消融 / all | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 70 | [70_github_bound_original](Mac/70_github_bound_original.command) | 数量上界 / bound_original | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 71 | [71_github_bound_all](Mac/71_github_bound_all.command) | 数量上界 / bound_all | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
+| 72 | [72_github_guarded_all](Mac/72_github_guarded_all.command) | 最终融合推荐 / guarded_all | GitHub 新增；v2 配对测评见 Benchmark新增策略 |
 
 ## 去重与命名说明
 

@@ -1287,5 +1287,858 @@
       "share_measurements": true,
       "use_negative_information": true
     }
+  },
+  {
+    "number": 44,
+    "id": "github_exact",
+    "title": "定位增量 / exact",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "improved",
+    "variant": "exact",
+    "options": {
+      "exact_clear": true,
+      "center": false
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 45,
+    "id": "github_center",
+    "title": "定位增量 / center",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "improved",
+    "variant": "center",
+    "options": {
+      "exact_clear": false,
+      "center": true
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 46,
+    "id": "github_center_exact",
+    "title": "定位增量 / center_exact",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "improved",
+    "variant": "center_exact",
+    "options": {
+      "exact_clear": true,
+      "center": true
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 47,
+    "id": "github_common8",
+    "title": "扫描点密度 / common8",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "density",
+    "variant": "common8",
+    "options": {
+      "total": 8,
+      "free": false
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 48,
+    "id": "github_common9",
+    "title": "扫描点密度 / common9",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "density",
+    "variant": "common9",
+    "options": {
+      "total": 9,
+      "free": false
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 49,
+    "id": "github_free8",
+    "title": "扫描点密度 / free8",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "density",
+    "variant": "free8",
+    "options": {
+      "total": 8,
+      "free": true
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 50,
+    "id": "github_free9",
+    "title": "扫描点密度 / free9",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "density",
+    "variant": "free9",
+    "options": {
+      "total": 9,
+      "free": true
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 51,
+    "id": "github_p1_fixed",
+    "title": "逐频道双 Policy / p1_fixed",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "sequential",
+    "variant": "p1_fixed",
+    "options": {
+      "deferred": false,
+      "dynamic": false
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 52,
+    "id": "github_p2_fixed",
+    "title": "逐频道双 Policy / p2_fixed",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "sequential",
+    "variant": "p2_fixed",
+    "options": {
+      "deferred": true,
+      "dynamic": false
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 53,
+    "id": "github_p1_dynamic",
+    "title": "逐频道双 Policy / p1_dynamic",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "sequential",
+    "variant": "p1_dynamic",
+    "options": {
+      "deferred": false,
+      "dynamic": true
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 54,
+    "id": "github_p2_dynamic",
+    "title": "逐频道双 Policy / p2_dynamic",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "sequential",
+    "variant": "p2_dynamic",
+    "options": {
+      "deferred": true,
+      "dynamic": true
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 55,
+    "id": "github_tri_pool",
+    "title": "交替点组 / tri_pool",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "group",
+    "variant": "tri_pool",
+    "options": {
+      "m": 3,
+      "mode": "pool"
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 56,
+    "id": "github_tri_stage",
+    "title": "交替点组 / tri_stage",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "group",
+    "variant": "tri_stage",
+    "options": {
+      "m": 3,
+      "mode": "stage"
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 57,
+    "id": "github_tri_adaptive",
+    "title": "交替点组 / tri_adaptive",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "group",
+    "variant": "tri_adaptive",
+    "options": {
+      "m": 3,
+      "mode": "adaptive"
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 58,
+    "id": "github_square_pool",
+    "title": "交替点组 / square_pool",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "group",
+    "variant": "square_pool",
+    "options": {
+      "m": 4,
+      "mode": "pool"
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 59,
+    "id": "github_square_stage",
+    "title": "交替点组 / square_stage",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "group",
+    "variant": "square_stage",
+    "options": {
+      "m": 4,
+      "mode": "stage"
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 60,
+    "id": "github_square_adaptive",
+    "title": "交替点组 / square_adaptive",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "group",
+    "variant": "square_adaptive",
+    "options": {
+      "m": 4,
+      "mode": "adaptive"
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 61,
+    "id": "github_square_rr",
+    "title": "交替点组 / square_rr",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "group",
+    "variant": "square_rr",
+    "options": {
+      "m": 4,
+      "mode": "rr"
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 62,
+    "id": "github_hybrid",
+    "title": "融合优化消融 / hybrid",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "fusion",
+    "variant": "hybrid",
+    "options": {
+      "variant": "hybrid"
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 63,
+    "id": "github_region",
+    "title": "融合优化消融 / region",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "fusion",
+    "variant": "region",
+    "options": {
+      "variant": "region"
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 64,
+    "id": "github_route",
+    "title": "融合优化消融 / route",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "fusion",
+    "variant": "route",
+    "options": {
+      "variant": "route"
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 65,
+    "id": "github_step",
+    "title": "融合优化消融 / step",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "fusion",
+    "variant": "step",
+    "options": {
+      "variant": "step"
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 66,
+    "id": "github_region_route",
+    "title": "融合优化消融 / region_route",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "fusion",
+    "variant": "region_route",
+    "options": {
+      "variant": "region_route"
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 67,
+    "id": "github_region_step",
+    "title": "融合优化消融 / region_step",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "fusion",
+    "variant": "region_step",
+    "options": {
+      "variant": "region_step"
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 68,
+    "id": "github_route_step",
+    "title": "融合优化消融 / route_step",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "fusion",
+    "variant": "route_step",
+    "options": {
+      "variant": "route_step"
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 69,
+    "id": "github_all",
+    "title": "融合优化消融 / all",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "fusion",
+    "variant": "all",
+    "options": {
+      "variant": "all"
+    },
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 70,
+    "id": "github_bound_original",
+    "title": "数量上界 / bound_original",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "bound",
+    "variant": "bound_original",
+    "options": {},
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 71,
+    "id": "github_bound_all",
+    "title": "数量上界 / bound_all",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "bound",
+    "variant": "bound_all",
+    "options": {},
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
+  },
+  {
+    "number": 72,
+    "id": "github_guarded_all",
+    "title": "最终融合推荐 / guarded_all",
+    "description": "GitHub c12b1b10 已有实现；统一接入 v2，同场景重新测评。",
+    "kind": "github",
+    "aliases": [],
+    "evidence": [],
+    "family": "bound",
+    "variant": "guarded_all",
+    "options": {},
+    "upstream_commit": "c12b1b10",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    }
   }
 ]
