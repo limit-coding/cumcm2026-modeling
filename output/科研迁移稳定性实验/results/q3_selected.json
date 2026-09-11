@@ -1,0 +1,20 @@
+{
+  "selected": "action_route",
+  "baseline": "guarded_all",
+  "development_scores": {
+    "guarded_all": 3143.8587742,
+    "action": 3143.430184757143,
+    "selective": 3143.811303871428,
+    "action_selective": 3143.1634502714287,
+    "action_route": 3142.243310714285,
+    "scan_low": 3153.0963592857142
+  },
+  "criterion": "minimum equal-count mean total time among all-valid development candidates",
+  "test_seen": false,
+  "policy_hash": {
+    "bootstrap_research.py": "26cc7d6378caa1c9fcfbdc6b6aa983b3c3d7cecdc17de1e1c3bc6fa6cff5a1cb",
+    "research_policy3.py": "71858e2e82670c0f951786fbfae30dd51e8ad2541c2a720b00d46ae1ff6ec0d5",
+    "research_policy4.py": "5b78f7c974f149b1c99f0174bb60961bb017ebc3a6380a6775658b2212312b8b",
+    "run_stability.py": "93f4d50fa00109d2a73200e2c07ea8cdb1381ed305132f38a7498d023b059439"
+  }
+}
