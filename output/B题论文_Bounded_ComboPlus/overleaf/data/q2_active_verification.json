@@ -1,0 +1,30 @@
+{
+  "n_elimination_cases": 100000,
+  "elimination_mismatches": 0,
+  "counts": {
+    "A": {
+      "n": 100000,
+      "no_signal": 0,
+      "near": 0
+    },
+    "B": {
+      "n": 100000,
+      "no_signal": 554,
+      "near": 0
+    },
+    "disconnected": {
+      "n": 100000,
+      "no_signal": 2567,
+      "near": 0
+    },
+    "side": {
+      "n": 100000,
+      "no_signal": 18287,
+      "near": 0
+    }
+  },
+  "max_hull_constraint_violation": 0.0,
+  "strict_boundary_and_history_checks": "passed",
+  "seed": 20260911,
+  "distribution": "audit only: r uniform, phi uniform, R conditional uniform; not empirical simulator probabilities"
+}
