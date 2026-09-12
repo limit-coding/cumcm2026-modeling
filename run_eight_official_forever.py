@@ -99,6 +99,36 @@ def records(db, version=None):
     return [json.loads(r[0]) for r in db.execute('SELECT data FROM runs ORDER BY id')]
 
 
+def active_candidates(candidates, selection=ROOT/'official_batch/active_candidates.json'):
+    if not selection.exists():
+        active = [c for c in candidates if c.get('enabled', True)]
+    else:
+        keys = json.loads(selection.read_text(encoding='utf-8'))
+        known = {c['key'] for c in candidates}
+        if not isinstance(keys, list) or not all(isinstance(k, str) for k in keys):
+            raise ValueError('Active candidates must be a list of keys')
+        if len(set(keys)) != len(keys) or set(keys) - known:
+            raise ValueError('Duplicate or unknown active candidate keys')
+        active = [c for c in candidates if c['key'] in keys]
+    if not active:
+        raise ValueError('No active candidates selected')
+    return active
+
+
+def ensure_startable(args, problem):
+    """Allow asynchronous page transitions before applying network backoff."""
+    state = batch.prepare_menu(ensure_ready(args))
+    deadline = time.monotonic() + 12
+    while not batch.button(state, f'开始问题{problem}演练测试'):
+        if time.monotonic() >= deadline:
+            raise RuntimeError('演练入口尚未恢复，等待连接或测试状态恢复后重试；不新增成绩记录')
+        # InvokePattern can return before the simulator finishes navigation.
+        # Inspect only: do not invoke Return repeatedly or touch another test.
+        time.sleep(0.5)
+        state = batch.ui()
+    return state
+
+
 def store(db, row):
     db.execute('UPDATE runs SET data=? WHERE id=?',(json.dumps(row,ensure_ascii=False,allow_nan=False),row['index']))
     db.commit()
@@ -216,8 +246,9 @@ def main():
     folder = args.output.resolve()
     folder.mkdir(parents=True,exist_ok=True)
     runtime,version,candidates = freeze(folder)
+    active = active_candidates(candidates)
     if args.check:
-        for c in candidates:
+        for c in active:
             spec = folder/'versions'/version/f"check_{c['key']}.json"
             batch.save(spec,dict(c,runtime=str(folder/c['runtime']) if c.get('runtime') else str(runtime)))
             checked=subprocess.run([sys.executable,'-B','-X','utf8',str(ROOT/'official_batch/eight_worker.py'),str(spec),'--check'],cwd=ROOT,creationflags=FLAGS,capture_output=True,text=True,encoding='utf-8')
@@ -233,7 +264,9 @@ def main():
         db.execute('CREATE TABLE IF NOT EXISTS runs (id INTEGER PRIMARY KEY AUTOINCREMENT, version TEXT NOT NULL, data TEXT NOT NULL)')
         db.commit()
         def status(state, **extra):
-            value = dict(state=state,updated=now(),pid=os.getpid(),version=version,**extra)
+            value = dict(state=state,updated=now(),pid=os.getpid(),version=version,
+                         active_candidates=[c['key'] for c in active],
+                         active_labels=[c['label'] for c in active],**extra)
             batch.save(folder/'status.json',value)
             return value
         def report(state, **extra):
@@ -265,7 +298,6 @@ def main():
                 pending.clear()
                 rows = records(db,version)
                 used = {r['case_code'] for r in rows if r.get('case_code')}
-                active=[c for c in candidates if c.get('enabled',True)]
                 counts = {c['key']:sum(r['key']==c['key'] for r in rows) for c in active}
                 round_no = min(counts.values())+1
                 order = list(active)
@@ -276,7 +308,7 @@ def main():
                 for c in order:
                     if (folder/'STOP').exists():
                         break
-                    ensure_ready(args)
+                    ensure_startable(args, c['question'])
                     candidate_version=c.get('source_version',version)
                     candidate_runtime=folder/c['runtime'] if c.get('runtime') else runtime
                     initial = dict(question=c['question'],key=c['key'],label=c['label'],version=candidate_version,
@@ -290,7 +322,15 @@ def main():
                     row = run_one(args,folder,candidate_runtime,candidate_version,c,index,used,db,round_no)
                     report('running',candidate=c['key'],round=round_no,last_index=index)
                     print(f"{now()} RESULT {index} {c['key']} passed={row['passed']} count={row.get('official_total')} seconds_each={row.get('average_time_s')}",flush=True)
+                    if row['passed']:
+                        # A completed case proves recovery; do not carry old
+                        # connection failures into the next strategy's wait.
+                        failures = 0
                     if not row['passed']:
+                        if not row.get('case_code') and not row.get('worker_pid'):
+                            # A failed connection/start is not a reason to sweep
+                            # every strategy again at two-second intervals.
+                            raise RuntimeError('本局未能启动演练，暂停采样并等待恢复：'+row.get('error','未知启动错误'))
                         pending.append(row)
                         recover_owned(row,args)
                         pending.clear()

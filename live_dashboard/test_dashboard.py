@@ -7,6 +7,7 @@ import zipfile
 import io
 
 from server import DEFAULT_SOURCE, Snapshot, excel_time, parse_workbook, read_sheets
+from export_snapshot import export
 
 
 class DashboardTests(unittest.TestCase):
@@ -62,7 +63,24 @@ class DashboardTests(unittest.TestCase):
                 parse_workbook(self.content)
 
     def test_excel_time_preserves_china_timezone(self):
-        self.assertEqual(excel_time(46277.5), '2026-09-12T12:00:00+08:00')
+        self.assertEqual(excel_time(46277.5), '2026-09-12T20:00:00+08:00')
+
+    def test_offline_export_contains_matching_rows_and_no_private_fields(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            source = Path(tmp)
+            (source/'官方策略成绩.xlsx').write_bytes(self.content)
+            output = source/'comparison.html'
+            data = export(source, output)
+            self.assertEqual(data, json.loads(output.with_suffix('.json').read_text(encoding='utf-8')))
+            self.assertEqual(len(data['runs']), len(parse_workbook(self.content)['runs']))
+            for row in data['runs']:
+                self.assertFalse(set(row) & {'team', 'case_code', 'error', 'directory', 'robot_id'})
+            html = output.read_text(encoding='utf-8')
+            self.assertNotIn('src="/app.js"', html)
+            self.assertNotIn('href="/style.css"', html)
+            self.assertIn('globalThis.DASHBOARD_SNAPSHOT=', html)
+            self.assertLess(html.index('id="trend"'), html.index('globalThis.DASHBOARD_SNAPSHOT='))
+        self.assertTrue(excel_time(46277.15707175926).startswith('2026-09-12T11:46:11'))
         self.assertIsNone(excel_time(None))
 
 

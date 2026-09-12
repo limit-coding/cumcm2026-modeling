@@ -1,5 +1,7 @@
 # 数学建模备赛资料（来自 BZD数模社）
 
+**官方演练成绩对比（2026-09-13）**：[下载可离线打开的 HTML 榜单](live_dashboard/comparison.html?raw=true) · [逐局成绩 JSON](live_dashboard/comparison.json) · [实时更新与使用说明](live_dashboard/README.md)。保留原十项策略历史成绩，当前仅轮流采样 learned、value、rl4、rl6 四项新候选；HTML 包含每局具体耗时、Policy 和同目标数量的单局总榜。GitHub 文件为上传时快照，本机看板持续读取 Excel。
+
 ## Windows 新策略验证包（2026-09-13）
 
 另一台电脑更新后，先双击根目录 **`检查新版策略验证.cmd`**，通过后双击 **`启动新版策略验证.cmd`**。支持第三问 bounded / 固定参数学习版 / 价值树，第四问 Combo+ / 局部RL / 扩展RL。

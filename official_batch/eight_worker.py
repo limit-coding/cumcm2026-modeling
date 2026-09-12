@@ -12,16 +12,29 @@ import traceback
 def run_release(spec,check=False):
     import importlib
     runtime=Path(spec['runtime'])
-    sys.path.insert(0,str(runtime/'output/B题第三问/simulator'))
+    if spec.get('adapter') == 'windows_validation':
+        from validation_policy import prepare
+        create_controller = prepare(spec)
+        actual = spec['implementation']
+        # The learned runner vendors only the transport. Read metrics with the
+        # kit's frozen standalone analyser without replacing its client package.
+        module_spec = importlib.util.spec_from_file_location('frozen_event_analysis',
+            runtime/'q3_value_runner/output/B题第三问/simulator/jammer_sim/analysis.py')
+        analysis = importlib.util.module_from_spec(module_spec)
+        module_spec.loader.exec_module(analysis)
+        summarize_events, read_jsonl = analysis.summarize_events, analysis.read_jsonl
+    else:
+        sys.path.insert(0,str(runtime/'output/B题第三问/simulator'))
+        factory=importlib.import_module(spec['factory'])
+        actual=factory.recommendation()
+        create_controller = factory.create_controller
+        from jammer_sim.analysis import summarize_events,read_jsonl
     from jammer_sim.client import Robot,HttpTransport,JsonlWriter
-    from jammer_sim.analysis import summarize_events,read_jsonl
-    factory=importlib.import_module(spec['factory'])
-    actual=factory.recommendation()
     if actual!=spec['implementation']:
         raise RuntimeError(f'Release factory selected {actual}, expected {spec["implementation"]}')
     if check:
         def no_actions(*args,**kwargs):raise AssertionError('Constructor sent actions')
-        controller=factory.create_controller(no_actions,lambda r:None)
+        controller=create_controller(no_actions,lambda r:None)
         print(json.dumps(dict(key=spec['key'],actual=actual,config=asdict(controller.config)),ensure_ascii=False),flush=True)
         return 0
     out=Path(spec['out'])
@@ -33,9 +46,9 @@ def run_release(spec,check=False):
     result,error={},None
     try:
         robot=Robot(HttpTransport('http://127.0.0.1:2026',timeout=5),robot_id=spec['team'],log=events)
-        controller=factory.create_controller(lambda path,fields:robot.action(path,**fields),decisions)
+        controller=create_controller(lambda path,fields:robot.action(path,**fields),decisions)
         save('run.json',dict(policy=spec['key'],implementation=actual,config=asdict(controller.config),
-             factory=spec['factory'],version=spec['version'],official_case_code=spec['case'],source='official_windows_practice'))
+             factory=spec.get('factory',spec.get('adapter')),version=spec['version'],official_case_code=spec['case'],source='official_windows_practice'))
         result=controller.run()
     except Exception:
         error=traceback.format_exc()
@@ -55,7 +68,7 @@ def run_release(spec,check=False):
 def run(spec, check=False):
     runtime = Path(spec['runtime'])
     sys.path.insert(0, str(runtime))
-    if spec.get('factory'):
+    if spec.get('factory') or spec.get('adapter'):
         return run_release(spec,check)
     key, implementation = spec['key'], spec['implementation']
     if key in ('q3_fusion', 'q3_fusion_new'):

@@ -62,7 +62,8 @@ def read_sheets(content):
 
 def excel_time(value):
     if isinstance(value, (int, float)):
-        return (datetime(1899, 12, 30, tzinfo=TZ) + timedelta(days=value)).isoformat()
+        # This workbook's exporter converts ISO timestamps to UTC Excel serials.
+        return (datetime(1899, 12, 30, tzinfo=timezone.utc) + timedelta(days=value)).astimezone(TZ).isoformat()
     if isinstance(value, str) and value:
         parsed = datetime.fromisoformat(value)
         return parsed.replace(tzinfo=TZ).isoformat() if parsed.tzinfo is None else parsed.isoformat()
@@ -149,7 +150,7 @@ class Snapshot:
             status = {}
             try:
                 raw = json.loads((self.source / "status.json").read_text(encoding="utf-8-sig"))
-                status = {k: raw.get(k) for k in ("state", "updated", "round", "index", "last_index", "candidate")}
+                status = {k: raw.get(k) for k in ("state", "updated", "round", "index", "last_index", "candidate", "active_candidates", "active_labels")}
             except (OSError, ValueError):
                 status = {"state": "unknown"}
             return {**self.cached, "status": status, "warning": warning,
