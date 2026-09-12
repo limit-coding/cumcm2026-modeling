@@ -1,0 +1,64 @@
+{
+  "valid": true,
+  "additional_runs": 2,
+  "cases": [
+    {
+      "variant": "baseline",
+      "seed": 190203078,
+      "n": 13,
+      "layout": "clustered",
+      "error": "hashed",
+      "profile": 0,
+      "virtual_time_s": 2215.067638,
+      "move_m": 7815.338196360334,
+      "measure_count": 99,
+      "switch_count": 92,
+      "failed_clears": 0,
+      "action_trace_sha256": "42e2185331ebd832410047eec7d1dd22b17613a96ee11aec767db00facf70f3c",
+      "valid": true,
+      "mechanisms": {
+        "information_waypoints": 6,
+        "joint_measurements": 5,
+        "extra_measurements": 21,
+        "dynamic_actions": 4,
+        "center_fallbacks": 0,
+        "candidates": 84
+      },
+      "history_stats": {
+        "public_bearings": 46,
+        "conditional_predictions": 0,
+        "valuations": 0,
+        "abs_future_change_s": 0.0
+      }
+    },
+    {
+      "variant": "local_50",
+      "seed": 190203078,
+      "n": 13,
+      "layout": "clustered",
+      "error": "hashed",
+      "profile": 0,
+      "virtual_time_s": 2248.416825,
+      "move_m": 7982.084123826598,
+      "measure_count": 99,
+      "switch_count": 92,
+      "failed_clears": 0,
+      "action_trace_sha256": "2eafc7577b4ed076883af8b6aefb4ea026d035ad61be7b0515995ba4b987beee",
+      "valid": true,
+      "mechanisms": {
+        "information_waypoints": 7,
+        "joint_measurements": 3,
+        "extra_measurements": 20,
+        "dynamic_actions": 5,
+        "center_fallbacks": 0,
+        "candidates": 104
+      },
+      "history_stats": {
+        "public_bearings": 46,
+        "conditional_predictions": 576,
+        "valuations": 634,
+        "abs_future_change_s": 144.66475538132738
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "access_date": "2026-09-12",
+  "external_code_executed": false,
+  "records": [
+    {"id":"taghavi2016", "url":"https://arxiv.org/html/1603.03450v1", "read":"Sections II-IV model and observability, conclusion", "use":"Motivation for explicit bearing bias hypotheses", "not_transferred":"Multisensor ML, CRLB and Gaussian-noise guarantee", "implementation":"history_policy.py:error_nodes"},
+    {"id":"shi2019", "url":"https://arxiv.org/abs/1905.08998", "read":"Abstract and author metadata", "use":"Identifiability requires measurement structure", "not_transferred":"Graph-relative-state identifiability theorem"},
+    {"id":"peng2024", "url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC11605236/", "read":"Sections 2 and 3.1-3.4", "use":"Audit joint state, geometry and conditioning", "not_transferred":"Two-column matrix does not establish observability of three unknowns; no CBF implemented", "verification":"results/observability_checks.json"},
+    {"id":"stonesoup_angle", "url":"https://stonesoup.readthedocs.io/en/latest/_modules/stonesoup/types/angle.html", "read":"Bearing class", "use":"Circular angle differences", "version":"rolling documentation; no pinned commit"},
+    {"id":"stonesoup_mod", "url":"https://stonesoup.readthedocs.io/en/latest/_modules/stonesoup/functions.html", "read":"mod_bearing function", "use":"Audit independent degree-wrap implementation", "verification":"results/kernel.json", "version":"rolling documentation; no pinned commit"},
+    {"id":"codac", "url":"https://github.com/codac-team/codac", "read":"README, inverse constraint and inequality examples, citation", "use":"Future Q4 joint feasible-set candidate", "not_transferred":"No library invocation or interval guarantee claimed"},
+    {"id":"bhattacharya2026", "url":"https://arxiv.org/html/2605.11116v1", "read":"Abstract, I, II measurement/FIM, III and V", "use":"Future finite-sample reweighting candidate and angular-diversity failure mode", "not_transferred":"No MaxEnt implementation; no Gaussian FIM performance guarantee"},
+    {"id":"kaist318569", "url":"https://koasas.kaist.ac.kr/handle/10203/318569", "read":"Search abstract only; landing page required JavaScript", "use":"Search lead only", "not_transferred":"No theorem or algorithm reproduced"},
+    {"id":"local_transfer", "path":"output/01_41机制迁移实验/SOURCES.md", "read":"Existing audited controller and finite measurement predictor", "use":"Current bounded baseline, same paid evaluator, real region and clearing rules", "verification":"results/frozen.json; results/identity.json"}
+  ]
+}
