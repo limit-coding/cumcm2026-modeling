@@ -7,7 +7,7 @@ GIT = shutil.which('git') or str(Path.home()/'.cache/codex-runtimes/codex-primar
 OUT = ROOT/'releases'
 NAME = 'B3-B4-Verified-20260912'
 RESEARCH_DIRS = ('output/路线边际价值实验', 'output/局部续策价值实验',
-                 'output/续策计算复用实验')
+                 'output/续策计算复用实验', 'output/测向残差预测实验')
 
 def git(*args):
     return subprocess.check_output([GIT, *args], cwd=ROOT)
@@ -167,6 +167,12 @@ python launch.py --check
 研究入口：`python run_reuse_model.py --strategy recommended --seed 42 --count 13`；
 原实现对照：`python run_reuse_model.py --strategy original --seed 42 --count 13`。
 详见 `output/续策计算复用实验/README.md`，附原始数据、方案、图表与审计记录。
+新增已完成的测向残差预测实验：六个候选共2699次策略运行，锁定local_50后，
+700场独立确认平均仅快0.013048%，95%区间跨零，程序耗时也未达门槛，未采用。
+研究回放：`python run_history_model.py --strategy local_50 --seed 42 --count 13`；
+`--strategy recommended`仍运行bounded。完整来源甄别、可观测性反例、原始数据、
+分源数图表和日志审计见 `output/测向残差预测实验/README.md`。
+尚未完成验证的朝向分区实验不包含在本包中。
 旧版运行包仍保留在仓库 releases 目录。此次未新建完整论文、Word或PDF。
 '''
     files.update({p:s.encode('utf-8') for p,s in extras.items()})

@@ -25,7 +25,7 @@ def main():
     manifest = json.loads((root/'MANIFEST.json').read_text(encoding='utf-8'))
     for name, expected in manifest['files'].items():
         assert hashlib.sha256((root/name).read_bytes()).hexdigest() == expected, name
-    for directory in ('路线边际价值实验', '局部续策价值实验', '续策计算复用实验'):
+    for directory in ('路线边际价值实验', '局部续策价值实验', '续策计算复用实验', '测向残差预测实验'):
         folder = root/'output'/directory
         if not folder.exists():
             continue
@@ -45,6 +45,12 @@ def main():
             ['run_reuse_model.py', '--strategy', 'original', '--seed', '42', '--count', '13'],
             ['run_reuse_model.py', '--strategy', 'recommended', '--seed', '42', '--count', '13'],
         ])
+    if (root/'run_history_model.py').exists():
+        commands.extend([
+            ['run_history_model.py', '--check'],
+            ['run_history_model.py', '--strategy', 'recommended', '--seed', '42', '--count', '13'],
+            ['run_history_model.py', '--strategy', 'local_50', '--seed', '42', '--count', '13'],
+        ])
     checks = []
     for command in commands:
         result = subprocess.run([sys.executable, '-X', 'utf8', *command], cwd=root,
@@ -56,10 +62,16 @@ def main():
         if result.returncode:
             raise RuntimeError(result.stdout+'\n'+result.stderr)
     if (root/'run_reuse_model.py').exists():
-        original, optimized = [json.JSONDecoder().raw_decode(c['stdout'])[0] for c in checks[-2:]]
+        replay_checks = [c for c in checks if c['args'][0] == 'run_reuse_model.py' and '--strategy' in c['args']]
+        original, optimized = [json.JSONDecoder().raw_decode(c['stdout'])[0] for c in replay_checks]
         for field in ('action_trace_sha256', 'virtual_time_s', 'cleared_count', 'valid'):
             assert original[field] == optimized[field], field
         assert original['valid'] and optimized['variant'] == 'both'
+    if (root/'run_history_model.py').exists():
+        replays = [json.JSONDecoder().raw_decode(c['stdout'])[0] for c in checks
+                   if c['args'][0] == 'run_history_model.py' and '--strategy' in c['args']]
+        assert [r['variant'] for r in replays] == ['bounded', 'local_50']
+        assert all(r['valid'] and r['cleared_count'] == 13 for r in replays)
     report = dict(package=package.name, sha256=hashlib.sha256(package.read_bytes()).hexdigest(),
                   source_commit=manifest['source_commit'], files=len(manifest['files']),
                   python=sys.version, platform=platform.system(), macos_tested=False, checks=checks)
