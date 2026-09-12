@@ -1,0 +1,829 @@
+{
+  "valid": true,
+  "scope": "Saved representative full logs plus historical cases and worst replay; not every confirmation trace",
+  "files": 117,
+  "accepted_actions": 26920,
+  "geometry_checks": 26686,
+  "max_clear_distance_m": 19.824639353878688,
+  "audits": [
+    {
+      "path": "results/q4_cpu/240400000_base/events.jsonl",
+      "accepted_actions": 278,
+      "geometry_checks": 276,
+      "max_clear_distance_m": 13.038934196307576,
+      "valid": true
+    },
+    {
+      "path": "results/q4_cpu/240400000_j1_w100/events.jsonl",
+      "accepted_actions": 277,
+      "geometry_checks": 275,
+      "max_clear_distance_m": 12.934342011664496,
+      "valid": true
+    },
+    {
+      "path": "results/q4_cpu/240400000_prior/events.jsonl",
+      "accepted_actions": 277,
+      "geometry_checks": 275,
+      "max_clear_distance_m": 12.934342011664496,
+      "valid": true
+    },
+    {
+      "path": "results/q4_dev/240100000_base/events.jsonl",
+      "accepted_actions": 269,
+      "geometry_checks": 267,
+      "max_clear_distance_m": 10.057063577065334,
+      "valid": true
+    },
+    {
+      "path": "results/q4_dev/240100000_j0_w100/events.jsonl",
+      "accepted_actions": 269,
+      "geometry_checks": 267,
+      "max_clear_distance_m": 9.667240573088229,
+      "valid": true
+    },
+    {
+      "path": "results/q4_dev/240100000_j0_w25/events.jsonl",
+      "accepted_actions": 269,
+      "geometry_checks": 267,
+      "max_clear_distance_m": 9.720736001641992,
+      "valid": true
+    },
+    {
+      "path": "results/q4_dev/240100000_j0_w50/events.jsonl",
+      "accepted_actions": 269,
+      "geometry_checks": 267,
+      "max_clear_distance_m": 9.667240573088229,
+      "valid": true
+    },
+    {
+      "path": "results/q4_dev/240100000_j1_w100/events.jsonl",
+      "accepted_actions": 270,
+      "geometry_checks": 268,
+      "max_clear_distance_m": 9.667240573088229,
+      "valid": true
+    },
+    {
+      "path": "results/q4_dev/240100000_j1_w25/events.jsonl",
+      "accepted_actions": 270,
+      "geometry_checks": 268,
+      "max_clear_distance_m": 9.720736001641992,
+      "valid": true
+    },
+    {
+      "path": "results/q4_dev/240100000_j1_w50/events.jsonl",
+      "accepted_actions": 270,
+      "geometry_checks": 268,
+      "max_clear_distance_m": 9.667240573088229,
+      "valid": true
+    },
+    {
+      "path": "results/q4_dev/240100000_prior/events.jsonl",
+      "accepted_actions": 276,
+      "geometry_checks": 274,
+      "max_clear_distance_m": 3.595901110645926,
+      "valid": true
+    },
+    {
+      "path": "results/q4_identity/240000000_base/events.jsonl",
+      "accepted_actions": 258,
+      "geometry_checks": 256,
+      "max_clear_distance_m": 8.019673219580147,
+      "valid": true
+    },
+    {
+      "path": "results/q4_identity/240000000_joint_travel/events.jsonl",
+      "accepted_actions": 258,
+      "geometry_checks": 256,
+      "max_clear_distance_m": 7.796025778874594,
+      "valid": true
+    },
+    {
+      "path": "results/q4_identity/240001000_base/events.jsonl",
+      "accepted_actions": 264,
+      "geometry_checks": 262,
+      "max_clear_distance_m": 9.160438193063055,
+      "valid": true
+    },
+    {
+      "path": "results/q4_identity/240001000_joint_travel/events.jsonl",
+      "accepted_actions": 263,
+      "geometry_checks": 261,
+      "max_clear_distance_m": 9.160438193063055,
+      "valid": true
+    },
+    {
+      "path": "results/q4_identity/240002000_base/events.jsonl",
+      "accepted_actions": 262,
+      "geometry_checks": 260,
+      "max_clear_distance_m": 9.52387132228878,
+      "valid": true
+    },
+    {
+      "path": "results/q4_identity/240002000_joint_travel/events.jsonl",
+      "accepted_actions": 258,
+      "geometry_checks": 256,
+      "max_clear_distance_m": 9.48342390552199,
+      "valid": true
+    },
+    {
+      "path": "results/q4_identity/240003000_base/events.jsonl",
+      "accepted_actions": 224,
+      "geometry_checks": 222,
+      "max_clear_distance_m": 10.932358923674158,
+      "valid": true
+    },
+    {
+      "path": "results/q4_identity/240003000_joint_travel/events.jsonl",
+      "accepted_actions": 226,
+      "geometry_checks": 224,
+      "max_clear_distance_m": 10.868241877548087,
+      "valid": true
+    },
+    {
+      "path": "results/q4_identity/240004000_base/events.jsonl",
+      "accepted_actions": 231,
+      "geometry_checks": 229,
+      "max_clear_distance_m": 11.691495401930736,
+      "valid": true
+    },
+    {
+      "path": "results/q4_identity/240004000_joint_travel/events.jsonl",
+      "accepted_actions": 233,
+      "geometry_checks": 231,
+      "max_clear_distance_m": 11.210486156185521,
+      "valid": true
+    },
+    {
+      "path": "results/q4_identity/240005000_base/events.jsonl",
+      "accepted_actions": 217,
+      "geometry_checks": 215,
+      "max_clear_distance_m": 16.305445217985977,
+      "valid": true
+    },
+    {
+      "path": "results/q4_identity/240005000_joint_travel/events.jsonl",
+      "accepted_actions": 213,
+      "geometry_checks": 211,
+      "max_clear_distance_m": 13.19123868763885,
+      "valid": true
+    },
+    {
+      "path": "results/q4_identity/240006000_base/events.jsonl",
+      "accepted_actions": 125,
+      "geometry_checks": 123,
+      "max_clear_distance_m": 16.9521986018618,
+      "valid": true
+    },
+    {
+      "path": "results/q4_identity/240006000_joint_travel/events.jsonl",
+      "accepted_actions": 126,
+      "geometry_checks": 124,
+      "max_clear_distance_m": 17.157122270810024,
+      "valid": true
+    },
+    {
+      "path": "results/q4_manual_20260912T153749586991/42_base/events.jsonl",
+      "accepted_actions": 226,
+      "geometry_checks": 224,
+      "max_clear_distance_m": 15.767297280871086,
+      "valid": true
+    },
+    {
+      "path": "results/q4_manual_20260912T153750733619/42_prior/events.jsonl",
+      "accepted_actions": 223,
+      "geometry_checks": 221,
+      "max_clear_distance_m": 16.068329635339108,
+      "valid": true
+    },
+    {
+      "path": "results/q4_manual_20260912T153751896381/42_j1_w100/events.jsonl",
+      "accepted_actions": 223,
+      "geometry_checks": 221,
+      "max_clear_distance_m": 16.068329635339108,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120206001_base/events.jsonl",
+      "accepted_actions": 185,
+      "geometry_checks": 183,
+      "max_clear_distance_m": 19.79335904102962,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120206001_j0_w100/events.jsonl",
+      "accepted_actions": 187,
+      "geometry_checks": 185,
+      "max_clear_distance_m": 19.787910377021145,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120206001_j0_w25/events.jsonl",
+      "accepted_actions": 216,
+      "geometry_checks": 214,
+      "max_clear_distance_m": 19.72296201518127,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120206001_j0_w50/events.jsonl",
+      "accepted_actions": 216,
+      "geometry_checks": 214,
+      "max_clear_distance_m": 19.72296201518127,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120206001_j1_w100/events.jsonl",
+      "accepted_actions": 186,
+      "geometry_checks": 184,
+      "max_clear_distance_m": 19.787910377021145,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120206001_j1_w25/events.jsonl",
+      "accepted_actions": 216,
+      "geometry_checks": 214,
+      "max_clear_distance_m": 19.72296201518127,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120206001_j1_w50/events.jsonl",
+      "accepted_actions": 216,
+      "geometry_checks": 214,
+      "max_clear_distance_m": 19.72296201518127,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120206001_prior/events.jsonl",
+      "accepted_actions": 219,
+      "geometry_checks": 217,
+      "max_clear_distance_m": 19.761683500142134,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120306008_base/events.jsonl",
+      "accepted_actions": 155,
+      "geometry_checks": 153,
+      "max_clear_distance_m": 19.320839551033316,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120306008_j0_w100/events.jsonl",
+      "accepted_actions": 164,
+      "geometry_checks": 162,
+      "max_clear_distance_m": 18.006215472854823,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120306008_j0_w25/events.jsonl",
+      "accepted_actions": 161,
+      "geometry_checks": 159,
+      "max_clear_distance_m": 17.139412767979124,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120306008_j0_w50/events.jsonl",
+      "accepted_actions": 159,
+      "geometry_checks": 157,
+      "max_clear_distance_m": 18.006215472854823,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120306008_j1_w100/events.jsonl",
+      "accepted_actions": 154,
+      "geometry_checks": 152,
+      "max_clear_distance_m": 18.006215472854823,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120306008_j1_w25/events.jsonl",
+      "accepted_actions": 154,
+      "geometry_checks": 152,
+      "max_clear_distance_m": 17.139412767979124,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120306008_j1_w50/events.jsonl",
+      "accepted_actions": 154,
+      "geometry_checks": 152,
+      "max_clear_distance_m": 18.006215472854823,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/120306008_prior/events.jsonl",
+      "accepted_actions": 159,
+      "geometry_checks": 157,
+      "max_clear_distance_m": 17.139412767979124,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/200202056_base/events.jsonl",
+      "accepted_actions": 330,
+      "geometry_checks": 328,
+      "max_clear_distance_m": 19.789074600425845,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/200202056_j0_w100/events.jsonl",
+      "accepted_actions": 330,
+      "geometry_checks": 328,
+      "max_clear_distance_m": 19.78671507459912,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/200202056_j0_w25/events.jsonl",
+      "accepted_actions": 324,
+      "geometry_checks": 322,
+      "max_clear_distance_m": 19.78671507459912,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/200202056_j0_w50/events.jsonl",
+      "accepted_actions": 325,
+      "geometry_checks": 323,
+      "max_clear_distance_m": 19.78671507459912,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/200202056_j1_w100/events.jsonl",
+      "accepted_actions": 327,
+      "geometry_checks": 325,
+      "max_clear_distance_m": 19.786715481667574,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/200202056_j1_w25/events.jsonl",
+      "accepted_actions": 322,
+      "geometry_checks": 320,
+      "max_clear_distance_m": 19.786715481667574,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/200202056_j1_w50/events.jsonl",
+      "accepted_actions": 322,
+      "geometry_checks": 320,
+      "max_clear_distance_m": 19.786715481667574,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/200202056_prior/events.jsonl",
+      "accepted_actions": 338,
+      "geometry_checks": 336,
+      "max_clear_distance_m": 19.786715481667574,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/210203039_base/events.jsonl",
+      "accepted_actions": 248,
+      "geometry_checks": 246,
+      "max_clear_distance_m": 17.938995250879774,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/210203039_j0_w100/events.jsonl",
+      "accepted_actions": 239,
+      "geometry_checks": 237,
+      "max_clear_distance_m": 17.938995250879774,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/210203039_j0_w25/events.jsonl",
+      "accepted_actions": 249,
+      "geometry_checks": 247,
+      "max_clear_distance_m": 17.938995250879774,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/210203039_j0_w50/events.jsonl",
+      "accepted_actions": 239,
+      "geometry_checks": 237,
+      "max_clear_distance_m": 17.938995250879774,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/210203039_j1_w100/events.jsonl",
+      "accepted_actions": 239,
+      "geometry_checks": 237,
+      "max_clear_distance_m": 17.938995250879774,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/210203039_j1_w25/events.jsonl",
+      "accepted_actions": 249,
+      "geometry_checks": 247,
+      "max_clear_distance_m": 17.938995250879774,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/210203039_j1_w50/events.jsonl",
+      "accepted_actions": 239,
+      "geometry_checks": 237,
+      "max_clear_distance_m": 17.938995250879774,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/210203039_prior/events.jsonl",
+      "accepted_actions": 240,
+      "geometry_checks": 238,
+      "max_clear_distance_m": 17.938995250879774,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/220206049_base/events.jsonl",
+      "accepted_actions": 267,
+      "geometry_checks": 265,
+      "max_clear_distance_m": 19.379069596874494,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/220206049_j0_w100/events.jsonl",
+      "accepted_actions": 282,
+      "geometry_checks": 280,
+      "max_clear_distance_m": 19.289550551009643,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/220206049_j0_w25/events.jsonl",
+      "accepted_actions": 280,
+      "geometry_checks": 278,
+      "max_clear_distance_m": 19.289550551009643,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/220206049_j0_w50/events.jsonl",
+      "accepted_actions": 282,
+      "geometry_checks": 280,
+      "max_clear_distance_m": 19.289550551009643,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/220206049_j1_w100/events.jsonl",
+      "accepted_actions": 279,
+      "geometry_checks": 277,
+      "max_clear_distance_m": 19.310233791563952,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/220206049_j1_w25/events.jsonl",
+      "accepted_actions": 277,
+      "geometry_checks": 275,
+      "max_clear_distance_m": 19.310233791563952,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/220206049_j1_w50/events.jsonl",
+      "accepted_actions": 279,
+      "geometry_checks": 277,
+      "max_clear_distance_m": 19.310233791563952,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/220206049_prior/events.jsonl",
+      "accepted_actions": 282,
+      "geometry_checks": 280,
+      "max_clear_distance_m": 19.291208027807215,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/230206011_base/events.jsonl",
+      "accepted_actions": 97,
+      "geometry_checks": 95,
+      "max_clear_distance_m": 19.794040244600595,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/230206011_j0_w100/events.jsonl",
+      "accepted_actions": 89,
+      "geometry_checks": 87,
+      "max_clear_distance_m": 19.794432846573446,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/230206011_j0_w25/events.jsonl",
+      "accepted_actions": 94,
+      "geometry_checks": 92,
+      "max_clear_distance_m": 19.792816976595702,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/230206011_j0_w50/events.jsonl",
+      "accepted_actions": 90,
+      "geometry_checks": 88,
+      "max_clear_distance_m": 19.793458635656158,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/230206011_j1_w100/events.jsonl",
+      "accepted_actions": 89,
+      "geometry_checks": 87,
+      "max_clear_distance_m": 19.794432846573446,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/230206011_j1_w25/events.jsonl",
+      "accepted_actions": 94,
+      "geometry_checks": 92,
+      "max_clear_distance_m": 19.792816976595702,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/230206011_j1_w50/events.jsonl",
+      "accepted_actions": 90,
+      "geometry_checks": 88,
+      "max_clear_distance_m": 19.793458635656158,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/230206011_prior/events.jsonl",
+      "accepted_actions": 130,
+      "geometry_checks": 128,
+      "max_clear_distance_m": 19.769702992757047,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/4026026_base/events.jsonl",
+      "accepted_actions": 246,
+      "geometry_checks": 244,
+      "max_clear_distance_m": 19.74838212839662,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/4026026_j0_w100/events.jsonl",
+      "accepted_actions": 260,
+      "geometry_checks": 258,
+      "max_clear_distance_m": 19.781162825243037,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/4026026_j0_w25/events.jsonl",
+      "accepted_actions": 259,
+      "geometry_checks": 257,
+      "max_clear_distance_m": 19.78692144050329,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/4026026_j0_w50/events.jsonl",
+      "accepted_actions": 259,
+      "geometry_checks": 257,
+      "max_clear_distance_m": 19.78692144050329,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/4026026_j1_w100/events.jsonl",
+      "accepted_actions": 260,
+      "geometry_checks": 258,
+      "max_clear_distance_m": 19.781162825243037,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/4026026_j1_w25/events.jsonl",
+      "accepted_actions": 259,
+      "geometry_checks": 257,
+      "max_clear_distance_m": 19.78692144050329,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/4026026_j1_w50/events.jsonl",
+      "accepted_actions": 259,
+      "geometry_checks": 257,
+      "max_clear_distance_m": 19.78692144050329,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/4026026_prior/events.jsonl",
+      "accepted_actions": 316,
+      "geometry_checks": 314,
+      "max_clear_distance_m": 19.824639353878688,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/426013_base/events.jsonl",
+      "accepted_actions": 186,
+      "geometry_checks": 184,
+      "max_clear_distance_m": 18.298375706045352,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/426013_j0_w100/events.jsonl",
+      "accepted_actions": 184,
+      "geometry_checks": 182,
+      "max_clear_distance_m": 18.298375706045352,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/426013_j0_w25/events.jsonl",
+      "accepted_actions": 184,
+      "geometry_checks": 182,
+      "max_clear_distance_m": 18.298375706045352,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/426013_j0_w50/events.jsonl",
+      "accepted_actions": 184,
+      "geometry_checks": 182,
+      "max_clear_distance_m": 18.298375706045352,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/426013_j1_w100/events.jsonl",
+      "accepted_actions": 184,
+      "geometry_checks": 182,
+      "max_clear_distance_m": 18.298375706045352,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/426013_j1_w25/events.jsonl",
+      "accepted_actions": 184,
+      "geometry_checks": 182,
+      "max_clear_distance_m": 18.298375706045352,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/426013_j1_w50/events.jsonl",
+      "accepted_actions": 184,
+      "geometry_checks": 182,
+      "max_clear_distance_m": 18.298375706045352,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/426013_prior/events.jsonl",
+      "accepted_actions": 184,
+      "geometry_checks": 182,
+      "max_clear_distance_m": 18.298375706045352,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/84206084_base/events.jsonl",
+      "accepted_actions": 152,
+      "geometry_checks": 150,
+      "max_clear_distance_m": 19.769555230626743,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/84206084_j0_w100/events.jsonl",
+      "accepted_actions": 144,
+      "geometry_checks": 142,
+      "max_clear_distance_m": 19.769555230626743,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/84206084_j0_w25/events.jsonl",
+      "accepted_actions": 196,
+      "geometry_checks": 194,
+      "max_clear_distance_m": 19.314600345271806,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/84206084_j0_w50/events.jsonl",
+      "accepted_actions": 144,
+      "geometry_checks": 142,
+      "max_clear_distance_m": 19.769555230626743,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/84206084_j1_w100/events.jsonl",
+      "accepted_actions": 144,
+      "geometry_checks": 142,
+      "max_clear_distance_m": 19.769555230626743,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/84206084_j1_w25/events.jsonl",
+      "accepted_actions": 196,
+      "geometry_checks": 194,
+      "max_clear_distance_m": 19.314600345271806,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/84206084_j1_w50/events.jsonl",
+      "accepted_actions": 144,
+      "geometry_checks": 142,
+      "max_clear_distance_m": 19.769555230626743,
+      "valid": true
+    },
+    {
+      "path": "results/q4_regression/84206084_prior/events.jsonl",
+      "accepted_actions": 192,
+      "geometry_checks": 190,
+      "max_clear_distance_m": 19.314600345271806,
+      "valid": true
+    },
+    {
+      "path": "results/q4_smoke/240000000_base/events.jsonl",
+      "accepted_actions": 258,
+      "geometry_checks": 256,
+      "max_clear_distance_m": 8.019673219580147,
+      "valid": true
+    },
+    {
+      "path": "results/q4_smoke/240000000_j0_w100/events.jsonl",
+      "accepted_actions": 258,
+      "geometry_checks": 256,
+      "max_clear_distance_m": 7.796025778874594,
+      "valid": true
+    },
+    {
+      "path": "results/q4_smoke/240000000_j0_w25/events.jsonl",
+      "accepted_actions": 258,
+      "geometry_checks": 256,
+      "max_clear_distance_m": 7.796025778874594,
+      "valid": true
+    },
+    {
+      "path": "results/q4_smoke/240000000_j0_w50/events.jsonl",
+      "accepted_actions": 258,
+      "geometry_checks": 256,
+      "max_clear_distance_m": 7.796025778874594,
+      "valid": true
+    },
+    {
+      "path": "results/q4_smoke/240000000_j1_w100/events.jsonl",
+      "accepted_actions": 258,
+      "geometry_checks": 256,
+      "max_clear_distance_m": 7.796025778874594,
+      "valid": true
+    },
+    {
+      "path": "results/q4_smoke/240000000_j1_w25/events.jsonl",
+      "accepted_actions": 258,
+      "geometry_checks": 256,
+      "max_clear_distance_m": 7.796025778874594,
+      "valid": true
+    },
+    {
+      "path": "results/q4_smoke/240000000_j1_w50/events.jsonl",
+      "accepted_actions": 258,
+      "geometry_checks": 256,
+      "max_clear_distance_m": 7.796025778874594,
+      "valid": true
+    },
+    {
+      "path": "results/q4_smoke/240000000_prior/events.jsonl",
+      "accepted_actions": 258,
+      "geometry_checks": 256,
+      "max_clear_distance_m": 7.796025778874594,
+      "valid": true
+    },
+    {
+      "path": "results/q4_stress/240300000_base/events.jsonl",
+      "accepted_actions": 327,
+      "geometry_checks": 325,
+      "max_clear_distance_m": 12.088749090223688,
+      "valid": true
+    },
+    {
+      "path": "results/q4_stress/240300000_j1_w100/events.jsonl",
+      "accepted_actions": 327,
+      "geometry_checks": 325,
+      "max_clear_distance_m": 12.088749090223688,
+      "valid": true
+    },
+    {
+      "path": "results/q4_stress/240300000_prior/events.jsonl",
+      "accepted_actions": 330,
+      "geometry_checks": 328,
+      "max_clear_distance_m": 10.826309096502843,
+      "valid": true
+    },
+    {
+      "path": "results/q4_test/240200000_base/events.jsonl",
+      "accepted_actions": 268,
+      "geometry_checks": 266,
+      "max_clear_distance_m": 10.219962852251035,
+      "valid": true
+    },
+    {
+      "path": "results/q4_test/240200000_j1_w100/events.jsonl",
+      "accepted_actions": 269,
+      "geometry_checks": 267,
+      "max_clear_distance_m": 12.1915292357015,
+      "valid": true
+    },
+    {
+      "path": "results/q4_test/240200000_prior/events.jsonl",
+      "accepted_actions": 269,
+      "geometry_checks": 267,
+      "max_clear_distance_m": 12.1915292357015,
+      "valid": true
+    },
+    {
+      "path": "results/q4_worst_replay/240206025_base/events.jsonl",
+      "accepted_actions": 240,
+      "geometry_checks": 238,
+      "max_clear_distance_m": 19.190507789972212,
+      "valid": true
+    },
+    {
+      "path": "results/q4_worst_replay/240206025_j1_w100/events.jsonl",
+      "accepted_actions": 319,
+      "geometry_checks": 317,
+      "max_clear_distance_m": 18.292488399680696,
+      "valid": true
+    },
+    {
+      "path": "results/q4_worst_replay/240206025_prior/events.jsonl",
+      "accepted_actions": 317,
+      "geometry_checks": 315,
+      "max_clear_distance_m": 17.151003374957785,
+      "valid": true
+    }
+  ]
+}
