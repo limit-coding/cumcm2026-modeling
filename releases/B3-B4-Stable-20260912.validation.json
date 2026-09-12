@@ -1,0 +1,82 @@
+{
+  "package": "B3-B4-Stable-20260912.zip",
+  "sha256": "6a71a9a833a4b7160f1571bda8952b25fe66d9b9d162b336d5c3b737362dd11a",
+  "source_commit": "c56720407d780942452a3a15b315d39b2e792f91",
+  "files": 151,
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows",
+  "macos_tested": false,
+  "checks": [
+    {
+      "args": [
+        "launch.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "bounded\nexact\nPackage integrity and both policy gates: OK\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "launch.py",
+        "--mode",
+        "3",
+        "--compare"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"variant\": \"h000\",\n  \"n\": 13,\n  \"seed\": 42,\n  \"cleared_count\": 13,\n  \"virtual_time_s\": 3254.888432,\n  \"average_time_s\": 250.37603323076925,\n  \"valid\": true\n}\n推荐版本：bounded；本地合成场景，不是官方成绩。\n<extracted_bundle>\\output\\01_41机制迁移实验\\results\\q3_manual_20260912T155746354365\\42_h000\n{\n  \"variant\": \"bounded\",\n  \"n\": 13,\n  \"seed\": 42,\n  \"cleared_count\": 13,\n  \"virtual_time_s\": 3056.564063,\n  \"average_time_s\": 235.12031253846152,\n  \"valid\": true\n}\n推荐版本：bounded；本地合成场景，不是官方成绩。\n<extracted_bundle>\\output\\01_41机制迁移实验\\results\\q3_manual_20260912T155748119606\\42_bounded\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "launch.py",
+        "--mode",
+        "4",
+        "--compare"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"variant\": \"base\",\n  \"n\": 13,\n  \"seed\": 42,\n  \"cleared_count\": 13,\n  \"virtual_time_s\": 6016.752159,\n  \"average_time_s\": 462.82708915384615,\n  \"valid\": true\n}\n本地合成场景，非官方成绩。日志：<extracted_bundle>\\output\\第四问结构优化实验\\results\\q4_manual_20260912T155750713024\\42_base\n{\n  \"variant\": \"exact\",\n  \"n\": 13,\n  \"seed\": 42,\n  \"cleared_count\": 13,\n  \"virtual_time_s\": 6016.752159,\n  \"average_time_s\": 462.82708915384615,\n  \"valid\": true\n}\n本地合成场景，非官方成绩。日志：<extracted_bundle>\\output\\第四问结构优化实验\\results\\q4_manual_20260912T155751793781\\42_exact\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "launch.py",
+        "--mode",
+        "3"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "stdout": "{\n  \"mode\": 3,\n  \"variant\": \"bounded\",\n  \"n\": 13,\n  \"seed\": 42,\n  \"cleared_count\": 13,\n  \"virtual_time_s\": 3056.564063,\n  \"average_time_s\": 235.12031253846152,\n  \"valid\": true\n}\n本地合成场景；不是官方成绩。日志：<extracted_bundle>\\output\\01_41机制迁移实验\\results\\q3_manual_20260912T155852516954\\42_bounded\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "launch.py",
+        "--mode",
+        "4"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "stdout": "{\n  \"mode\": 4,\n  \"variant\": \"exact\",\n  \"n\": 13,\n  \"seed\": 42,\n  \"cleared_count\": 13,\n  \"virtual_time_s\": 6016.752159,\n  \"average_time_s\": 462.82708915384615,\n  \"valid\": true\n}\n本地合成场景；不是官方成绩。日志：<extracted_bundle>\\output\\第四问结构优化实验\\results\\q4_manual_20260912T155855059245\\42_exact\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "launch.py",
+        "--mode",
+        "4",
+        "--candidate"
+      ],
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "passed": true,
+      "stdout": "",
+      "stderr": "usage: launch.py [-h] [--mode {3,4}] [--seed SEED]\n                 [--count {10,11,12,13,14,15,16}] [--check] [--compare]\nlaunch.py: error: unrecognized arguments: --candidate\n"
+    }
+  ],
+  "channel": "stable",
+  "canonical_source_files_equal_to_v5": 111,
+  "no_cross_candidate_entry": true
+}

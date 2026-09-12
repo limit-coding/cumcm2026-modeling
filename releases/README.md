@@ -1,6 +1,6 @@
 # 当前推荐：稳定运行包（2026-09-12）
 
-**下载：[Windows / macOS 稳定版 ZIP](B3-B4-Stable-20260912.zip?raw=true)**
+**下载：[Windows / macOS 稳定版 ZIP](B3-B4-Stable-20260912.zip?raw=true)**（1.33 MB，152个文件，含清单）。
 
 [SHA-256](B3-B4-Stable-20260912.sha256) · [解压验证记录](B3-B4-Stable-20260912.validation.json) · [版本核验与v5撤回说明](STABLE_REVIEW_20260912.md)
 
@@ -8,7 +8,7 @@
 
 Windows：先运行 `Install-Windows.cmd`，再运行 `Run-Q3-Windows.cmd` 或 `Run-Q4-Windows.cmd`。
 macOS：先运行 `bash Install-macOS.command`，再运行对应的 `Run-Q3-macOS.command` 或 `Run-Q4-macOS.command`。
-需要Python（推荐3.12）及首次联网安装依赖。Windows解压验证见上方记录；macOS尚未实机验证。本地模拟结果不等于官方成绩。
+需要Python（推荐3.12）及首次联网安装依赖。Windows已通过全部文件哈希、两问旧版/推荐版对照、默认直接启动及未采纳候选入口拒绝检查，共6项；macOS尚未实机验证。本地模拟结果不等于官方成绩。
 
 ## v5已撤回
 
