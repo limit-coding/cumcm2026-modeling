@@ -1,0 +1,1558 @@
+{
+  "snapshot_date": "2026-09-12",
+  "schema_version": 1,
+  "skills": [
+    {
+      "name": "bzd-abstract-checker",
+      "path": "skills/bzd-abstract-checker",
+      "group": "skills",
+      "description": "Review a user-provided Chinese mathematical-modeling abstract without requiring the problem statement or full paper, identify concrete writing defects, and prioritize revisions. Use when the user asks to check, diagnose, or improve a modeling-paper abstract; do not claim coverage or factual consistency that cannot be verified without the problem or paper.",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "bzd-ai-usage-disclosure",
+      "path": "skills/bzd-ai-usage-disclosure",
+      "group": "skills",
+      "description": "Generate or review mathematical-modeling competition AI tool usage statements and the anonymous AI工具使用详情.pdf. Use when users provide real AI usage records, or when checking a paper, statement, details PDF, code, and AI records for completeness, anonymity, and consistency.",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "bzd-cumcm-school-awards",
+      "path": "skills/bzd-cumcm-school-awards",
+      "group": "skills",
+      "description": "Query 2021-2025 CUMCM school awards and 2026 forecasts, or assess a student's preparation distance from provincial and national awards using school history and prior modeling experience.",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "bzd-model-assumption-checker",
+      "path": "skills/bzd-model-assumption-checker",
+      "group": "skills",
+      "description": "Review a mathematical-modeling paper's model-assumption section against the complete problem statement. Diagnose whether each assumption is necessary, evidence-based, compatible with the task, appropriately simplified, and usable by the later model. Use for assumption review, not automatic full-paper review or unsupported assumption generation.",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "bzd-model-dictionary",
+      "path": "skills/bzd-model-dictionary",
+      "group": "skills",
+      "description": "Query the bundled BZD mathematical-modeling dictionary for a user-selected model, explain its assumptions, inputs, outputs, limitations and validation, then judge whether it fits the current competition problem and data. Use when a user asks whether a proposed model is appropriate, requests model feasibility review, or wants dictionary-based alternatives for a modeling task.",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "bzd-model-solution-checker",
+      "path": "skills/bzd-model-solution-checker",
+      "group": "skills",
+      "description": "Review the model establishment, numerical solution, result analysis, model validation, and sensitivity or robustness sections of a mathematical-modeling paper against the complete problem. Use for core-model-section diagnosis, not automatic full-paper scoring or unsupported recomputation.",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "bzd-modeling-ideas",
+      "path": "skills/bzd-modeling-ideas",
+      "group": "skills",
+      "description": "Generate a coherent, whole-paper mathematical modeling solution framework from a complete contest problem. Use after the user supplies a CUMCM or other modeling problem and asks for modeling ideas, an overall solution plan, question-by-question analysis, candidate-model comparison, model-selection reasons, innovations, validation, or cross-question linkage. For every question, explain the task and mathematical essence, compare multiple feasible models in tables, recommend a route with explicit reasons, and keep all questions connected through shared data, variables, parameters, constraints, and validation.",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "bzd-modeling-workflow",
+      "path": "skills/bzd-modeling-workflow",
+      "group": "skills",
+      "description": "Orchestrate the BZD mathematical-modeling Skills across problem reading, idea generation, model selection, paper drafting, section checks, final format/AIGC audits and judge-style scoring. Use when a user wants one entry point, an end-to-end competition workflow, the next appropriate Skill, or coordinated processing of a problem and paper.",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "bzd-paper-aigc-auditor",
+      "path": "skills/bzd-paper-aigc-auditor",
+      "group": "skills",
+      "description": "对数学建模竞赛论文进行两层AI痕迹审计——第一层9维检测(语言层面60%：连接词/排比/拔高词/被动句/段落规律/文本复杂度；事实层面40%：引文验证/数值一致性/术语一致性)，第二层模型合理性深度审查。严格判分+一票否决+问题标红。输出分层HTML报告。",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "bzd-paper-format-checker",
+      "path": "skills/bzd-paper-format-checker",
+      "group": "skills",
+      "description": "Review a complete mathematical-modeling competition paper with an atomic checklist covering abstract readability, page structure, typography, headings, pagination, figures, tables, equations, anonymity, metadata, visual balance, and page allocation. Return the review in chat or Markdown by default, and provide the bundled single-sheet checklist when the user requests a reusable form. Use when the user provides a PDF or Word paper and asks for a full-paper format and writing-compliance audit; do not replace technical model correctness review.",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "bzd-problem-analysis-checker",
+      "path": "skills/bzd-problem-analysis-checker",
+      "group": "skills",
+      "description": "Review a Chinese mathematical-modeling problem-analysis section against the original problem, checking task classification, data reasoning, cross-problem linkage, model-choice rationale, validation planning, chapter boundaries, and the overall solution framework. Use for diagnosis, not automatic full rewriting.",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "bzd-problem-restatement",
+      "path": "skills/bzd-problem-restatement",
+      "group": "skills",
+      "description": "Generate a compliant Chinese mathematical-modeling problem-restatement chapter from a complete problem statement, or review a user's restatement against the original problem. Covers research background, problem review, and research overview; does not perform the separate problem-analysis chapter.",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "bzd-problem-translator",
+      "path": "skills/bzd-problem-translator",
+      "group": "skills",
+      "description": "Translate a complete mathematical modeling contest problem sentence by sentence into precise modeling language, preserve every substantive condition and definition, expose hidden constraints, draw a mandatory Mermaid cross-question flowchart, audit omissions, and deliver one easy-to-open Markdown report. Use whenever a user supplies a CUMCM or other modeling problem and asks to interpret, translate, unpack, read closely, identify requirements, or avoid missing details before modeling.",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "bzd-reference-appendix-checker",
+      "path": "skills/bzd-reference-appendix-checker",
+      "group": "skills",
+      "description": "Check a mathematical-modeling paper's in-text citations, bibliography, appendix length and content, code, supporting files, reproducibility, consistency, and anonymity. Use when the user provides a paper or related materials and wants one consolidated P0-P3 audit; do not generate or invent missing sources or programs.",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "bzd-review-paper",
+      "path": "skills/bzd-review-paper",
+      "group": "skills",
+      "description": "Review mathematical modeling competition papers from a complete problem and paper, with an optional strict bzd-paper-format-checker audit, itemized problem-specific scoring, a bottom-up low-score safeguard, and CUMCM award calibration by problem type, division, region, school and advisor. Generate a Chinese HTML judge report.",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "bzd-symbol-notation-checker",
+      "path": "skills/bzd-symbol-notation-checker",
+      "group": "skills",
+      "description": "Review the symbol-notation section of a mathematical-modeling paper against the full paper. Check table coverage, symbol meanings, units, overloading, case and subscript consistency, first-use definitions, formula usage, and visible table formatting. Use for symbol-table diagnosis, not general paper review.",
+      "source": "https://github.com/BZDmathclub/bzd-math-modeling-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "experimental-design",
+      "path": "skills/experimental-design",
+      "group": "skills",
+      "description": "Design experiments and studies BEFORE data is collected — choosing a design, randomizing, blocking, and laying out treatment combinations so results are interpretable. Use whenever someone is planning a study, asks how to assign subjects/samples to groups, mentions randomization, blocking, stratification, controls, factorial or fractional-factorial designs, design of experiments (DOE), screening many factors, response-surface optimization, crossover or repeated-measures or split-plot designs, cluster/group randomization, Latin squares, plate layouts, batch/run-order effects, replication vs. pseudoreplication, or sequential/adaptive/group-sequential designs. Trigger even for informal phrasings like \"how should I set up this experiment\", \"how do I avoid confounding\", \"what's the best way to test these 6 factors\", or \"assign these mice to conditions\". For computing the sample size or power once the design is chosen, use statistical-power; for analyzing data already collected, use statistical-analysis.",
+      "source": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "exploratory-data-analysis",
+      "path": "skills/exploratory-data-analysis",
+      "group": "skills",
+      "description": "Perform bounded, local exploratory analysis of explicitly supported scientific files. Use for redacted CSV/TSV/JSON profiles; optional NumPy, HDF5, FASTA/FASTQ, and basic image metadata inspection; missingness/leakage audits; outlier and transformation sensitivity; and rigorous EDA report scaffolds. Other domain formats are reference-only and unknown formats fail closed.",
+      "source": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "hypothesis-generation",
+      "path": "skills/hypothesis-generation",
+      "group": "skills",
+      "description": "Formulate evidence-bounded scientific questions, candidate hypotheses, rival explanations, causal or associational claims, discriminating predictions, measurements, and preregistration-ready analysis plans. Use when turning observations or preliminary findings into transparent, testable research plans without treating hypotheses as facts.",
+      "source": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "math-modeling-paper-workflow",
+      "path": "skills/math-modeling-paper-workflow",
+      "group": "skills",
+      "description": "以角色分离、科研证据链、可复现管线和质量闸完成或审查数学建模竞赛论文。用于数模、数学建模、CUMCM、MCM/ICM、统计建模等任务，覆盖规则核验、逐句读题、数据审计、科研检索、模型选型、代码求解、统计与不确定性检验、图表、写作、独立审稿、编译和提交；不替代当届官方规则核验。",
+      "source": "local integrated workflow",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "peer-review",
+      "path": "skills/peer-review",
+      "group": "skills",
+      "description": "Prepare evidence-bounded, constructive peer-review drafts and structured manuscript assessments. Use for authorized review of scientific manuscripts, protocols, preprints, or research proposals; reporting-guideline selection; claim–evidence checks; methods, statistics, reproducibility, ethics, figure/table, and citation critique; or revision-response planning.",
+      "source": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "scientific-writing",
+      "path": "skills/scientific-writing",
+      "group": "skills",
+      "description": "Draft, revise, and audit scientific manuscripts or reports with explicit evidence provenance, reporting-guideline coverage, authorship accountability, confidentiality controls, and local consistency checks. Use for manuscript sections, references, declarations, tables, figures, or submission preparation when scientific accuracy and traceability matter.",
+      "source": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "statistical-analysis",
+      "path": "skills/statistical-analysis",
+      "group": "skills",
+      "description": "Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives, and APA-formatted reporting. Use whenever a user wants to compare groups, test a hypothesis, analyze experimental or survey data, check statistical assumptions, compute required sample sizes, or write up results - even if they never name a specific test. Covers t-tests, ANOVA, chi-square, correlation, regression, non-parametric and Bayesian methods. For low-level model APIs, see the statsmodels and pymc skills.",
+      "source": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "pdf",
+      "path": "runtime-skills/pdf",
+      "group": "runtime-skills",
+      "description": "Read, create, inspect, render, and verify PDF files where visual layout matters, including fillable AcroForms. Use Poppler rendering plus Python tools such as reportlab, pdfplumber, and pypdf for generation and extraction.",
+      "source": "installed host-provided skill snapshot",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    },
+    {
+      "name": "tabbit",
+      "path": "runtime-skills/tabbit",
+      "group": "runtime-skills",
+      "description": "Use in Web Browser related task such as web navigation, inspection, interaction, or visual verification. Control the user's Tabbit Browser through its installed CLI and browser-owned Playwright runtime.",
+      "source": "installed host-provided skill snapshot",
+      "version_note": "本地已安装版本快照；不宣称等同上游当前版本"
+    }
+  ],
+  "adaptations": [
+    {
+      "file": "skills/math-modeling-paper-workflow/references/source-synthesis.md",
+      "change": "本机个人绝对路径替换为占位符"
+    }
+  ],
+  "excluded": [
+    "skills/bzd-cumcm-school-awards/scripts/__pycache__/query_school.cpython-312.pyc",
+    "skills/bzd-model-dictionary/scripts/__pycache__/query_dictionary.cpython-312.pyc",
+    "skills/bzd-paper-format-checker/assets/~$数学建模论文各板块自查表.xlsx",
+    "skills/bzd-reference-appendix-checker/bzd-reference-appendix-checker/agents/openai.yaml",
+    "skills/bzd-reference-appendix-checker/bzd-reference-appendix-checker/references/appendix-rules.md",
+    "skills/bzd-reference-appendix-checker/bzd-reference-appendix-checker/references/checklist.md",
+    "skills/bzd-reference-appendix-checker/bzd-reference-appendix-checker/references/reference-rules.md",
+    "skills/bzd-reference-appendix-checker/bzd-reference-appendix-checker/SKILL.md",
+    "skills/bzd-review-paper/scripts/__pycache__/award_position.cpython-312.pyc",
+    "skills/bzd-review-paper/scripts/__pycache__/competition_context.cpython-312.pyc",
+    "skills/bzd-review-paper/scripts/__pycache__/score_percentile.cpython-312.pyc",
+    "skills/experimental-design/scripts/__pycache__/doe_designs.cpython-312.pyc",
+    "skills/experimental-design/scripts/__pycache__/randomization.cpython-312.pyc",
+    "skills/exploratory-data-analysis/scripts/__pycache__/__init__.cpython-312.pyc",
+    "skills/exploratory-data-analysis/scripts/__pycache__/_capabilities.cpython-312.pyc",
+    "skills/exploratory-data-analysis/scripts/__pycache__/_common.cpython-312.pyc",
+    "skills/exploratory-data-analysis/scripts/__pycache__/_structured.cpython-312.pyc",
+    "skills/exploratory-data-analysis/scripts/__pycache__/_tabular.cpython-312.pyc",
+    "skills/exploratory-data-analysis/scripts/__pycache__/capability_manifest.cpython-312.pyc",
+    "skills/exploratory-data-analysis/scripts/__pycache__/distribution_sensitivity.cpython-312.pyc",
+    "skills/exploratory-data-analysis/scripts/__pycache__/eda_analyzer.cpython-312.pyc",
+    "skills/exploratory-data-analysis/scripts/__pycache__/image_inspector.cpython-312.pyc",
+    "skills/exploratory-data-analysis/scripts/__pycache__/missingness_leakage_audit.cpython-312.pyc",
+    "skills/exploratory-data-analysis/scripts/__pycache__/report_scaffold.cpython-312.pyc",
+    "skills/exploratory-data-analysis/scripts/__pycache__/sequence_inspector.cpython-312.pyc",
+    "skills/exploratory-data-analysis/scripts/__pycache__/tabular_profile.cpython-312.pyc",
+    "skills/hypothesis-generation/scripts/__pycache__/_common.cpython-312.pyc",
+    "skills/hypothesis-generation/scripts/__pycache__/audit_evidence_ledger.cpython-312.pyc",
+    "skills/hypothesis-generation/scripts/__pycache__/check_falsification_controls.cpython-312.pyc",
+    "skills/hypothesis-generation/scripts/__pycache__/check_operationalization.cpython-312.pyc",
+    "skills/hypothesis-generation/scripts/__pycache__/generate_preregistration_scaffold.cpython-312.pyc",
+    "skills/hypothesis-generation/scripts/__pycache__/lint_causal_claims.cpython-312.pyc",
+    "skills/hypothesis-generation/scripts/__pycache__/validate_hypothesis_schema.cpython-312.pyc",
+    "skills/hypothesis-generation/scripts/__pycache__/validate_prediction_matrix.cpython-312.pyc",
+    "skills/peer-review/scripts/__pycache__/_common.cpython-312.pyc",
+    "skills/peer-review/scripts/__pycache__/audit_citations.cpython-312.pyc",
+    "skills/peer-review/scripts/__pycache__/audit_statistics_reproducibility.cpython-312.pyc",
+    "skills/peer-review/scripts/__pycache__/generate_review_scaffold.cpython-312.pyc",
+    "skills/peer-review/scripts/__pycache__/lint_review.cpython-312.pyc",
+    "skills/peer-review/scripts/__pycache__/select_reporting_guidelines.cpython-312.pyc",
+    "skills/peer-review/scripts/__pycache__/validate_claim_evidence.cpython-312.pyc",
+    "skills/peer-review/scripts/__pycache__/validate_review_intake.cpython-312.pyc",
+    "skills/scientific-writing/scripts/__pycache__/_common.cpython-312.pyc",
+    "skills/scientific-writing/scripts/__pycache__/audit_claims.cpython-312.pyc",
+    "skills/scientific-writing/scripts/__pycache__/check_consistency.cpython-312.pyc",
+    "skills/scientific-writing/scripts/__pycache__/check_references.cpython-312.pyc",
+    "skills/scientific-writing/scripts/__pycache__/lint_manuscript.cpython-312.pyc",
+    "skills/scientific-writing/scripts/__pycache__/scaffold_manuscript.cpython-312.pyc",
+    "skills/scientific-writing/scripts/__pycache__/select_reporting_guidelines.cpython-312.pyc",
+    "skills/scientific-writing/scripts/__pycache__/validate_authorship.cpython-312.pyc",
+    "skills/scientific-writing/scripts/__pycache__/validate_manifest.cpython-312.pyc",
+    "skills/statistical-analysis/scripts/__pycache__/assumption_checks.cpython-312.pyc"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "size": 44,
+      "sha256": "d3ce83d709db19311c436662a3ebb5e9cc02861be8b451a639d808a043807713"
+    },
+    {
+      "path": "CATALOG.md",
+      "size": 11856,
+      "sha256": "47d020ce48d16c9717b0e8b394429f8dc7af30cc59fc20a354112fa3d45cc581"
+    },
+    {
+      "path": "docs/DEPENDENCIES.md",
+      "size": 1237,
+      "sha256": "259618161cb6049b048fa81e5d0ebebbe469703c022f71a772054c99e1c12d2b"
+    },
+    {
+      "path": "docs/REVIEW_WORKFLOW.md",
+      "size": 3573,
+      "sha256": "b7fbc6c99998829180ebcd2ae0fc0111e580fe474f4bc5a49d73797f57485258"
+    },
+    {
+      "path": "docs/SCORING_MODES.md",
+      "size": 1865,
+      "sha256": "b52cc6bae59761f35227cba32a0d312b5bab47cd50e621b2c74cdabf36ba9186"
+    },
+    {
+      "path": "README.md",
+      "size": 2950,
+      "sha256": "ff83a51838dedf33a9897560b0319254db92ad5ebde7f21634b8d2f858574d86"
+    },
+    {
+      "path": "runtime-skills/pdf/agents/openai.yaml",
+      "size": 302,
+      "sha256": "5819dd168e544e3293d1501174130c56e139eb37c7d176884d8c6de4b9354f56"
+    },
+    {
+      "path": "runtime-skills/pdf/assets/file-document.png",
+      "size": 1550,
+      "sha256": "bbb3c29874cb3bc706eef9ba4436c7ef8ef33462a173c4c3d4deeec774e4da79"
+    },
+    {
+      "path": "runtime-skills/pdf/container_tools/mark_artifact_operation_started.mjs",
+      "size": 735,
+      "sha256": "968d66a7b491c7728f2ab009dcb54ac0025d6f474de6f3734f66b8809f6c18a8"
+    },
+    {
+      "path": "runtime-skills/pdf/SKILL.md",
+      "size": 8076,
+      "sha256": "a13d2f878d6f79df9ebba91901c0b09bf799e83973b47ebba2104e385b6e4ede"
+    },
+    {
+      "path": "runtime-skills/tabbit/.tabbit-dance-managed",
+      "size": 8,
+      "sha256": "5b4bc29f140e30c01417d810e700ecc54a84a0107566d84215b42e5742ef8d96"
+    },
+    {
+      "path": "runtime-skills/tabbit/agents/openai.yaml",
+      "size": 248,
+      "sha256": "1af19653294143d9df977a98adbbb26565de94a59c25cfac92441ab0f3bfb419"
+    },
+    {
+      "path": "runtime-skills/tabbit/references/host-routing.md",
+      "size": 3695,
+      "sha256": "d382f93e3ba97f10411932ab1cc71ce7d23e72b0f092dcbf2071a5535fc6a588"
+    },
+    {
+      "path": "runtime-skills/tabbit/references/recovery.md",
+      "size": 2286,
+      "sha256": "fe76d97bb4938361d11766cbb41aa2fb5ffdd907ad6e8e8fc3bea44b1d108d67"
+    },
+    {
+      "path": "runtime-skills/tabbit/SKILL.md",
+      "size": 13571,
+      "sha256": "6786ee13ce35ab2110d2b37a58fd628878c5086a98b9fba9da5ea2d392ac1a48"
+    },
+    {
+      "path": "scripts/install_skills.py",
+      "size": 2234,
+      "sha256": "8c0c25975acb74cbc1d931a0ae657caaa0e05e1a2c99de17173e0f6547a6deee"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "size": 1696,
+      "sha256": "dc725255d986ec1ac19bb98cc428c5922c49ba404646793f0b903c19ce93db95"
+    },
+    {
+      "path": "skills/bzd-abstract-checker/agents/openai.yaml",
+      "size": 337,
+      "sha256": "c58a030a5e703751eedcf4f9aec140537286cd1ba5dfb8ced486a7506646e09f"
+    },
+    {
+      "path": "skills/bzd-abstract-checker/references/rubric.md",
+      "size": 4671,
+      "sha256": "135b55754820c14b6e75fdeda62fcb5e4f8a8b39a3e7708d5e9cfb8d15e26006"
+    },
+    {
+      "path": "skills/bzd-abstract-checker/SKILL.md",
+      "size": 4091,
+      "sha256": "47bc8430ae54297fab3b1f78025ee8c0b702c0ae3c4365682235ea065aef9abe"
+    },
+    {
+      "path": "skills/bzd-ai-usage-disclosure/agents/openai.yaml",
+      "size": 352,
+      "sha256": "95e3424baaab23bfdba957885f36c4122c24147dc38866c8f0e66cf6a05b9c1c"
+    },
+    {
+      "path": "skills/bzd-ai-usage-disclosure/references/compliance-checklist.md",
+      "size": 3501,
+      "sha256": "81ff94fa0057d2667de46650c41ca4c95c18c75552412e95744cce15863b0059"
+    },
+    {
+      "path": "skills/bzd-ai-usage-disclosure/references/details-template.md",
+      "size": 3945,
+      "sha256": "06f10956b62d8f3763e07698c4cb78254de05fec7aeb1636237b1a319b6bf124"
+    },
+    {
+      "path": "skills/bzd-ai-usage-disclosure/references/statement-rules.md",
+      "size": 1751,
+      "sha256": "29b170625cad573b53423450a589a72b4f9c87fed4d6a58e92be3cec3cd9f56d"
+    },
+    {
+      "path": "skills/bzd-ai-usage-disclosure/references/usage-categories.md",
+      "size": 1715,
+      "sha256": "0264c8894ea1f36123cfdf88c8ff2a57118678c86d05653487bcf3ce7556851e"
+    },
+    {
+      "path": "skills/bzd-ai-usage-disclosure/SKILL.md",
+      "size": 6502,
+      "sha256": "6287b3186bc06baca4e046eb5ea247937e2706c225f3ce29706ec21185833765"
+    },
+    {
+      "path": "skills/bzd-cumcm-school-awards/agents/openai.yaml",
+      "size": 255,
+      "sha256": "d640538b96001e87d28ae24a280d2defbe1edc356e4d166a0aa47d8b020e22e7"
+    },
+    {
+      "path": "skills/bzd-cumcm-school-awards/assets/高教社杯国赛学校综合统计与2026预测.xlsx",
+      "size": 153954,
+      "sha256": "d2ff4ef372af4925e07f00c6013c029f872099143fce20560f394e7b7d7db707"
+    },
+    {
+      "path": "skills/bzd-cumcm-school-awards/scripts/query_school.py",
+      "size": 2168,
+      "sha256": "88ad5ac6c1f1a2ef6865e86a2bbe9667dfdee69fa6615dbb359c797f230fa924"
+    },
+    {
+      "path": "skills/bzd-cumcm-school-awards/SKILL.md",
+      "size": 2932,
+      "sha256": "982dc90a8575f94846c558f11b6291f10300b70d358a6bf75cb4de0bf1359442"
+    },
+    {
+      "path": "skills/bzd-model-assumption-checker/agents/openai.yaml",
+      "size": 319,
+      "sha256": "2e19c5b07989411d98d1b90fd8ce11acec2bfe12b743ffcf8903a53af777bee1"
+    },
+    {
+      "path": "skills/bzd-model-assumption-checker/references/assumption-review-rules.md",
+      "size": 4391,
+      "sha256": "e767ea64276058150e35070a893bdc63ea08b1c1e740bb9775a3357bc2681141"
+    },
+    {
+      "path": "skills/bzd-model-assumption-checker/SKILL.md",
+      "size": 4536,
+      "sha256": "73151e927a4fc497445e6970925f06f4a7a71e62cdb4d2bcd1bc10b2c530c92a"
+    },
+    {
+      "path": "skills/bzd-model-dictionary/agents/openai.yaml",
+      "size": 380,
+      "sha256": "e3a50a049ffa0c32141b5f28d6f66993031d5963871779840ad8377963980ad4"
+    },
+    {
+      "path": "skills/bzd-model-dictionary/assets/model-dictionary.json",
+      "size": 8677144,
+      "sha256": "a49e0790318a81e0b36c29b8d7fd493cefc1017e17626950aaeff3892939ada9"
+    },
+    {
+      "path": "skills/bzd-model-dictionary/references/fit-assessment.md",
+      "size": 3643,
+      "sha256": "5c39fe830e29680cfb04daf5167067f3ffdd9ea0684ba8f8270bf223a784b675"
+    },
+    {
+      "path": "skills/bzd-model-dictionary/scripts/query_dictionary.py",
+      "size": 2778,
+      "sha256": "acc9d62dd4e568615e98d25d40ec2ab72528166b3567da979bda9911f1daef0e"
+    },
+    {
+      "path": "skills/bzd-model-dictionary/SKILL.md",
+      "size": 4956,
+      "sha256": "30d1f348ceccaaa61603ee0747ac0d038a6fa7e2a28215150c35dbb6ee4f4d17"
+    },
+    {
+      "path": "skills/bzd-model-dictionary/处理报告.md",
+      "size": 633,
+      "sha256": "ab875fabb50f338479fed629d5805d648cb04e6c4de40dd658b185b6515a6296"
+    },
+    {
+      "path": "skills/bzd-model-solution-checker/agents/openai.yaml",
+      "size": 332,
+      "sha256": "bcb5755107e8f958092ac467de7c016b865ddbc77517e7376c5c8db96b3e7709"
+    },
+    {
+      "path": "skills/bzd-model-solution-checker/references/cumcm-abcde-solution-redflags.md",
+      "size": 4224,
+      "sha256": "6c96a0f55f2360cac64c00bf6fe6ef00a88e845b2a52b70e980d2cadd69c104e"
+    },
+    {
+      "path": "skills/bzd-model-solution-checker/references/model-establishment-and-solution.md",
+      "size": 3707,
+      "sha256": "0a1d4646d17aaecdc001999ad10b8e98acec87aed93641ec49aa0a1456d274d8"
+    },
+    {
+      "path": "skills/bzd-model-solution-checker/references/validation-and-sensitivity.md",
+      "size": 3693,
+      "sha256": "dc596fe559d597df97c92820bbf38a74c9fe87d6697f12f29b3bc6176d8c1792"
+    },
+    {
+      "path": "skills/bzd-model-solution-checker/SKILL.md",
+      "size": 5527,
+      "sha256": "87edafb91dca423c5d638e25b432629547be98c73d8cb4175be7d9a1706d6342"
+    },
+    {
+      "path": "skills/bzd-modeling-ideas/agents/openai.yaml",
+      "size": 366,
+      "sha256": "b08d60320e1dad7acc34176f4c11a9c01666ba948f2e25b18b9768527acbbcd9"
+    },
+    {
+      "path": "skills/bzd-modeling-ideas/references/cumcm-abcde-modeling-patterns.md",
+      "size": 3589,
+      "sha256": "9a4be20ae59fd8a0e0e6e44f21c0ea810345a2f993db41150b55d82e7eb3e034"
+    },
+    {
+      "path": "skills/bzd-modeling-ideas/references/integrated-modeling-patterns.md",
+      "size": 3682,
+      "sha256": "0b3026cd43bb09a057f2d10c389e00496f6b5231d69197b750f18890642fb013"
+    },
+    {
+      "path": "skills/bzd-modeling-ideas/references/strategy-output-standard.md",
+      "size": 2792,
+      "sha256": "578c022f16920d9b7e787f87758f20ad11ca24f550e49728997209bec72f0f3b"
+    },
+    {
+      "path": "skills/bzd-modeling-ideas/SKILL.md",
+      "size": 9290,
+      "sha256": "fb09ff604a1cd71bde7b100c8d8013858a997a898678fd6b374df6ebc4082d21"
+    },
+    {
+      "path": "skills/bzd-modeling-workflow/references/end-to-end-workflow.md",
+      "size": 3601,
+      "sha256": "2c00a8b7fc56359f187824f575e94e9fd84ae1e854a4dad912186ad273e62118"
+    },
+    {
+      "path": "skills/bzd-modeling-workflow/SKILL.md",
+      "size": 6781,
+      "sha256": "e77809f7534590240656f6c9077f56c2b1d237eea7bb9da2c238d4eb7aa9cf9c"
+    },
+    {
+      "path": "skills/bzd-paper-aigc-auditor/BZD数模论文AI痕迹审计完整Prompt.md",
+      "size": 39509,
+      "sha256": "99d18cb23aa0e12d2f49823f1aada4421285141c1e595b24844b58c95272bb42"
+    },
+    {
+      "path": "skills/bzd-paper-aigc-auditor/INTEGRATION_SUMMARY.md",
+      "size": 10598,
+      "sha256": "64d3faee91e1970831ce2bd4b770aadcb337fd79522a93326e096c98792396c4"
+    },
+    {
+      "path": "skills/bzd-paper-aigc-auditor/QUICK_CHECK_CARD.md",
+      "size": 5266,
+      "sha256": "684e1c61787877274a0003e52c8b49f3161a34cef043d59f4cd44cfe6cc4defc"
+    },
+    {
+      "path": "skills/bzd-paper-aigc-auditor/README.md",
+      "size": 11900,
+      "sha256": "9f56f5a6d611e04ec18260b597df961f8eca8886b977d72fe37c16318c8210e2"
+    },
+    {
+      "path": "skills/bzd-paper-aigc-auditor/references/audit-framework.md",
+      "size": 21319,
+      "sha256": "608c4589a88fd89a42fd05683913babaf0613e4fcebbaa95ccf1097759c02eec"
+    },
+    {
+      "path": "skills/bzd-paper-aigc-auditor/references/humanizer-keywords.txt",
+      "size": 2289,
+      "sha256": "609d67e88d2451ae696da534b2791b5d9d29e368103ea464c5c72dc7420518b9"
+    },
+    {
+      "path": "skills/bzd-paper-aigc-auditor/references/layer1-enhanced-detection.md",
+      "size": 19097,
+      "sha256": "61b6331a41cbc5e8e300c8c0c78d0427a77ce419173e7f03aec0934dc701c801"
+    },
+    {
+      "path": "skills/bzd-paper-aigc-auditor/references/models-zh.md",
+      "size": 7076,
+      "sha256": "88e21053372744ca9df2cd808569c5e7211f82d8f0742983338f8f8a1924d4ac"
+    },
+    {
+      "path": "skills/bzd-paper-aigc-auditor/references/nature-detector-integration.md",
+      "size": 13658,
+      "sha256": "8b4fad2c6589299b33d70ee840b8a8d11070ff0aec38dcb812f8de82629798cc"
+    },
+    {
+      "path": "skills/bzd-paper-aigc-auditor/references/patterns-zh.md",
+      "size": 9483,
+      "sha256": "ed7b670ea7740640c8cf3b84b52be01d73392ad8ab1f0d9bf54b1bd50906fbe3"
+    },
+    {
+      "path": "skills/bzd-paper-aigc-auditor/SKILL.md",
+      "size": 21325,
+      "sha256": "7a415113142eba1f5649ae0e2a5a0b35058522d6640924aac6d09f8efe7d3f25"
+    },
+    {
+      "path": "skills/bzd-paper-aigc-auditor/templates/BZD数模论文AI痕迹审计报告模板.html",
+      "size": 37167,
+      "sha256": "1ba6806ee90ebced639a77d83a953ec03621674639e14014be85da7d0e2798ef"
+    },
+    {
+      "path": "skills/bzd-paper-aigc-auditor/templates/BZD数模论文AI痕迹自查指南.html",
+      "size": 25618,
+      "sha256": "4a7f8d5017f57530fccd00205709f4c0503dbad8ad96dace0eae9801db42ea85"
+    },
+    {
+      "path": "skills/bzd-paper-format-checker/agents/openai.yaml",
+      "size": 701,
+      "sha256": "2510e450c145e6525d217cfd3441b62b4a849d9b11e8769d329815784d9d42fb"
+    },
+    {
+      "path": "skills/bzd-paper-format-checker/assets/数学建模论文各板块自查表.xlsx",
+      "size": 28444,
+      "sha256": "33514cde8ad163a068cef922d5458b08515b6b9190e18f4265644565db44edf0"
+    },
+    {
+      "path": "skills/bzd-paper-format-checker/assets/数学建模论文自查表.xlsx",
+      "size": 29294,
+      "sha256": "4a11be11f01e87a179909cf159fd31445de13bd03fdd43c2c3bfedb8c83f1421"
+    },
+    {
+      "path": "skills/bzd-paper-format-checker/references/format-review-rules.md",
+      "size": 20816,
+      "sha256": "dec5f3209f4dba7a80c0745d172ee290fefddd1d34293d4e2a301f7fb42654c2"
+    },
+    {
+      "path": "skills/bzd-paper-format-checker/references/paper-section-self-check-table.md",
+      "size": 29184,
+      "sha256": "aefed6a2e8e3482962041e91a77cf5b5b1ae854699a890863dfe330177bf5c21"
+    },
+    {
+      "path": "skills/bzd-paper-format-checker/SKILL.md",
+      "size": 14075,
+      "sha256": "7a40b648339b34d894cb37adc82c9e888a0171f5b4b91be064682b388f618b46"
+    },
+    {
+      "path": "skills/bzd-problem-analysis-checker/agents/openai.yaml",
+      "size": 354,
+      "sha256": "77bc6cbf27549c967af9f5ca7f222881a371c7256d372e91d124a4fe877d20d3"
+    },
+    {
+      "path": "skills/bzd-problem-analysis-checker/references/analysis-checklist.md",
+      "size": 3062,
+      "sha256": "dc83de3ee63605db5c0d7e9d3adc3642a91a029ef9c3b80a37b26a7ed7254d78"
+    },
+    {
+      "path": "skills/bzd-problem-analysis-checker/references/cumcm-abcde-analysis-checks.md",
+      "size": 3505,
+      "sha256": "6c30fb99174b67b34a763311fbbedb0f995f4f04f3a55620eec762720b239ace"
+    },
+    {
+      "path": "skills/bzd-problem-analysis-checker/SKILL.md",
+      "size": 4568,
+      "sha256": "5643f148ae24c221cbe107aeecef3768d278317a22c6d1b6ab2486316da963f8"
+    },
+    {
+      "path": "skills/bzd-problem-restatement/agents/openai.yaml",
+      "size": 350,
+      "sha256": "06beee88347b14d50b2aa80c4a10d9331422fbb81b4dde565f333f6948da4784"
+    },
+    {
+      "path": "skills/bzd-problem-restatement/references/restatement-rules.md",
+      "size": 2038,
+      "sha256": "3ed66afb25bf6d3079836f42e8a958a3ab1e345907998d6d62b408982c1c2eb4"
+    },
+    {
+      "path": "skills/bzd-problem-restatement/references/review-checklist.md",
+      "size": 1253,
+      "sha256": "99e819111eae6962361f4747c10f29d6ac2e5fa6b8aed7692773f8b8eaa4fa04"
+    },
+    {
+      "path": "skills/bzd-problem-restatement/SKILL.md",
+      "size": 4103,
+      "sha256": "0bacdcec283bffb6d2a1c5fe31fd581a01f90773c75990b676f7830e327f908e"
+    },
+    {
+      "path": "skills/bzd-problem-translator/agents/openai.yaml",
+      "size": 372,
+      "sha256": "9c1d9615145ad0ebdd02708082facc7bf0c8c49811476b38ab17d8ccc26a3e07"
+    },
+    {
+      "path": "skills/bzd-problem-translator/references/cumcm-abcde-translation-signals.md",
+      "size": 3308,
+      "sha256": "fe3ef4e58bc4e6f9e552147fc1fb8a6138c5e4507725543fd80dd5a81bbd4048"
+    },
+    {
+      "path": "skills/bzd-problem-translator/references/historical-review-signals.md",
+      "size": 3434,
+      "sha256": "6ed56965d88f1456545ed8422f5e8a9ef010b64fa72647141f091f64f1b8725b"
+    },
+    {
+      "path": "skills/bzd-problem-translator/references/md-output-standard.md",
+      "size": 4878,
+      "sha256": "7a407313aabb92b0874a5febc03b06312f24408f688b00dcf6039efaf4d87ba0"
+    },
+    {
+      "path": "skills/bzd-problem-translator/references/sentence-interpretation-rules.md",
+      "size": 3043,
+      "sha256": "0f40bb793cadaaac338e2296acde597236c21de927d73d2c437ecf625346ee6c"
+    },
+    {
+      "path": "skills/bzd-problem-translator/SKILL.md",
+      "size": 9506,
+      "sha256": "35ad663b1d2feb610a36e9e01218abd38c84b4ef03126af3b4f91f86fd0892c3"
+    },
+    {
+      "path": "skills/bzd-reference-appendix-checker/agents/openai.yaml",
+      "size": 343,
+      "sha256": "468a0a17debdb45768368c15ad6a897d26d117e482be34eb2f3614ea2cf7156b"
+    },
+    {
+      "path": "skills/bzd-reference-appendix-checker/references/appendix-rules.md",
+      "size": 1598,
+      "sha256": "be89448998ccd799ccda5cbb182f1a6e3ebb814137bc15a5ebedb724ff87fd18"
+    },
+    {
+      "path": "skills/bzd-reference-appendix-checker/references/checklist.md",
+      "size": 3272,
+      "sha256": "a6e97d8a2c8f801435778d546106545d5cc64f34bd950191c6dbd584302ecdfb"
+    },
+    {
+      "path": "skills/bzd-reference-appendix-checker/references/reference-rules.md",
+      "size": 1668,
+      "sha256": "4753c2a8866bb6c61eed6547f909bf5b17906018f97e4606e10b3a3c0b34d65a"
+    },
+    {
+      "path": "skills/bzd-reference-appendix-checker/SKILL.md",
+      "size": 5309,
+      "sha256": "85d7fc3f3935b6aff9d7ea3ef9271c9390b502430df7c3940a7a345815f493cf"
+    },
+    {
+      "path": "skills/bzd-review-paper/agents/openai.yaml",
+      "size": 691,
+      "sha256": "34339951fd7c4175222a37ee1c333e110159f980197a463270a327277a44c646"
+    },
+    {
+      "path": "skills/bzd-review-paper/assets/report-template.html",
+      "size": 7497,
+      "sha256": "cfeecbeddfa91eea41abda30704d1304630de53b55e25d5e9288ce9c2a8e816c"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/atomic-deduction-scoring.md",
+      "size": 7103,
+      "sha256": "6dc88eb7ec2eb288f011d89e84d482a182c0a1246518bca51613c8c1b164c06c"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/award-ranking-output.md",
+      "size": 6060,
+      "sha256": "92b39ab4b1f4cf28d4a9284083dbeac9712aa6111e50ced5a4e667b07a35e310"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/calibration-record-template.md",
+      "size": 1472,
+      "sha256": "f277b8a426f4958b7901777ccfebb281702a0da301715206ad86a15969a3d1d7"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/calibrations/cpgmcm-2024-c-core-loss.md",
+      "size": 4596,
+      "sha256": "2bd3f39abeac0c536eca131c83d139b9fe2d565ffca5e1d5f4f8320406f78cfa"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/calibrations/cpgmcm-2024-f-xray-pulsar.md",
+      "size": 3899,
+      "sha256": "cd4c972029f60fea2ae233648434e7e22c524329fd00c04a38e2827d0952e8b9"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/calibrations/cumcm-2022-a-wave-energy.md",
+      "size": 2988,
+      "sha256": "0cc435953998d983c4f852fc220f3ee012fad48ebdbfd71fcd2a4698d05dbbdf"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/calibrations/cumcm-2022-b-bearing-only-uav.md",
+      "size": 2696,
+      "sha256": "20e3c980199665df4dbe87a2b97549c87da6b3d4eb11f9fe61b860f85350bbb5"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/calibrations/cumcm-2022-c-ancient-glass.md",
+      "size": 3430,
+      "sha256": "e1fbb0a35fb5cf0a5e3421d82da7ffb9253cafd25239125eb6f83ba853eae44b"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/calibrations/cumcm-2023-a-heliostat-field.md",
+      "size": 3129,
+      "sha256": "48e3923ee285704290f361f07762471b0d01e2b613dd535eec770fdd298453e3"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/calibrations/cumcm-2023-b-multibeam-survey.md",
+      "size": 3151,
+      "sha256": "c831932102948b9134b20f6ed23f38e1d989fd9c4eb5695fbac81fc68a1164f9"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/calibrations/cumcm-2023-c-vegetable-pricing.md",
+      "size": 8702,
+      "sha256": "c14b28917198a12b7338e3ac0de21e4c23d9e6f167d17c081b31b774ad704450"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/calibrations/cumcm-2024-a-bench-dragon.md",
+      "size": 2544,
+      "sha256": "bbe718cf671ee6180edc04fb6a96fddf4d759402d80d760a3fc518ff22c19872"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/calibrations/cumcm-2024-b-production-decisions.md",
+      "size": 2943,
+      "sha256": "699be546d3ab57314ca3c7325d352e0a1886084be34634cfd41515a667b86f10"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/calibrations/cumcm-2024-c-crop-strategy.md",
+      "size": 3125,
+      "sha256": "c86c371a892bf66011b88663d4c11734ebad87d604b01378189b22df8587f9ec"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/calibrations/cumcm-2025-a-smoke-screen.md",
+      "size": 3048,
+      "sha256": "b5374b33545a5dc9b490df9d2c0483988222610d791f778820093784b5593faa"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/calibrations/cumcm-2025-b-epitaxial-thickness.md",
+      "size": 3100,
+      "sha256": "cbfae7492cefb8ce8cce87bd546d735e2644959b58347407d9256b32c0042e73"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/calibrations/cumcm-2025-c-nipt.md",
+      "size": 4076,
+      "sha256": "29ff45c271dd489706c79763c9529f29a31b7e2d10d782376d86d0ce9d085d4c"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/competition-context-adjustment.md",
+      "size": 6514,
+      "sha256": "b50b8e69836a953bbbb5b5dfb57a77238a4e39b3984fcfa5e1fffadbc3f4cef2"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/cross-case-patterns.md",
+      "size": 8263,
+      "sha256": "c1f413284728831cba8b39c15e1286caf1dbdfc3235078b31323141faccaa342"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/cumcm-problem-type-review.md",
+      "size": 3056,
+      "sha256": "b011529ff43cb986e426e84543633ec62448fc49b85ad75ecc9c23cdf046333e"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/data/region_difficulty_scores.csv",
+      "size": 2214,
+      "sha256": "7eab97d003dc2e7e073c8da3dad3b155a334dcc108d2cbda9fc093f22dd49a27"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/data/region_public_statistics.csv",
+      "size": 2491,
+      "sha256": "9220a5d1c97b3e9cf67528768976ad7a48bc7f6306c14eb7706397889b79d478"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/data/school_awards_2021_2026.csv",
+      "size": 129110,
+      "sha256": "bd1764eff39dd7f40acf115ac9b077d9f4308621ae16c779db686cec012413c6"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/formatting-standard.md",
+      "size": 8188,
+      "sha256": "57dc751b3ada709a93993d8de5313e1bbe1beabaa24c4cf51ade2c4226833255"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/html-output.md",
+      "size": 2228,
+      "sha256": "61abcdfdae5e358a699efbeb6024455bdc22138c4fb047c5db5d339c9198054b"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/learning-protocol.md",
+      "size": 3551,
+      "sha256": "18bb1d24d375dc76fd59aaacdb8801da19a4d87d497f75aad30e8b0109c9378f"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/low-score-safeguard.md",
+      "size": 3242,
+      "sha256": "9be6ba133d6851ed09789210ef9f9b7443670b56873d37d537f964c0f0168cc0"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/rubric-construction.md",
+      "size": 6842,
+      "sha256": "ffe8bee2266abdee13f39833b6ea28600c31be73285f5e2cefbc6c6251d6f385"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/rubric.md",
+      "size": 5021,
+      "sha256": "f7002a9e1e0d48e5e38057d2e3ffc8edd4dfedab9b6f93e42bfac3da9da63762"
+    },
+    {
+      "path": "skills/bzd-review-paper/references/title-abstract-keywords.md",
+      "size": 5916,
+      "sha256": "7095b4b546c15cfcd6d9273d66cd41895cf3da6cc5e6bc8f525d46f8eb37202c"
+    },
+    {
+      "path": "skills/bzd-review-paper/scripts/award_position.py",
+      "size": 3047,
+      "sha256": "67bfa1df88ea90db6887cef55653c81d9ecbf1a965bf10915fcec78129faf614"
+    },
+    {
+      "path": "skills/bzd-review-paper/scripts/competition_context.py",
+      "size": 9116,
+      "sha256": "f7301ce5ab871b4ffa577ef7de6b39d9fb7cef4e54008029d102895f507d4e54"
+    },
+    {
+      "path": "skills/bzd-review-paper/scripts/score_percentile.py",
+      "size": 1863,
+      "sha256": "21e977b578139b756d0b9db78a87b8158f506ba2510c161853bb3379be7de4ab"
+    },
+    {
+      "path": "skills/bzd-review-paper/SKILL.md",
+      "size": 11901,
+      "sha256": "82839be64ddd24393554a04caaa2cbb64f0313fe55cf35229b9bfa8c689cfca0"
+    },
+    {
+      "path": "skills/bzd-symbol-notation-checker/agents/openai.yaml",
+      "size": 351,
+      "sha256": "6a8db2ed6836d72901a188304030729a6e14f59c4009bdbce18328af26c19181"
+    },
+    {
+      "path": "skills/bzd-symbol-notation-checker/references/symbol-review-rules.md",
+      "size": 4535,
+      "sha256": "1e8a4131d38600c6fe80b4fdf55af435fdcdd0728f04992445b8f5979c8bac88"
+    },
+    {
+      "path": "skills/bzd-symbol-notation-checker/SKILL.md",
+      "size": 4715,
+      "sha256": "2b660b3dbe159768dc7a684aba7d4037563f20bfca7f5752710d7325db2c8aec"
+    },
+    {
+      "path": "skills/experimental-design/references/design_types.md",
+      "size": 7323,
+      "sha256": "8c00ac63142f91db9e010082d491b0af25019aba0f161c72497a5df2c6ff8c55"
+    },
+    {
+      "path": "skills/experimental-design/references/factorial_and_doe.md",
+      "size": 7073,
+      "sha256": "2db506065a0fd36b699ad70063ce6a099055b9e676efc36790e098ed43319e0e"
+    },
+    {
+      "path": "skills/experimental-design/references/randomization_and_blocking.md",
+      "size": 6360,
+      "sha256": "b4298ef74a5c744fa986507e158fa48044f0c762c3b404c0a0b063a0dbac3dca"
+    },
+    {
+      "path": "skills/experimental-design/references/sequential_and_adaptive.md",
+      "size": 5488,
+      "sha256": "bfffc806da8d84116535c4fd2f3b50f94e16e7addd38cca0b502c19df368b475"
+    },
+    {
+      "path": "skills/experimental-design/scripts/doe_designs.py",
+      "size": 7812,
+      "sha256": "50d9078c06c3609713ec48546f39685716757ab30a84fefe35b20883f7bf49c6"
+    },
+    {
+      "path": "skills/experimental-design/scripts/randomization.py",
+      "size": 7046,
+      "sha256": "f0cf8bf7ba27a3381366b9cf03e30506d34a70670537d046e851c340187060f8"
+    },
+    {
+      "path": "skills/experimental-design/SKILL.md",
+      "size": 13877,
+      "sha256": "b96f3bcd0868749bcb67cb1ece421c9bd3ae98eb694a044edcd544baa57fbfc3"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/assets/report_template.md",
+      "size": 7873,
+      "sha256": "0f967f7b0d203816a683bbf536b9e4dec46c35e7f1d332d7f77e61ac40f13c7a"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/references/bioinformatics_genomics_formats.md",
+      "size": 8882,
+      "sha256": "e296b5e61204e4a4de0e3f4490d08e94438f65e63851d29445780d7150e6eddd"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/references/chemistry_molecular_formats.md",
+      "size": 8568,
+      "sha256": "077a97025a52904730f2bb2b39f96106520efef1057d637d66dca8eeab13de26"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/references/general_scientific_formats.md",
+      "size": 11741,
+      "sha256": "42727d3b5fb6577f8c7137e4ffa6d59fec433b4360ad114e334f8bd3b885b7fb"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/references/microscopy_imaging_formats.md",
+      "size": 8585,
+      "sha256": "6d425e81bedcd12965f8b7626d42177651a860682e5a26049fb6eb8f96493e82"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/references/proteomics_metabolomics_formats.md",
+      "size": 9569,
+      "sha256": "6225a355973ab9a296e152845cc5f8e6bf76f734c51dfbd55b0f944ffc1f07e3"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/references/spectroscopy_analytical_formats.md",
+      "size": 9095,
+      "sha256": "297f124f69281f884c33addd658b90b66c88a7bebc8bed6dea12284fb6897466"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/scripts/__init__.py",
+      "size": 69,
+      "sha256": "87539288ce5d4caf24fc9fca14e5d70c41730c9d4285106ac4db0c4b5cefd60c"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/scripts/_capabilities.py",
+      "size": 20714,
+      "sha256": "58d431522bd302345e61dca1926d5cc4c0b21c0d63577cdeb127509a72c7fee8"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/scripts/_common.py",
+      "size": 14039,
+      "sha256": "62f572df67792eaff8ddaa53f9938e27fbb55175442d18fcc432b66a31242b1b"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/scripts/_structured.py",
+      "size": 14584,
+      "sha256": "afe279b590f2fff35a1b779b5c814b28b000b19b0c2203c6d7c6fb50ab39c149"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/scripts/_tabular.py",
+      "size": 32695,
+      "sha256": "9c25736f9e0ddcc2c74a51e9ac8e11caa9fea47b8026d3ddd047673f2f49de17"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/scripts/capability_manifest.py",
+      "size": 5433,
+      "sha256": "1e52e1db668ebce919751a75b53ad959c36749e4b1695f59d8ac2d6c8eda4abf"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/scripts/distribution_sensitivity.py",
+      "size": 3304,
+      "sha256": "ca6e9f3dd59cfb382b1ff0874e709933c136ec942085a0437d4000bbf7f1f3c8"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/scripts/eda_analyzer.py",
+      "size": 10547,
+      "sha256": "6532b28ad3f28dd9f58acecb54361c8271d2755584a54ecb0be34da74d1e5d20"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/scripts/image_inspector.py",
+      "size": 7298,
+      "sha256": "bf25687da27c67eb33b976d11bfb23a40f847b635aca941374efa1133184144d"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/scripts/missingness_leakage_audit.py",
+      "size": 3904,
+      "sha256": "28458714e80ee31db636c0265ba21e1623ba27816d31e236fdc9b873a5b78ffc"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/scripts/report_scaffold.py",
+      "size": 4247,
+      "sha256": "4d745592384bfceb0ec7384eecfc5e8ba49ebfa4ec55be75a99ce7c7e102f60b"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/scripts/sequence_inspector.py",
+      "size": 8621,
+      "sha256": "6f821c8e3b2897ad178a1c684670226b17c1afce37cd083c4f77a1daabb0340f"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/scripts/tabular_profile.py",
+      "size": 3077,
+      "sha256": "78cd139292c18e31d17de882762948db7b51fdc3278546f994270a287d0149db"
+    },
+    {
+      "path": "skills/exploratory-data-analysis/SKILL.md",
+      "size": 13400,
+      "sha256": "8cd3e4fc1bb50552d3383fbfdcece9e88d224c56b8e13dc8c1c654f8d50fe5ab"
+    },
+    {
+      "path": "skills/hypothesis-generation/assets/evidence_ledger_template.csv",
+      "size": 581,
+      "sha256": "1ec5cc4ada96e05041c67865bcdfd3bb0a4f7cc92f24ca1ce7a826028a41d3de"
+    },
+    {
+      "path": "skills/hypothesis-generation/assets/falsification_controls_template.json",
+      "size": 5880,
+      "sha256": "beea4e2be3b5abdad1014934a7c2fe1f9f00f07b3270119cfeb8134a94603e26"
+    },
+    {
+      "path": "skills/hypothesis-generation/assets/hypothesis_record_template.json",
+      "size": 13768,
+      "sha256": "73f080a6696c415f228b38100bb7b0f6bc89ad2c7997bf50d62b585b0bc8fe0c"
+    },
+    {
+      "path": "skills/hypothesis-generation/assets/operationalization_template.json",
+      "size": 2208,
+      "sha256": "36ecdbd91c022554e60db646b548f5694d8409277a5b15fdf309d86f8c1e3070"
+    },
+    {
+      "path": "skills/hypothesis-generation/assets/prediction_rival_matrix_template.csv",
+      "size": 1638,
+      "sha256": "ccf6cb53c048a9f4d60788a8ec73c5d683ec549dab7df95b30282f6c0963653a"
+    },
+    {
+      "path": "skills/hypothesis-generation/assets/preregistration_scaffold_template.md",
+      "size": 5005,
+      "sha256": "570314aa6669b935a5c1fd91a0e55ef7035d219a23cc6703ddece0f6fbdd6f5d"
+    },
+    {
+      "path": "skills/hypothesis-generation/assets/search_boundary_template.json",
+      "size": 1114,
+      "sha256": "b885d4e252c0df7010d8fca3dab7e3fef49e9f386b7a1b15240531ce374bf6ec"
+    },
+    {
+      "path": "skills/hypothesis-generation/assets/source_ledger.csv",
+      "size": 12750,
+      "sha256": "185f563d213a2254d3f9280bb12f7d1ff332c5e7e77f15b4839ca5f9a9d7740c"
+    },
+    {
+      "path": "skills/hypothesis-generation/references/causal_inference_and_claims.md",
+      "size": 7777,
+      "sha256": "37fba9d9d72414fcb342faa231944b4dbc5ce3255f552482ea8298cf0909b0a4"
+    },
+    {
+      "path": "skills/hypothesis-generation/references/concepts_and_workflow.md",
+      "size": 7341,
+      "sha256": "a86a8f464fb555212e79bf13e307f3c129e9c853069856eb3c93c3c8a60bb7fc"
+    },
+    {
+      "path": "skills/hypothesis-generation/references/ethics_safety_and_ai.md",
+      "size": 9891,
+      "sha256": "f89c8c85cab8a84b0ac0c0e402942e596bbd66f293ebb7597217e1514cdffbe9"
+    },
+    {
+      "path": "skills/hypothesis-generation/references/experimental_design_patterns.md",
+      "size": 9765,
+      "sha256": "83c0c75c7b1edadc92e4ae23607624277c19955fc6a71ee0313b6efc51e4e939"
+    },
+    {
+      "path": "skills/hypothesis-generation/references/hypothesis_quality_criteria.md",
+      "size": 8035,
+      "sha256": "12698b549f77a6ee64807b959093f39628fe3d47aa9a00a9b235681bf0b09269"
+    },
+    {
+      "path": "skills/hypothesis-generation/references/literature_search_strategies.md",
+      "size": 8046,
+      "sha256": "2a34fa0645f854093aea2d867059bae563c795f1935ba4b9c6d494bdc389fdcb"
+    },
+    {
+      "path": "skills/hypothesis-generation/references/preregistration_and_open_science.md",
+      "size": 6721,
+      "sha256": "fd4f7ffe03d419bfd8b1b104637f508b9dad5ae868afc5c9307bb868f3920b16"
+    },
+    {
+      "path": "skills/hypothesis-generation/references/security_validation.md",
+      "size": 3650,
+      "sha256": "39dffd9c0878e8da5fe2511678b4f69fab95143c17a4915f56033cb111c35572"
+    },
+    {
+      "path": "skills/hypothesis-generation/references/source_ledger.md",
+      "size": 7410,
+      "sha256": "ff41a6f5e1d365eafdf6be130cf40733653587b6ec51be19ce0294df44d93919"
+    },
+    {
+      "path": "skills/hypothesis-generation/references/tool_reference.md",
+      "size": 8070,
+      "sha256": "db305bec51a46a67c5d21baa47e2854110f0a3901f525ec7c9a7fe120b9d9c8b"
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/_common.py",
+      "size": 14234,
+      "sha256": "a1e1390b9bac9440d5038ebe22705420c8831d669c90c9dcbc6647c2cd494e90"
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/audit_evidence_ledger.py",
+      "size": 12069,
+      "sha256": "18fc0a947fec34ea573eb824f540ce6ccb351aed5e08fc80ae476c2150aef2bb"
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/check_falsification_controls.py",
+      "size": 16477,
+      "sha256": "e56f67b92d15c93cbe9eb1b9fb89253239b6ac81328fb56fc96d9e2c3ec3ba32"
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/check_operationalization.py",
+      "size": 8086,
+      "sha256": "efc093f4b58b23e095238e60badef04d34dfb012b7958e1326a1f7d58ed5edd6"
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/generate_preregistration_scaffold.py",
+      "size": 14349,
+      "sha256": "f953e3af468cb69ebbba3ff9f3dbba3846a52e557698c03f78972e0b41fb5ba8"
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/lint_causal_claims.py",
+      "size": 6809,
+      "sha256": "561186e71f7c0b573f7ba45ef0009460c1398048929ed55fad53a65cda56dafe"
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/validate_hypothesis_schema.py",
+      "size": 38955,
+      "sha256": "63bc1b7752d20042c2845ecb2457448ec8e2d9bc8fe1337003b222f8f4620608"
+    },
+    {
+      "path": "skills/hypothesis-generation/scripts/validate_prediction_matrix.py",
+      "size": 9815,
+      "sha256": "3888802496f4e6ece5955b4fe28d6b2e6d810c5107ce6ca45ebbd70acceed317"
+    },
+    {
+      "path": "skills/hypothesis-generation/SKILL.md",
+      "size": 15506,
+      "sha256": "3f5324fe51899df349a7a0e6ad73133c55b41543018e2aebee4126de99c24fd9"
+    },
+    {
+      "path": "skills/math-modeling-paper-workflow/agents/openai.yaml",
+      "size": 348,
+      "sha256": "3ef3f901046876ae604afff5cd9d1af1ad2496c6eb61658d5e9df5df0ca62505"
+    },
+    {
+      "path": "skills/math-modeling-paper-workflow/references/artifact-contracts.md",
+      "size": 5474,
+      "sha256": "e65c3ee3ef2b5a1c32cfdf07bbd18a5c85f5cd079bb4f39bd7d875e01049cd21"
+    },
+    {
+      "path": "skills/math-modeling-paper-workflow/references/method-routing.md",
+      "size": 5403,
+      "sha256": "33bab00b24215f0f4a3386a80f4696d74b78a409f7dd8d4098634f2f24eef41b"
+    },
+    {
+      "path": "skills/math-modeling-paper-workflow/references/quality-gates.md",
+      "size": 4623,
+      "sha256": "1793a7e04a80b9e12806d9b6f7a4ee75ca105e9234019924a1aff1f2db3bc75c"
+    },
+    {
+      "path": "skills/math-modeling-paper-workflow/references/reproducibility.md",
+      "size": 2170,
+      "sha256": "3e469aed005ac4eee64c7980021c4eae3bc022a8df9b8092edec0a1d4cf2e8cc"
+    },
+    {
+      "path": "skills/math-modeling-paper-workflow/references/research-evidence.md",
+      "size": 2313,
+      "sha256": "3dbcf701edfb7ca03efdca0584b43d1050a897926e25ded1ad544482ee89db86"
+    },
+    {
+      "path": "skills/math-modeling-paper-workflow/references/roles-v2.md",
+      "size": 5228,
+      "sha256": "bde3a231682764925382bd0f0e335517f6c496ef90e489ceab805cc25239710b"
+    },
+    {
+      "path": "skills/math-modeling-paper-workflow/references/roles.md",
+      "size": 4825,
+      "sha256": "42f4565075ee3ece18c7d99160284a3dfafb3db308c5d94952d3573618a7b53d"
+    },
+    {
+      "path": "skills/math-modeling-paper-workflow/references/skill-router.md",
+      "size": 4644,
+      "sha256": "197aeacf4318d2a4894a58de7190042042860e6fc6d066454664d7db2371ca49"
+    },
+    {
+      "path": "skills/math-modeling-paper-workflow/references/source-synthesis.md",
+      "size": 5680,
+      "sha256": "f0941fbbc466c54a6b84e3f7e3992ab01019652e770c8e7117bc712aab80a810"
+    },
+    {
+      "path": "skills/math-modeling-paper-workflow/references/workflow.md",
+      "size": 10627,
+      "sha256": "d3116ebb606cdd7ccac7e4131991da1aaf76a348bd5b9fb28906490c6dcb15e4"
+    },
+    {
+      "path": "skills/math-modeling-paper-workflow/SKILL.md",
+      "size": 5837,
+      "sha256": "5d98b32ce74f5d04d721df25bdb96ce6f08b405f6811ee7a96e5ebc2f86ac5a1"
+    },
+    {
+      "path": "skills/peer-review/assets/citation_references_template.csv",
+      "size": 196,
+      "sha256": "e00b259742a0716661d8adba1e81fc7ca722cea32c3cfe5a5e29509844ed742b"
+    },
+    {
+      "path": "skills/peer-review/assets/claim_evidence_matrix_template.csv",
+      "size": 745,
+      "sha256": "06e1215c998a978bdbbe30008040536902abe138e0f790b243ecaee1f21b7da7"
+    },
+    {
+      "path": "skills/peer-review/assets/reporting_checklist_template.csv",
+      "size": 968,
+      "sha256": "02709793bc1702fadc760e7089398eb28351b22885a08cbea6c85f135e931ee1"
+    },
+    {
+      "path": "skills/peer-review/assets/reporting_guidelines.json",
+      "size": 13446,
+      "sha256": "a3684d48498168775ed3f3a8315b01a53f925e38d952d70baf0ec0f2ced105fa"
+    },
+    {
+      "path": "skills/peer-review/assets/review_intake_template.json",
+      "size": 1290,
+      "sha256": "14d7e00cdc710b8235c80faa71f4c5712c1db1a0a2d734fd4fa9807bbc960438"
+    },
+    {
+      "path": "skills/peer-review/assets/review_scaffold_template.md",
+      "size": 3025,
+      "sha256": "4e320c9a6238ac7ea2494a4c486e93d1eaf2c5239aab80fcd8eea70a6e359102"
+    },
+    {
+      "path": "skills/peer-review/assets/source_ledger.csv",
+      "size": 9147,
+      "sha256": "a73e02a696c470eab2765aa563492866b1baeeb2071fd9cc0777fcf7ea39a7cb"
+    },
+    {
+      "path": "skills/peer-review/assets/statistical_reproducibility_template.json",
+      "size": 7281,
+      "sha256": "071bfc0b1e1edb9d09c539b5c6e291e43e8d719cbe50cfdeac1044fe8f0b69a3"
+    },
+    {
+      "path": "skills/peer-review/assets/study_profile_template.json",
+      "size": 197,
+      "sha256": "bc0c19b9ad478c78c4b5111bcd913faca8046e0833815b1bd579a046f737df40"
+    },
+    {
+      "path": "skills/peer-review/references/common_issues.md",
+      "size": 13999,
+      "sha256": "6a0979d6d64e07f769db8ee9ab82ad3190aebaca4294838f338f5c4b51b596f6"
+    },
+    {
+      "path": "skills/peer-review/references/ethical_review_practice.md",
+      "size": 11131,
+      "sha256": "7a1b1cf1e02f85b9bf6f0e90d729d7fc4a2819922e1037b5e9543a7670236a24"
+    },
+    {
+      "path": "skills/peer-review/references/reporting_standards.md",
+      "size": 14032,
+      "sha256": "96ae056f803407671ff7f73d3a29719472698563b85db58e42f21f0c9eeb13f3"
+    },
+    {
+      "path": "skills/peer-review/references/security_validation.md",
+      "size": 3547,
+      "sha256": "43b0b64acd16544e25aae9b3ed37a78118decd5352975b2e5935704772910a27"
+    },
+    {
+      "path": "skills/peer-review/references/statistical_reproducibility.md",
+      "size": 11712,
+      "sha256": "1075d96ade7fbcc21c216a22084d74bf497b93a08b7d5f06925594abc62fb5e7"
+    },
+    {
+      "path": "skills/peer-review/references/tool_reference.md",
+      "size": 7781,
+      "sha256": "ea9490c4e0675702b9e118fe73ff524b84bb55aea5b9883e673969200b110e81"
+    },
+    {
+      "path": "skills/peer-review/scripts/_common.py",
+      "size": 13896,
+      "sha256": "78e751bd8024d4df69a6a7ab82497424d58da06d751f4cb97ba4fc75eb9044db"
+    },
+    {
+      "path": "skills/peer-review/scripts/audit_citations.py",
+      "size": 7097,
+      "sha256": "9521d624dce092b93f36e3c4c7dd9cab151b24d2e623d0b299adbef239100e47"
+    },
+    {
+      "path": "skills/peer-review/scripts/audit_statistics_reproducibility.py",
+      "size": 10455,
+      "sha256": "8daf60d78a2758665b5c676d1d68e52c57c5c1988249fdbbaba62d31a49c495b"
+    },
+    {
+      "path": "skills/peer-review/scripts/generate_review_scaffold.py",
+      "size": 2634,
+      "sha256": "3c2d6dc36e8e5fdd0313422d30da8c31a7ca808618818db376e348fe8d38fd2c"
+    },
+    {
+      "path": "skills/peer-review/scripts/lint_review.py",
+      "size": 9085,
+      "sha256": "623878c26ede3d74f2ddf0e0a15acbade40d10009c66ab334550b814b2361e75"
+    },
+    {
+      "path": "skills/peer-review/scripts/select_reporting_guidelines.py",
+      "size": 13594,
+      "sha256": "9ccbbdeca6df01f2f4e1c86b98db0e9ab0a43685c6726e1abfdb9bbaa2b92ae3"
+    },
+    {
+      "path": "skills/peer-review/scripts/validate_claim_evidence.py",
+      "size": 7083,
+      "sha256": "93490b289f288ed686a8eb300bf40693e7caf148b5022b180077f0db22acbe2b"
+    },
+    {
+      "path": "skills/peer-review/scripts/validate_review_intake.py",
+      "size": 14466,
+      "sha256": "bbea9af9a86c937956818c1e6b84be0754a9851a5c5e27f6073f2cadd8367b2a"
+    },
+    {
+      "path": "skills/peer-review/SKILL.md",
+      "size": 12399,
+      "sha256": "3b98c42d11501f1f1b32f2812d1054936107998956d485475ff4c333a8504f07"
+    },
+    {
+      "path": "skills/scientific-writing/assets/authorship_template.json",
+      "size": 1239,
+      "sha256": "04a590ac47ed61dcc7cd88a26d51243cf178fe6ada99d4000ca225e1b5f6f20a"
+    },
+    {
+      "path": "skills/scientific-writing/assets/claim_evidence_template.csv",
+      "size": 218,
+      "sha256": "cfb7a9f44cd1e5ef47ccdb3e32ac0a25b72d30e51343faace9bf07c00e3a0659"
+    },
+    {
+      "path": "skills/scientific-writing/assets/consistency_manifest_template.json",
+      "size": 891,
+      "sha256": "2ea6f468ab6fab45c4db3616fbaddcc2ae706b3a26d6745b4cf74ddb53266872"
+    },
+    {
+      "path": "skills/scientific-writing/assets/manuscript_manifest_template.json",
+      "size": 1012,
+      "sha256": "914052ff25b44072a07dce2ae8171524b717894ad7d2103054356115b9dd6c22"
+    },
+    {
+      "path": "skills/scientific-writing/assets/manuscript_scaffold.md",
+      "size": 1979,
+      "sha256": "55305ba311ff4e2459a31a99b3f1b9da44d79499332399a9216b5f92cb412ab2"
+    },
+    {
+      "path": "skills/scientific-writing/assets/REPORT_FORMATTING_GUIDE.md",
+      "size": 2713,
+      "sha256": "2bb69499426ed6727c1701bae752c2e902151cbf69963f8bcf25b9e54cc20724"
+    },
+    {
+      "path": "skills/scientific-writing/assets/reporting_coverage_template.json",
+      "size": 189,
+      "sha256": "886ca599622c1dfaedde7649ec47e973b4fbe6081cac6a6afaf24ace899d46a9"
+    },
+    {
+      "path": "skills/scientific-writing/assets/reporting_guidelines.json",
+      "size": 16009,
+      "sha256": "9b3aacde9e4875bfb69a78688b0bf7988b5d22c464e21e5552f6e98d77af68d2"
+    },
+    {
+      "path": "skills/scientific-writing/assets/source_manifest_template.json",
+      "size": 599,
+      "sha256": "fc6f65a8571b717691ac717f325825a608190f271e8b79650b711cc95f5b0a36"
+    },
+    {
+      "path": "skills/scientific-writing/references/authorship_ai_confidentiality.md",
+      "size": 4496,
+      "sha256": "b02b3aee6ab0d3e925f5c0333288d29f8ee4aac103c10c9aefff2e604d436c63"
+    },
+    {
+      "path": "skills/scientific-writing/references/citation_styles.md",
+      "size": 3777,
+      "sha256": "64401454dc70dc9603224495b62d241b18cb055134aeda55002b89e9e15e0c85"
+    },
+    {
+      "path": "skills/scientific-writing/references/cli_reference.md",
+      "size": 3558,
+      "sha256": "68390eea5952ee8b1c87142fc1be877fbbccde9efed4cb8c09aa77bba1eb616c"
+    },
+    {
+      "path": "skills/scientific-writing/references/evidence_workflow.md",
+      "size": 3929,
+      "sha256": "c7db56a223978307f9f43921eb393d87fef8c051a492c3d7e3c016c62b9e1409"
+    },
+    {
+      "path": "skills/scientific-writing/references/figures_tables.md",
+      "size": 3915,
+      "sha256": "212d10f3e7a01325d2518c4aab54a4fc04a67e4aa94e959cead199c425a0f4d6"
+    },
+    {
+      "path": "skills/scientific-writing/references/imrad_structure.md",
+      "size": 4512,
+      "sha256": "8a1201f8e58a045736a5bc65a47f239c894be6946716e969c0b77aa90a7e8e39"
+    },
+    {
+      "path": "skills/scientific-writing/references/journal_policies.md",
+      "size": 2608,
+      "sha256": "88461292ebde06f0db0e756b8e3c776cc2017eb313a8593636be264af2578ff1"
+    },
+    {
+      "path": "skills/scientific-writing/references/professional_report_formatting.md",
+      "size": 3230,
+      "sha256": "c269fd256bda6a9389bfd5ffefa8eff8876b96d92f8391e8a01fa80910bb35d3"
+    },
+    {
+      "path": "skills/scientific-writing/references/reporting_guidelines.md",
+      "size": 4785,
+      "sha256": "4a74d4613742bb26fe3d74596998b9e75ea8a2694a012222b6d9636e121a1f0d"
+    },
+    {
+      "path": "skills/scientific-writing/references/research_integrity_open_science.md",
+      "size": 4149,
+      "sha256": "f8f91010537acf4b78616d7410d23b85030f94d66e9d36db03d6e632ffb56100"
+    },
+    {
+      "path": "skills/scientific-writing/references/source_ledger.md",
+      "size": 10175,
+      "sha256": "cc2b3c801f4a350cab7e0b5261e4edda7e8d20274944e8b5590e62f0da42a0f6"
+    },
+    {
+      "path": "skills/scientific-writing/references/writing_principles.md",
+      "size": 3904,
+      "sha256": "58d4b32f63446c0b082f163314fdcf0d41a50568ad392d34ba992e24fadae764"
+    },
+    {
+      "path": "skills/scientific-writing/scripts/_common.py",
+      "size": 7670,
+      "sha256": "ef5f301a8bd71e8ca170299d44bf37f083ba4e1be88a8c193b75b30e74c3bc3d"
+    },
+    {
+      "path": "skills/scientific-writing/scripts/audit_claims.py",
+      "size": 8834,
+      "sha256": "6457413cfdc12317852f35cecaacb3e11e821d25d5925125f1a9af886eeb6d9a"
+    },
+    {
+      "path": "skills/scientific-writing/scripts/check_consistency.py",
+      "size": 14209,
+      "sha256": "5bd1f0dcbcccdac31e422b5a7b220d1ab1272a7eed906a62c0a5f2518e495d87"
+    },
+    {
+      "path": "skills/scientific-writing/scripts/check_references.py",
+      "size": 7075,
+      "sha256": "a262d6e935e69ec1c1f25a36b8a12b6905b3f3dee0a11d94557d3f69857c5f07"
+    },
+    {
+      "path": "skills/scientific-writing/scripts/lint_manuscript.py",
+      "size": 5881,
+      "sha256": "08ff45315c4dadd1c91104e3639b6bec7a6086c000830dc9d0b2b965895b3398"
+    },
+    {
+      "path": "skills/scientific-writing/scripts/scaffold_manuscript.py",
+      "size": 4328,
+      "sha256": "69e9a82c7d0608646872c0f4ad08b538f0c67175b48601d9d52ea527334ce4ae"
+    },
+    {
+      "path": "skills/scientific-writing/scripts/select_reporting_guidelines.py",
+      "size": 7580,
+      "sha256": "d130036ab1df6486cb54431a168207af03a52c626459ba7471041b0ee5aab567"
+    },
+    {
+      "path": "skills/scientific-writing/scripts/validate_authorship.py",
+      "size": 11498,
+      "sha256": "7e1f44ac8ad7c232cf1c34f4c51d54190ffb24230a6a0b9ceeddf6d58a2ff89d"
+    },
+    {
+      "path": "skills/scientific-writing/scripts/validate_manifest.py",
+      "size": 14514,
+      "sha256": "06c827653a095455cbf7d8a80a7a818018ed55076d3421863cff3dcb5e031750"
+    },
+    {
+      "path": "skills/scientific-writing/SKILL.md",
+      "size": 13836,
+      "sha256": "5143e2210b2692d46f9e4484aa8a7e7ffb1f1e95dc42249601e743895f513ae3"
+    },
+    {
+      "path": "skills/statistical-analysis/references/assumptions_and_diagnostics.md",
+      "size": 12350,
+      "sha256": "b8fdccb2d2f160c78bd11415e30c50a0dea755f046e936b8c85b23333d1b47f8"
+    },
+    {
+      "path": "skills/statistical-analysis/references/bayesian_statistics.md",
+      "size": 20655,
+      "sha256": "c6b994b512c38009f26aed3913884aa85fef2bdcefd8a9858b124deed3a05f70"
+    },
+    {
+      "path": "skills/statistical-analysis/references/effect_sizes_and_power.md",
+      "size": 18413,
+      "sha256": "6de003ff25fe3613322f5cfbd4d042327b17a381c034bc2dbbe068212ecce732"
+    },
+    {
+      "path": "skills/statistical-analysis/references/reporting_standards.md",
+      "size": 20239,
+      "sha256": "6854623fb5e8080e7d02b6c713ee44cb4a4cf03757d97840764118af54137a88"
+    },
+    {
+      "path": "skills/statistical-analysis/references/test_selection_guide.md",
+      "size": 5077,
+      "sha256": "64f5d93f87d83431b767a24d6b32c0ed82f2cbd32b1bd07476b49b5ac6a858a5"
+    },
+    {
+      "path": "skills/statistical-analysis/scripts/assumption_checks.py",
+      "size": 20282,
+      "sha256": "3fabf359ab0128bbfc498dadb53a4782431cde473c0a6681ea7298a605757018"
+    },
+    {
+      "path": "skills/statistical-analysis/SKILL.md",
+      "size": 20915,
+      "sha256": "1b1d63fd667ef454a8e0cadf32457a511883d3308dcc79c47c48bc565d9a23f7"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "size": 1335,
+      "sha256": "ee5925993e196c39831ea7698c049a3928d6e44de86ad9ad0e8fe85a4843ce4f"
+    }
+  ]
+}
