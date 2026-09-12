@@ -1,4 +1,14 @@
-# 当前推荐：稳定运行包（2026-09-12）
+# 版本下载：v4、v5与稳定运行包
+
+2026-09-13按用户最新要求，v4、v5均提供下载。原包内容与各自历史校验记录保持一致。
+
+|版本|下载|说明|
+|---|---|---|
+|v4|[下载 ZIP](B3-B4-Verified-20260912-v4.zip?raw=true)|13.75 MB，含四轮研究资料|
+|v5|[下载 ZIP](B3-B4-Verified-20260912-v5.zip?raw=true)|32.16 MB，补充研究资料与跨频道候选入口|
+|稳定包|[下载 ZIP](B3-B4-Stable-20260912.zip?raw=true)|1.33 MB，已采纳默认bounded/exact|
+
+## 当前日常推荐：稳定运行包
 
 **下载：[Windows / macOS 稳定版 ZIP](B3-B4-Stable-20260912.zip?raw=true)**（1.33 MB，152个文件，含清单）。
 
@@ -10,15 +20,17 @@ Windows：先运行 `Install-Windows.cmd`，再运行 `Run-Q3-Windows.cmd` 或 `
 macOS：先运行 `bash Install-macOS.command`，再运行对应的 `Run-Q3-macOS.command` 或 `Run-Q4-macOS.command`。
 需要Python（推荐3.12）及首次联网安装依赖。Windows已通过全部文件哈希、两问旧版/推荐版对照、默认直接启动及未采纳候选入口拒绝检查，共6项；macOS尚未实机验证。本地模拟结果不等于官方成绩。
 
-## v5已撤回
+## v5：已恢复上传（2026-09-13）
+
+[下载 v5 ZIP](B3-B4-Verified-20260912-v5.zip?raw=true) · [SHA-256](B3-B4-Verified-20260912-v5.sha256) · [原解压试跑记录](B3-B4-Verified-20260912-v5.validation.json)
 
 v5的打包/启动试跑已完成，但新增跨频道候选 `j1_w100` 的固定候选独立复核未运行，原采纳决定为 `adopt: false`。原700场实验相对exact平均节时1.127535%，但比未发布prior慢0.399759%，未通过当轮全部预设条件；不能将打包校验等同于新算法采纳。
 
-按本次要求，v5 ZIP及其校验附件从当前分支撤下，下载推荐改为上面的稳定包。v5原文件有本地备份，Git历史和研究证据保留；不重写历史。以下v4及更早版本仅供追溯，不代表新的性能推荐。
+此前按要求暂时撤下v5；2026-09-13按最新要求恢复原ZIP、SHA-256及验证附件，并核验包内4003个文件哈希。恢复下载不代表候选已完成新一轮验证。v5默认仍为bounded/exact，跨频道候选通过单独入口运行。
 
-## v4历史记录
+## v4：继续提供下载
 
-**历史下载：[Windows / macOS 通用 v4 ZIP](B3-B4-Verified-20260912-v4.zip?raw=true)**（约13.75 MB，1731个文件，含清单）。
+**下载：[Windows / macOS 通用 v4 ZIP](B3-B4-Verified-20260912-v4.zip?raw=true)**（约13.75 MB，1731个文件，含清单）。
 [SHA-256](B3-B4-Verified-20260912-v4.sha256) · [解压试跑记录](B3-B4-Verified-20260912-v4.validation.json)
 
 本次按要求另外打包，保留v3及所有旧版。日常默认继续为第三问 `bounded`、第四问 `exact`。
