@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import platform
+import re
 import subprocess
 import sys
 import tempfile
@@ -37,6 +38,8 @@ def main():
         ['launch.py', '--check'],
         ['launch.py', '--mode', '3', '--compare'],
         ['launch.py', '--mode', '4', '--compare'],
+        ['launch.py', '--mode', '3'],
+        ['launch.py', '--mode', '4'],
     ]
     if (root/'run_continuation_model.py').exists():
         commands.append(['run_continuation_model.py', '--strategy', 'd2_50', '--seed', '42', '--count', '13'])
@@ -70,6 +73,23 @@ def main():
         print('CHECK', command, 'exit', result.returncode, flush=True)
         if result.returncode:
             raise RuntimeError(result.stdout+'\n'+result.stderr)
+        if command[0] == 'launch.py' and '--mode' in command and '--candidate' not in command:
+            rows = [json.JSONDecoder().raw_decode(result.stdout[m.start():])[0]
+                    for m in re.finditer(r'^\{', result.stdout, re.MULTILINE)]
+            mode = command[command.index('--mode') + 1]
+            variants = {'3': ['h000', 'bounded'], '4': ['base', 'exact']}[mode]
+            expected = variants if '--compare' in command else variants[-1:]
+            assert [r['variant'] for r in rows] == expected, command
+            assert all(r['valid'] and r['cleared_count'] == r['n'] == 13 and r['seed'] == 42
+                       for r in rows), command
+    if manifest.get('channel') == 'stable':
+        command = ['launch.py', '--mode', '4', '--candidate']
+        result = subprocess.run([sys.executable, '-X', 'utf8', *command], cwd=root,
+                                capture_output=True, text=True, encoding='utf-8')
+        assert result.returncode == 2 and 'unrecognized arguments: --candidate' in result.stderr
+        checks.append(dict(args=command, exit_code=result.returncode, expected_exit_code=2,
+                           passed=True, stdout=result.stdout, stderr=result.stderr))
+        print('CHECK stable candidate option rejected as expected', flush=True)
     if (root/'run_reuse_model.py').exists():
         replay_checks = [c for c in checks if c['args'][0] == 'run_reuse_model.py' and '--strategy' in c['args']]
         original, optimized = [json.JSONDecoder().raw_decode(c['stdout'])[0] for c in replay_checks]

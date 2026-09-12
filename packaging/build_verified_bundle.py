@@ -19,6 +19,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--name', default=NAME)
     ap.add_argument('--include-research', action='store_true')
+    ap.add_argument('--release-note', help='Committed repository-relative Markdown release note to include')
     args = ap.parse_args()
     if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]*', args.name):
         ap.error('--name must be a simple ASCII file name')
@@ -32,6 +33,12 @@ def main():
              'released_transfer_model.py', 'released_q4_redesign.py',
              'output/B题第四问/results/selected_config.json',
              'output/科研迁移稳定性实验/results/final_decision.json'}
+    if args.release_note:
+        note = Path(args.release_note)
+        if note.is_absolute() or '..' in note.parts or note.suffix != '.md':
+            ap.error('--release-note must be a repository-relative Markdown path')
+        args.release_note = note.as_posix()
+        paths.add(args.release_note)
     for d in dirs:
         decision = json.loads(read(d+'/results/decision.json'))
         choice = decision['recommended']
@@ -220,7 +227,9 @@ Windows另有 `Run-Q4-Cross-Candidate-Windows.cmd`，macOS另有
             "        subprocess.run([sys.executable,'-X','utf8',str(ROOT/'run_cross_model.py'),'--strategy','j1_w100',*args],cwd=ROOT,check=True)\n"
             "    elif a.compare:\n", "    if a.compare:\n")
         assert '--candidate' not in extras['launch.py'] and 'a.candidate' not in extras['launch.py']
-        extras['README.md'] += '\n本包为 stable 发布：只提供已通过采纳条件的 bounded/exact 默认及旧版对照入口。它与撤回v5前的仓库默认算法相同，不是新的性能升级；未完成独立复核的跨频道候选不作为本包入口。\n'
+        extras['README.md'] += '\n本包为 stable 发布：提供已通过本研究分支采纳条件的 bounded/exact 默认及旧版对照入口。默认算法保持不变，本次打包不代表新的性能提升或全局最优；未通过完整采纳条件的研究候选不作为本包入口。\n'
+    if args.release_note:
+        extras['README.md'] += f'\n本次版本核验与范围说明：[{args.release_note}]({args.release_note})。\n'
     files.update({p:s.encode('utf-8') for p,s in extras.items()})
     manifest = dict(source_commit=ref, channel='research' if args.include_research else 'stable',
                     defaults={'q3':'bounded','q4':'exact'},
