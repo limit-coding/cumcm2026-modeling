@@ -1,0 +1,99 @@
+{
+  "valid": true,
+  "additional_runs": 3,
+  "cases": [
+    {
+      "variant": "base",
+      "seed": 220206049,
+      "n": 16,
+      "layout": "boundary",
+      "error": "smooth",
+      "profile": 2,
+      "virtual_time_s": 5208.094002,
+      "move_m": 18335.470022813406,
+      "measure_count": 248,
+      "switch_count": 218,
+      "failed_clears": 1,
+      "directional_silences": 40,
+      "action_trace_sha256": "c2f54e88c9d7f446a4d5518d1b51251fb0f69114f9115a727e4dd1bbf756d2c5",
+      "valid": true,
+      "mechanisms": {
+        "skipped_absent": 0,
+        "reordered_batches": 0,
+        "optical_memory_updates": 0,
+        "optical_removed_area_m2": 0.0,
+        "ready_completions": 0,
+        "extra_scans": 0,
+        "coverage_evaluations": 0
+      },
+      "probe_stats": {
+        "choices": 0,
+        "fallbacks": 0,
+        "reordered": 0,
+        "fraction_changed": 0
+      }
+    },
+    {
+      "variant": "joint",
+      "seed": 220206049,
+      "n": 16,
+      "layout": "boundary",
+      "error": "smooth",
+      "profile": 2,
+      "virtual_time_s": 5210.442079,
+      "move_m": 18347.21040037856,
+      "measure_count": 248,
+      "switch_count": 218,
+      "failed_clears": 1,
+      "directional_silences": 40,
+      "action_trace_sha256": "6f93e9c693d75cb293670dc6be093f7fd35b528378f86c9a7dfea923e2cd17c2",
+      "valid": true,
+      "mechanisms": {
+        "skipped_absent": 0,
+        "reordered_batches": 0,
+        "optical_memory_updates": 0,
+        "optical_removed_area_m2": 0.0,
+        "ready_completions": 0,
+        "extra_scans": 0,
+        "coverage_evaluations": 0
+      },
+      "probe_stats": {
+        "choices": 0,
+        "fallbacks": 0,
+        "reordered": 0,
+        "fraction_changed": 0
+      }
+    },
+    {
+      "variant": "joint_travel",
+      "seed": 220206049,
+      "n": 16,
+      "layout": "boundary",
+      "error": "smooth",
+      "profile": 2,
+      "virtual_time_s": 6176.197531,
+      "move_m": 22810.987664269138,
+      "measure_count": 262,
+      "switch_count": 218,
+      "failed_clears": 2,
+      "directional_silences": 39,
+      "action_trace_sha256": "26e89623d982c842b6852003b60d5844dfa5cd2f5d27b4e1ece7eaeeea0d8c99",
+      "valid": true,
+      "mechanisms": {
+        "skipped_absent": 0,
+        "reordered_batches": 0,
+        "optical_memory_updates": 0,
+        "optical_removed_area_m2": 0.0,
+        "ready_completions": 0,
+        "extra_scans": 0,
+        "coverage_evaluations": 0
+      },
+      "probe_stats": {
+        "choices": 33,
+        "fallbacks": 0,
+        "reordered": 4,
+        "fraction_changed": 30
+      }
+    }
+  ]
+}
