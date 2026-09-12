@@ -1,0 +1,68 @@
+{
+  "valid": true,
+  "additional_runs": 2,
+  "cases": [
+    {
+      "variant": "legacy_all",
+      "seed": 150201073,
+      "n": 11,
+      "layout": "clustered",
+      "error": "hashed",
+      "profile": 0,
+      "virtual_time_s": 2321.094458,
+      "move_m": 8305.472297269227,
+      "measure_count": 102,
+      "switch_count": 95,
+      "failed_clears": 0,
+      "action_trace_sha256": "3e346c463410a56e677f7cce5301b3250fd87ead3bd781789af51adbb8dc1441",
+      "valid": true,
+      "mechanisms": {
+        "information_waypoints": 5,
+        "joint_measurements": 4,
+        "extra_measurements": 16,
+        "dynamic_actions": 5,
+        "center_fallbacks": 0,
+        "candidates": 105
+      },
+      "scheduling": {
+        "evaluations": 0,
+        "worthwhile_candidates": 0,
+        "budget_rejections": 0,
+        "optional_executed": 0,
+        "physical_stops": 25,
+        "max_optional_at_stop": 0
+      }
+    },
+    {
+      "variant": "cautious_all",
+      "seed": 150201073,
+      "n": 11,
+      "layout": "clustered",
+      "error": "hashed",
+      "profile": 0,
+      "virtual_time_s": 2746.028464,
+      "move_m": 10250.142316420774,
+      "measure_count": 108,
+      "switch_count": 101,
+      "failed_clears": 0,
+      "action_trace_sha256": "06b7ea2fba33cfca8dd0029269fb5e47fb6a06547b43ee06b576b7f35142f1a2",
+      "valid": true,
+      "mechanisms": {
+        "information_waypoints": 7,
+        "joint_measurements": 5,
+        "extra_measurements": 15,
+        "dynamic_actions": 6,
+        "center_fallbacks": 0,
+        "candidates": 123
+      },
+      "scheduling": {
+        "evaluations": 248,
+        "worthwhile_candidates": 99,
+        "budget_rejections": 0,
+        "optional_executed": 15,
+        "physical_stops": 29,
+        "max_optional_at_stop": 3
+      }
+    }
+  ]
+}

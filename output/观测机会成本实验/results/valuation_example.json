@@ -1,0 +1,40 @@
+{
+  "source": "results/q3_smoke/150000000_legacy_one/decisions.jsonl",
+  "seed": 150000000,
+  "event": {
+    "event": "information_waypoint",
+    "point": [
+      -646.5205373879718,
+      64.50285833333811
+    ],
+    "from_point": [
+      0.0,
+      0.0
+    ],
+    "goal": [
+      -736.8282146918941,
+      141.22401281859806
+    ],
+    "channels": [
+      5
+    ],
+    "estimated_delta_s": -60.643884704082176,
+    "detour_m": 17.98759059121653,
+    "predictions": [
+      {
+        "channel": 5,
+        "benefit_s": 70.24140282232548,
+        "fee_s": 6.0,
+        "worth_s": 64.24140282232548,
+        "legacy_benefit_s": 70.24140282232548,
+        "travel_benefit_s": 13.397300212038374,
+        "future": 151.94909079835537,
+        "overhead": 15.981071487773498,
+        "gain": 2.8410341425830237,
+        "ready": 0.0,
+        "radius": 50.031743739914575
+      }
+    ]
+  },
+  "scope": "Logged finite-branch predictions, not realized task saving"
+}

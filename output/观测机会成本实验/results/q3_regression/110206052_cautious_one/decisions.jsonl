@@ -1,0 +1,81 @@
+{"event": "group_scan", "group": null, "index": null, "unknown": [1, 3, 4, 7, 8, 9, 11, 12, 15, 16, 18, 19, 20], "remaining_area_m2": 7040783.706642078}
+{"event": "fusion_scan_plan", "index": 3, "point": [-1056.2277926775414, -384.51399132754693], "region": true}
+{"event": "group_scan", "group": null, "index": null, "unknown": [1, 3, 4, 7, 8, 9, 11, 12, 15, 16, 18, 19, 20], "remaining_area_m2": 5353033.130714988}
+{"event": "fusion_scan_plan", "index": 4, "point": [-195.04488066280896, -1107.1069875504359], "region": true}
+{"event": "group_scan", "group": null, "index": null, "unknown": [1, 3, 4, 7, 8, 9, 11, 12, 15, 16, 18, 19, 20], "remaining_area_m2": 4179480.7400229634}
+{"event": "information_waypoint", "point": [571.8849186523443, -800.0284880212089], "from_point": [-195.04488066280896, -1107.1069875504359], "goal": [861.0173680345099, -722.5748976288676], "channels": [17], "estimated_delta_s": -44.51459601416887, "detour_m": 1.5579154745601045, "predictions": [{"channel": 17, "benefit_s": 50.8261791090809, "fee_s": 6.0, "worth_s": 44.8261791090809, "legacy_benefit_s": 75.4895819388124, "travel_benefit_s": 50.8261791090809, "future": 164.12845073190593, "overhead": 10.728033629303734, "gain": 3.315302331969289, "ready": 0.0, "radius": 29.339523765233327}]}
+{"event": "optional_sensing_budget", "channel": 17, "point": [571.8849186523443, -800.0284880212089], "stop_serial": 3, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "fusion_scan_plan", "index": 5, "point": [861.0173680345099, -722.5748976288676], "region": true}
+{"event": "observed_source_count_bound", "known": 16, "cleared": 0, "excluded_unknown": [3, 12, 19, 20]}
+{"event": "group_scan", "group": null, "index": null, "unknown": [], "remaining_area_m2": 0.0}
+{"event": "information_waypoint", "point": [1203.9746201854205, -338.6018527524922], "from_point": [861.0173680345099, -722.5748976288676], "goal": [1207.147783157308, -337.56815392776844], "channels": [17], "estimated_delta_s": -4.833566282568766, "detour_m": 0.4498160687132895, "predictions": [{"channel": 17, "benefit_s": 9.923529496311424, "fee_s": 5.0, "worth_s": 4.923529496311424, "legacy_benefit_s": 9.96273349889384, "travel_benefit_s": 9.923529496311424, "future": 5.706661761737044, "overhead": 0.0, "gain": 0.4284894996595735, "ready": 1.0, "radius": 8.267824173924598}]}
+{"event": "optional_sensing_budget", "channel": 17, "point": [1203.9746201854205, -338.6018527524922], "stop_serial": 5, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_share", "point": [1205.5153046369096, -335.02701720203095], "channels": [], "estimated_net_s": 0}
+{"event": "information_waypoint", "point": [1310.6915079449936, -258.5034755526075], "from_point": [1205.5153046369096, -335.02701720203095], "goal": [1319.8649263750153, -222.44260643396777], "channels": [18], "estimated_delta_s": -4.326794511337715, "detour_m": 6.806706048523495, "predictions": [{"channel": 18, "benefit_s": 11.688135721042414, "fee_s": 6.0, "worth_s": 5.688135721042414, "legacy_benefit_s": 76.53720373224833, "travel_benefit_s": 11.688135721042414, "future": 149.53413731689992, "overhead": 18.0092367042442, "gain": 2.6622514491891383, "ready": 0.0, "radius": 63.83824813275485}]}
+{"event": "optional_sensing_budget", "channel": 18, "point": [1310.6915079449936, -258.5034755526075], "stop_serial": 7, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_local_step", "channel": 8, "point": [1369.330354896743, -235.0259713039949], "radius_m": 678.7292535214361, "channels": [8, 1], "fallback": false}
+{"event": "optional_sensing_budget", "channel": 1, "point": [1369.330354896743, -235.0259713039949], "stop_serial": 8, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_share", "point": [1369.330354896743, -235.0259713039949], "channels": [], "estimated_net_s": 0.0}
+{"event": "transferred_share", "point": [1369.330354896743, -235.0259713039949], "channels": [], "estimated_net_s": 0.0}
+{"event": "information_waypoint", "point": [1371.5064912172188, -231.98107803360782], "from_point": [1369.330354896743, -235.0259713039949], "goal": [1358.112982418109, -199.28209329169874], "channels": [15], "estimated_delta_s": -11.53979211466355, "detour_m": 1.6155518250755847, "predictions": [{"channel": 15, "benefit_s": 17.862902479678667, "fee_s": 6.0, "worth_s": 11.862902479678667, "legacy_benefit_s": 70.72219997038184, "travel_benefit_s": 17.862902479678667, "future": 130.18493661869218, "overhead": 15.489438120641754, "gain": 2.936370421438989, "ready": 0.0, "radius": 47.203863360777106}]}
+{"event": "optional_sensing_budget", "channel": 15, "point": [1371.5064912172188, -231.98107803360782], "stop_serial": 9, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_share", "point": [1360.0076096291032, -203.90764640053203], "channels": [16], "estimated_net_s": -9.852229661731826}
+{"event": "optional_sensing_budget", "channel": 16, "point": [1360.0076096291032, -203.90764640053203], "stop_serial": 10, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_local_step", "channel": 4, "point": [1397.190314623185, -123.40348252973709], "radius_m": 705.2047128340247, "channels": [4, 7], "fallback": false}
+{"event": "optional_sensing_budget", "channel": 7, "point": [1397.190314623185, -123.40348252973709], "stop_serial": 11, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_share", "point": [1397.190314623185, -123.40348252973709], "channels": [], "estimated_net_s": 0.0}
+{"event": "transferred_share", "point": [1397.190314623185, -123.40348252973709], "channels": [], "estimated_net_s": 0.0}
+{"event": "information_waypoint", "point": [1395.2007891672888, -125.37617203090045], "from_point": [1397.190314623185, -123.40348252973709], "goal": [1354.465762430785, -90.98469939997901], "channels": [11], "estimated_delta_s": -19.74123868196048, "detour_m": 2.481479767140179, "predictions": [{"channel": 11, "benefit_s": 26.237534635388513, "fee_s": 6.0, "worth_s": 20.237534635388513, "legacy_benefit_s": 62.15534811371026, "travel_benefit_s": 26.237534635388513, "future": 80.41455956917115, "overhead": 20.570964904611454, "gain": 2.7691435525928094, "ready": 0.0, "radius": 76.78731061455743}]}
+{"event": "optional_sensing_budget", "channel": 11, "point": [1395.2007891672888, -125.37617203090045], "stop_serial": 12, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_share", "point": [1358.8162513918062, -94.65769863481223], "channels": [4], "estimated_net_s": -9.077713605905622}
+{"event": "optional_sensing_budget", "channel": 4, "point": [1358.8162513918062, -94.65769863481223], "stop_serial": 13, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_local_step", "channel": 9, "point": [1358.8162513918062, -94.65769863481223], "radius_m": 748.0369240199678, "channels": [9], "fallback": false}
+{"event": "transferred_share", "point": [1358.8162513918062, -94.65769863481223], "channels": [], "estimated_net_s": 0.0}
+{"event": "transferred_share", "point": [1358.8162513918062, -94.65769863481223], "channels": [], "estimated_net_s": 0.0}
+{"event": "transferred_local_step", "channel": 9, "point": [1332.4338403557385, -63.76821143674929], "radius_m": 20.008072272724043, "channels": [9, 11], "fallback": false}
+{"event": "optional_sensing_budget", "channel": 11, "point": [1332.4338403557385, -63.76821143674929], "stop_serial": 14, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_share", "point": [1332.4338403557385, -63.76821143674929], "channels": [], "estimated_net_s": 0.0}
+{"event": "transferred_share", "point": [1332.4338403557385, -63.76821143674929], "channels": [], "estimated_net_s": 0.0}
+{"event": "transferred_share", "point": [1337.6131795031815, -56.45237991721325], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_local_step", "channel": 18, "point": [1142.7561098312176, -3.2847797122116678], "radius_m": 20.971854531737513, "channels": [18], "fallback": false}
+{"event": "transferred_share", "point": [1142.7561098312176, -3.2847797122116678], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_share", "point": [1142.7561098312176, -3.2847797122116678], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_share", "point": [1129.3061916399272, 1.8862955929996894], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_share", "point": [1148.9996167096872, -65.70183135867836], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_share", "point": [1109.0128027214278, -114.80525126953387], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_share", "point": [1167.6057297540278, -121.62518724834887], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_share", "point": [1184.321720939054, -266.70932858202804], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_share", "point": [1184.1927625025908, -315.6839443909957], "channels": [], "estimated_net_s": 0}
+{"event": "information_waypoint", "point": [968.3144119221292, -247.32073966803853], "from_point": [1184.1927625025908, -315.6839443909957], "goal": [726.8039753290949, -186.0369943362406], "channels": [14], "estimated_delta_s": -66.58069390328005, "detour_m": 0.2007412312082124, "predictions": [{"channel": 14, "benefit_s": 72.62084214952169, "fee_s": 6.0, "worth_s": 66.62084214952169, "legacy_benefit_s": 78.04625816707636, "travel_benefit_s": 72.62084214952169, "future": 82.12855696342122, "overhead": 8.187962977746077, "gain": 3.3393243007588578, "ready": 0.6, "radius": 29.372919694784187}]}
+{"event": "optional_sensing_budget", "channel": 14, "point": [968.3144119221292, -247.32073966803853], "stop_serial": 23, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_local_step", "channel": 5, "point": [968.3144119217529, -247.32073966794303], "radius_m": 750.2358241714185, "channels": [5, 10], "fallback": false}
+{"event": "optional_sensing_budget", "channel": 10, "point": [968.3144119217529, -247.32073966794303], "stop_serial": 24, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_share", "point": [968.3144119217529, -247.32073966794303], "channels": [], "estimated_net_s": 0.0}
+{"event": "transferred_share", "point": [968.3144119217529, -247.32073966794303], "channels": [], "estimated_net_s": 0.0}
+{"event": "information_waypoint", "point": [1176.609214257059, -278.42883918607464], "from_point": [968.3144119217529, -247.32073966794303], "goal": [1188.9278126121874, -289.02641322204414], "channels": [14], "estimated_delta_s": -2.444589400205742, "detour_m": 2.3338455534064053, "predictions": [{"channel": 14, "benefit_s": 8.911358510887023, "fee_s": 6.0, "worth_s": 2.9113585108870232, "legacy_benefit_s": 8.911358510887023, "travel_benefit_s": 10.186993204506052, "future": 57.04635924296596, "overhead": 0.0, "gain": 0.32099285473933936, "ready": 1.0, "radius": 11.246542823010158}]}
+{"event": "optional_sensing_budget", "channel": 14, "point": [1176.609214257059, -278.42883918607464], "stop_serial": 25, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_local_step", "channel": 5, "point": [1187.8610902869646, -290.26636906819044], "radius_m": 224.52090944797104, "channels": [5], "fallback": false}
+{"event": "transferred_share", "point": [1187.8610902869646, -290.26636906819044], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_share", "point": [1187.8610902869646, -290.26636906819044], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_share", "point": [1195.835632561746, -288.7489309908743], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_share", "point": [1139.0728267492846, -15.29504071006006], "channels": [], "estimated_net_s": 0}
+{"event": "information_waypoint", "point": [996.9080302194296, -70.5317520856347], "from_point": [1139.0728267492846, -15.29504071006006], "goal": [998.3627869326436, -114.55618645675494], "channels": [6], "estimated_delta_s": -59.43946484104404, "detour_m": 24.369241208283228, "predictions": [{"channel": 6, "benefit_s": 70.31331308270069, "fee_s": 6.0, "worth_s": 64.31331308270069, "legacy_benefit_s": 73.70922505718065, "travel_benefit_s": 70.31331308270069, "future": 77.96307507514427, "overhead": 12.517544517629657, "gain": 3.2341305170575283, "ready": 0.0, "radius": 34.83618336267717}]}
+{"event": "optional_sensing_budget", "channel": 6, "point": [996.9080302194296, -70.5317520856347], "stop_serial": 29, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_share", "point": [998.308014179945, -112.89863132426848], "channels": [], "estimated_net_s": 0}
+{"event": "information_waypoint", "point": [992.9787631001594, -113.10846408881645], "from_point": [998.308014179945, -112.89863132426848], "goal": [740.0821156147704, -123.06596128538425], "channels": [2], "estimated_delta_s": -58.146494049808084, "detour_m": 0.0, "predictions": [{"channel": 2, "benefit_s": 64.14649404980808, "fee_s": 6.0, "worth_s": 58.146494049808084, "legacy_benefit_s": 64.14649404980808, "travel_benefit_s": 70.57689721290205, "future": 71.27143154800177, "overhead": 22.08331396630558, "gain": 2.3881700687191327, "ready": 0.0, "radius": 77.63985579525101}]}
+{"event": "optional_sensing_budget", "channel": 2, "point": [992.9787631001594, -113.10846408881645], "stop_serial": 31, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_local_step", "channel": 2, "point": [1035.94360254634, -135.57758101228805], "radius_m": 31.710429424469893, "channels": [2], "fallback": false}
+{"event": "transferred_share", "point": [1035.94360254634, -135.57758101228805], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_share", "point": [1035.94360254634, -135.57758101228805], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_share", "point": [1035.94360254634, -135.57758101228805], "channels": [], "estimated_net_s": 0}
+{"event": "information_waypoint", "point": [989.3352435529747, -141.47835355216338], "from_point": [1035.94360254634, -135.57758101228805], "goal": [729.7142315815349, -174.34723311159593], "channels": [13], "estimated_delta_s": -53.98432891825153, "detour_m": 0.0, "predictions": [{"channel": 13, "benefit_s": 59.98432891825153, "fee_s": 6.0, "worth_s": 53.98432891825153, "legacy_benefit_s": 59.98432891825153, "travel_benefit_s": 61.43127616780632, "future": 70.4682040153327, "overhead": 14.57647222134765, "gain": 2.9582264090439176, "ready": 0.2, "radius": 46.085212619251934}]}
+{"event": "optional_sensing_budget", "channel": 13, "point": [989.3352435529747, -141.47835355216338], "stop_serial": 33, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_local_step", "channel": 13, "point": [1114.1339506071226, -274.7972986440736], "radius_m": 42.2513466890381, "channels": [13, 6], "fallback": false}
+{"event": "optional_sensing_budget", "channel": 6, "point": [1114.1339506071226, -274.7972986440736], "stop_serial": 34, "used": 1, "limit": 1, "value": "cautious"}
+{"event": "transferred_share", "point": [1114.1339506071226, -274.7972986440736], "channels": [], "estimated_net_s": 0.0}
+{"event": "transferred_share", "point": [1114.1339506071226, -274.7972986440736], "channels": [], "estimated_net_s": 0.0}
+{"event": "transferred_share", "point": [1104.996585266668, -262.90434505454414], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_local_step", "channel": 6, "point": [1296.47021944689, -307.43222700480175], "radius_m": 21.20308691166253, "channels": [6], "fallback": false}
+{"event": "transferred_share", "point": [1296.47021944689, -307.43222700480175], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_share", "point": [1296.47021944689, -307.43222700480175], "channels": [], "estimated_net_s": 0}
+{"event": "transferred_share", "point": [1305.5157681023786, -304.12481869828054], "channels": [], "estimated_net_s": 0}
