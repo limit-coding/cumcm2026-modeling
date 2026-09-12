@@ -1,0 +1,338 @@
+{
+  "valid": true,
+  "scope": "Saved representative full logs plus historical cases and worst replay; not every confirmation trace",
+  "files": 66,
+  "accepted_actions": 7854,
+  "audits": [
+    {
+      "path": "results/q3_cpu/160400000_baseline/events.jsonl",
+      "accepted_actions": 118,
+      "valid": true
+    },
+    {
+      "path": "results/q3_cpu/160400000_fixed_25/events.jsonl",
+      "accepted_actions": 118,
+      "valid": true
+    },
+    {
+      "path": "results/q3_dev/160100000_baseline/events.jsonl",
+      "accepted_actions": 115,
+      "valid": true
+    },
+    {
+      "path": "results/q3_dev/160100000_fixed_100/events.jsonl",
+      "accepted_actions": 117,
+      "valid": true
+    },
+    {
+      "path": "results/q3_dev/160100000_fixed_25/events.jsonl",
+      "accepted_actions": 115,
+      "valid": true
+    },
+    {
+      "path": "results/q3_dev/160100000_fixed_50/events.jsonl",
+      "accepted_actions": 115,
+      "valid": true
+    },
+    {
+      "path": "results/q3_dev/160100000_insert_100/events.jsonl",
+      "accepted_actions": 117,
+      "valid": true
+    },
+    {
+      "path": "results/q3_dev/160100000_insert_25/events.jsonl",
+      "accepted_actions": 115,
+      "valid": true
+    },
+    {
+      "path": "results/q3_dev/160100000_insert_50/events.jsonl",
+      "accepted_actions": 115,
+      "valid": true
+    },
+    {
+      "path": "results/q3_identity/160000000_bounded/events.jsonl",
+      "accepted_actions": 125,
+      "valid": true
+    },
+    {
+      "path": "results/q3_identity/160001000_bounded/events.jsonl",
+      "accepted_actions": 114,
+      "valid": true
+    },
+    {
+      "path": "results/q3_identity/160002000_bounded/events.jsonl",
+      "accepted_actions": 120,
+      "valid": true
+    },
+    {
+      "path": "results/q3_identity/160003000_bounded/events.jsonl",
+      "accepted_actions": 132,
+      "valid": true
+    },
+    {
+      "path": "results/q3_identity/160004000_bounded/events.jsonl",
+      "accepted_actions": 131,
+      "valid": true
+    },
+    {
+      "path": "results/q3_identity/160005000_bounded/events.jsonl",
+      "accepted_actions": 113,
+      "valid": true
+    },
+    {
+      "path": "results/q3_identity/160006000_bounded/events.jsonl",
+      "accepted_actions": 118,
+      "valid": true
+    },
+    {
+      "path": "results/q3_manual_20260912T113315342124/160204099_baseline/events.jsonl",
+      "accepted_actions": 125,
+      "valid": true
+    },
+    {
+      "path": "results/q3_manual_20260912T113317488748/160204099_fixed_25/events.jsonl",
+      "accepted_actions": 125,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/110203000_baseline/events.jsonl",
+      "accepted_actions": 145,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/110203000_fixed_100/events.jsonl",
+      "accepted_actions": 146,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/110203000_fixed_25/events.jsonl",
+      "accepted_actions": 145,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/110203000_fixed_50/events.jsonl",
+      "accepted_actions": 145,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/110203000_insert_100/events.jsonl",
+      "accepted_actions": 146,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/110203000_insert_25/events.jsonl",
+      "accepted_actions": 145,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/110203000_insert_50/events.jsonl",
+      "accepted_actions": 145,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/110206052_baseline/events.jsonl",
+      "accepted_actions": 114,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/110206052_fixed_100/events.jsonl",
+      "accepted_actions": 111,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/110206052_fixed_25/events.jsonl",
+      "accepted_actions": 114,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/110206052_fixed_50/events.jsonl",
+      "accepted_actions": 107,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/110206052_insert_100/events.jsonl",
+      "accepted_actions": 107,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/110206052_insert_25/events.jsonl",
+      "accepted_actions": 114,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/110206052_insert_50/events.jsonl",
+      "accepted_actions": 114,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/150201073_baseline/events.jsonl",
+      "accepted_actions": 115,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/150201073_fixed_100/events.jsonl",
+      "accepted_actions": 118,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/150201073_fixed_25/events.jsonl",
+      "accepted_actions": 112,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/150201073_fixed_50/events.jsonl",
+      "accepted_actions": 117,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/150201073_insert_100/events.jsonl",
+      "accepted_actions": 115,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/150201073_insert_25/events.jsonl",
+      "accepted_actions": 114,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/150201073_insert_50/events.jsonl",
+      "accepted_actions": 114,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/9516053_baseline/events.jsonl",
+      "accepted_actions": 90,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/9516053_fixed_100/events.jsonl",
+      "accepted_actions": 79,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/9516053_fixed_25/events.jsonl",
+      "accepted_actions": 88,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/9516053_fixed_50/events.jsonl",
+      "accepted_actions": 81,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/9516053_insert_100/events.jsonl",
+      "accepted_actions": 79,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/9516053_insert_25/events.jsonl",
+      "accepted_actions": 88,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/9516053_insert_50/events.jsonl",
+      "accepted_actions": 88,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/9516072_baseline/events.jsonl",
+      "accepted_actions": 121,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/9516072_fixed_100/events.jsonl",
+      "accepted_actions": 124,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/9516072_fixed_25/events.jsonl",
+      "accepted_actions": 121,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/9516072_fixed_50/events.jsonl",
+      "accepted_actions": 124,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/9516072_insert_100/events.jsonl",
+      "accepted_actions": 125,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/9516072_insert_25/events.jsonl",
+      "accepted_actions": 121,
+      "valid": true
+    },
+    {
+      "path": "results/q3_regression/9516072_insert_50/events.jsonl",
+      "accepted_actions": 121,
+      "valid": true
+    },
+    {
+      "path": "results/q3_smoke/160000000_baseline/events.jsonl",
+      "accepted_actions": 125,
+      "valid": true
+    },
+    {
+      "path": "results/q3_smoke/160000000_fixed_100/events.jsonl",
+      "accepted_actions": 128,
+      "valid": true
+    },
+    {
+      "path": "results/q3_smoke/160000000_fixed_25/events.jsonl",
+      "accepted_actions": 125,
+      "valid": true
+    },
+    {
+      "path": "results/q3_smoke/160000000_fixed_50/events.jsonl",
+      "accepted_actions": 125,
+      "valid": true
+    },
+    {
+      "path": "results/q3_smoke/160000000_insert_100/events.jsonl",
+      "accepted_actions": 127,
+      "valid": true
+    },
+    {
+      "path": "results/q3_smoke/160000000_insert_25/events.jsonl",
+      "accepted_actions": 125,
+      "valid": true
+    },
+    {
+      "path": "results/q3_smoke/160000000_insert_50/events.jsonl",
+      "accepted_actions": 125,
+      "valid": true
+    },
+    {
+      "path": "results/q3_stress/160300000_baseline/events.jsonl",
+      "accepted_actions": 133,
+      "valid": true
+    },
+    {
+      "path": "results/q3_stress/160300000_fixed_25/events.jsonl",
+      "accepted_actions": 133,
+      "valid": true
+    },
+    {
+      "path": "results/q3_test/160200000_baseline/events.jsonl",
+      "accepted_actions": 128,
+      "valid": true
+    },
+    {
+      "path": "results/q3_test/160200000_fixed_25/events.jsonl",
+      "accepted_actions": 129,
+      "valid": true
+    },
+    {
+      "path": "results/q3_worst_replay/160204099_baseline/events.jsonl",
+      "accepted_actions": 125,
+      "valid": true
+    },
+    {
+      "path": "results/q3_worst_replay/160204099_fixed_25/events.jsonl",
+      "accepted_actions": 125,
+      "valid": true
+    }
+  ]
+}

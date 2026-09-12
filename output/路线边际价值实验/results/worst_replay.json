@@ -1,0 +1,62 @@
+{
+  "valid": true,
+  "additional_runs": 2,
+  "cases": [
+    {
+      "variant": "baseline",
+      "seed": 160204099,
+      "n": 14,
+      "layout": "minimum_radius",
+      "error": "smooth",
+      "profile": 0,
+      "virtual_time_s": 3234.379925,
+      "move_m": 12591.899624982521,
+      "measure_count": 109,
+      "switch_count": 101,
+      "failed_clears": 0,
+      "action_trace_sha256": "2c6ba48b43076fa4b83527cdcdb240254b803c994dc76f72c17057cf0366168a",
+      "valid": true,
+      "mechanisms": {
+        "information_waypoints": 10,
+        "joint_measurements": 4,
+        "extra_measurements": 16,
+        "dynamic_actions": 7,
+        "center_fallbacks": 0,
+        "candidates": 146
+      },
+      "route_stats": {
+        "valuations": 0,
+        "sum_abs_adjustment_s": 0.0,
+        "contexts": 0
+      }
+    },
+    {
+      "variant": "fixed_25",
+      "seed": 160204099,
+      "n": 14,
+      "layout": "minimum_radius",
+      "error": "smooth",
+      "profile": 0,
+      "virtual_time_s": 3378.149963,
+      "move_m": 13310.749812599493,
+      "measure_count": 109,
+      "switch_count": 101,
+      "failed_clears": 0,
+      "action_trace_sha256": "6ccc0bf4ac3e2d00a8fde7fa019f545f138fd3d9b63238f8634cafe562a6be4c",
+      "valid": true,
+      "mechanisms": {
+        "information_waypoints": 9,
+        "joint_measurements": 5,
+        "extra_measurements": 16,
+        "dynamic_actions": 7,
+        "center_fallbacks": 0,
+        "candidates": 146
+      },
+      "route_stats": {
+        "valuations": 268,
+        "sum_abs_adjustment_s": 4421.001214463443,
+        "contexts": 27
+      }
+    }
+  ]
+}

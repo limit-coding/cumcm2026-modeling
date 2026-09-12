@@ -1,0 +1,305 @@
+{
+  "source": "existing local synthetic engine; not official score",
+  "config": {
+    "policy": "adaptive",
+    "local": "lookahead",
+    "lateral": 30.0,
+    "opportunistic_area": 2400000.0,
+    "improve_route": true,
+    "rho": 1125.0,
+    "rotation": 0.0,
+    "sector_pruning": true,
+    "flexible_stations": true,
+    "auto_rotation": true,
+    "share_measurements": true,
+    "use_negative_information": true
+  },
+  "complete": true,
+  "stop_reason": "continuous_coverage_and_all_found_cleared",
+  "cleared_count": 10,
+  "cleared_channels": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    11,
+    12,
+    13,
+    16,
+    17
+  ],
+  "virtual_time_s": 3247.990969,
+  "average_time_s": 324.7990969,
+  "program_time_s": 1.3545120999915525,
+  "move_m": 12649.954840897914,
+  "measure_count": 113,
+  "switch_count": 103,
+  "clear_count": 10,
+  "failed_clears": 0,
+  "remaining_area_m2": 0.0,
+  "actions": 125,
+  "scan_count": 7,
+  "group_mode": "pool",
+  "points_per_group": 3,
+  "rho_m": 1125.907293273231,
+  "group_scans": [
+    0,
+    0
+  ],
+  "group_measures": [
+    0,
+    0
+  ],
+  "group_switches": 0,
+  "phase_move_m": {
+    "scan": 8953.697740339148,
+    "localize": 3696.2571005587656,
+    "share": 0.0
+  },
+  "a_discovered_count": 0,
+  "discovery_group": {
+    "3": null,
+    "5": null,
+    "6": null,
+    "11": null,
+    "13": null,
+    "17": null,
+    "4": null,
+    "12": null,
+    "7": null,
+    "16": null
+  },
+  "empty_channels": [
+    1,
+    2,
+    8,
+    9,
+    10,
+    14,
+    15,
+    18,
+    19,
+    20
+  ],
+  "negative_overlay_fallbacks": 0,
+  "visits": [
+    {
+      "index": null,
+      "group": null,
+      "channels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "point": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": null,
+      "group": null,
+      "channels": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "point": [
+        -1119.9286960815084,
+        97.83294766794921
+      ]
+    },
+    {
+      "index": null,
+      "group": null,
+      "channels": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        9,
+        10,
+        12,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20
+      ],
+      "point": [
+        -755.169497991052,
+        -1078.4938133083633
+      ]
+    },
+    {
+      "index": null,
+      "group": null,
+      "channels": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20
+      ],
+      "point": [
+        477.67889999977257,
+        -957.6860284915354
+      ]
+    },
+    {
+      "index": null,
+      "group": null,
+      "channels": [
+        1,
+        2,
+        8,
+        9,
+        10,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20
+      ],
+      "point": [
+        1119.7010408998942,
+        -97.69723866694015
+      ]
+    },
+    {
+      "index": null,
+      "group": null,
+      "channels": [
+        1,
+        2,
+        8,
+        9,
+        10,
+        14,
+        15,
+        18,
+        19,
+        20
+      ],
+      "point": [
+        644.7762826810813,
+        920.8661141541164
+      ]
+    },
+    {
+      "index": null,
+      "group": null,
+      "channels": [
+        20,
+        1,
+        2,
+        8,
+        9,
+        10,
+        14,
+        15,
+        18,
+        19
+      ],
+      "point": [
+        -474.8298871209517,
+        1018.4398772713248
+      ]
+    }
+  ],
+  "rr_history": {},
+  "fusion_variant": "all",
+  "fusion_options": {
+    "region": true,
+    "route": true,
+    "step": true
+  },
+  "planning": {
+    "region_accepts": 82,
+    "region_rejects": 86,
+    "static_saving_m": 792.8302795849088,
+    "plans": 22
+  },
+  "certified_scans": 6,
+  "max_local_steps": 2,
+  "count_bound_eliminated": [],
+  "count_bound_enabled": true,
+  "latency_weight": 0.25,
+  "latency_guard_used": 0,
+  "release_variant": "guarded_all",
+  "transfer_variant": "bounded",
+  "mechanisms": {
+    "information_waypoints": 10,
+    "joint_measurements": 3,
+    "extra_measurements": 13,
+    "dynamic_actions": 6,
+    "center_fallbacks": 0,
+    "candidates": 126
+  },
+  "mode": 3,
+  "stage": "identity",
+  "n": 10,
+  "seed": 160000000,
+  "layout": "uniform",
+  "error": "zero",
+  "profile": 0,
+  "variant": "bounded",
+  "scenario_sha256": "51f00002491535c3ec76eabd49dd05c1bc86d4355a0097d623b51562adefca7c",
+  "cleared_fraction": 1.0,
+  "total_targets": 10,
+  "directed_count": 0,
+  "max_inclusion_violation_m": 0.0,
+  "inclusion_checks": 29,
+  "time_error_s": 0.0,
+  "cost_seconds": {
+    "move": 2529.990969,
+    "switch": 103.0,
+    "measure": 565.0,
+    "optical": 30.0,
+    "laser": 20.0
+  },
+  "evaluator_agrees": true,
+  "action_trace_sha256": "b0aa914718502b405a5f2f8b220d4b88414e68ce54f1a0f4236c020b2d5e9f83",
+  "valid": true
+}
