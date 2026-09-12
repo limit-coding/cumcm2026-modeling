@@ -1,0 +1,296 @@
+{
+  "completed_at": "2026-09-12T12:28:29.545731+00:00",
+  "candidate": {
+    "created_at": "2026-09-12T12:14:08.457400+00:00",
+    "candidate": {
+      "family": "value",
+      "spec": {
+        "mode": "value",
+        "model_sha256": "ec54805505a28405ade83462575425c148a32fd2879ac1183a1e2c929d27c449",
+        "margin_s": 0.0
+      }
+    },
+    "manifest_sha256": "ba4b7327e5e8be5cd7adf933df93e24bace66607ec4fcff392cf47cac882088a",
+    "development_sha256": "7f0947006c1f56f27cb7390135e2f90cf02960c9f4bf7305cae610585ed0e7d3",
+    "test_used_for_selection": false
+  },
+  "against_bounded": {
+    "test": {
+      "cases": 700,
+      "candidate_failures": [],
+      "baseline_failures": [],
+      "all_valid": true,
+      "candidate_mean": 235.27106758960898,
+      "baseline_mean": 236.47462732314418,
+      "mean_delta_s": -1.2035597335351964,
+      "gain_pct": 0.5089593531277803,
+      "gain_ci95_pct": [
+        0.20767900561102748,
+        0.821434428658838
+      ],
+      "candidate_p95": 319.44971141,
+      "baseline_p95": 317.51852888090895,
+      "wins": 388,
+      "ties": 2,
+      "worst_case": "test_n11_00057",
+      "worst_regression_pct": 29.560168010674957,
+      "by_count": {
+        "10": {
+          "cases": 100,
+          "candidate_mean": 286.190741269,
+          "baseline_mean": 287.513962407,
+          "regression_pct": -0.46022847966140645
+        },
+        "11": {
+          "cases": 100,
+          "candidate_mean": 267.4867691409091,
+          "baseline_mean": 267.21849861909084,
+          "regression_pct": 0.10039369400118847
+        },
+        "12": {
+          "cases": 100,
+          "candidate_mean": 248.89967133583335,
+          "baseline_mean": 249.33780883000003,
+          "regression_pct": -0.17572043976106233
+        },
+        "13": {
+          "cases": 100,
+          "candidate_mean": 235.59881815153844,
+          "baseline_mean": 237.09789552769234,
+          "regression_pct": -0.6322609371194554
+        },
+        "14": {
+          "cases": 100,
+          "candidate_mean": 220.11582654285715,
+          "baseline_mean": 220.64989717214286,
+          "regression_pct": -0.24204435901868937
+        },
+        "15": {
+          "cases": 100,
+          "candidate_mean": 209.91007073400004,
+          "baseline_mean": 209.51110138733333,
+          "regression_pct": 0.19042873815509065
+        },
+        "16": {
+          "cases": 100,
+          "candidate_mean": 178.695575953125,
+          "baseline_mean": 183.99322731875003,
+          "regression_pct": -2.879264330989406
+        }
+      },
+      "changed_traces": 698,
+      "interval": "paired percentile bootstrap, stratified by target count; synthetic design only"
+    },
+    "stress": {
+      "cases": 140,
+      "candidate_failures": [],
+      "baseline_failures": [],
+      "all_valid": true,
+      "candidate_mean": 233.4693106826318,
+      "baseline_mean": 233.46580757555878,
+      "mean_delta_s": 0.003503107073014787,
+      "gain_pct": -0.0015004797102369238,
+      "gain_ci95_pct": [
+        -0.571655840019559,
+        0.6607596325328495
+      ],
+      "candidate_p95": 315.5312027536363,
+      "baseline_p95": 315.400200825,
+      "wins": 76,
+      "ties": 0,
+      "worst_case": "stress_n16_00004",
+      "worst_regression_pct": 16.83974965950621,
+      "by_count": {
+        "10": {
+          "cases": 20,
+          "candidate_mean": 289.67811664,
+          "baseline_mean": 289.639749365,
+          "regression_pct": 0.01324655026946342
+        },
+        "11": {
+          "cases": 20,
+          "candidate_mean": 261.32468965000004,
+          "baseline_mean": 261.8574975954545,
+          "regression_pct": -0.20347248039374044
+        },
+        "12": {
+          "cases": 20,
+          "candidate_mean": 250.55707164999998,
+          "baseline_mean": 251.77068300833335,
+          "regression_pct": -0.48203045081829377
+        },
+        "13": {
+          "cases": 20,
+          "candidate_mean": 231.81750550000007,
+          "baseline_mean": 230.09942106923077,
+          "regression_pct": 0.7466704708710914
+        },
+        "14": {
+          "cases": 20,
+          "candidate_mean": 215.2165305357143,
+          "baseline_mean": 213.58150285714288,
+          "regression_pct": 0.7655286889076018
+        },
+        "15": {
+          "cases": 20,
+          "candidate_mean": 209.88194749333329,
+          "baseline_mean": 208.34054239000002,
+          "regression_pct": 0.7398488482610599
+        },
+        "16": {
+          "cases": 20,
+          "candidate_mean": 175.809313309375,
+          "baseline_mean": 178.97125674375,
+          "regression_pct": -1.7667325423669777
+        }
+      },
+      "changed_traces": 140,
+      "interval": "paired percentile bootstrap, stratified by target count; synthetic design only"
+    }
+  },
+  "against_learned": {
+    "test": {
+      "cases": 700,
+      "candidate_failures": [],
+      "baseline_failures": [],
+      "all_valid": true,
+      "candidate_mean": 235.27106758960898,
+      "baseline_mean": 235.91976956648304,
+      "mean_delta_s": -0.6487019768740547,
+      "gain_pct": 0.27496719671525893,
+      "gain_ci95_pct": [
+        -0.01995411131196979,
+        0.5843247153599905
+      ],
+      "candidate_p95": 319.44971141,
+      "baseline_p95": 317.8768135122727,
+      "wins": 171,
+      "ties": 333,
+      "worst_case": "test_n11_00057",
+      "worst_regression_pct": 29.243473127005526,
+      "by_count": {
+        "10": {
+          "cases": 100,
+          "candidate_mean": 286.190741269,
+          "baseline_mean": 286.760160766,
+          "regression_pct": -0.1985699462153212
+        },
+        "11": {
+          "cases": 100,
+          "candidate_mean": 267.4867691409091,
+          "baseline_mean": 266.74364632,
+          "regression_pct": 0.2785906360512236
+        },
+        "12": {
+          "cases": 100,
+          "candidate_mean": 248.89967133583335,
+          "baseline_mean": 248.7425933833333,
+          "regression_pct": 0.06314879585498367
+        },
+        "13": {
+          "cases": 100,
+          "candidate_mean": 235.59881815153844,
+          "baseline_mean": 236.7501069969231,
+          "regression_pct": -0.48628862727383426
+        },
+        "14": {
+          "cases": 100,
+          "candidate_mean": 220.11582654285715,
+          "baseline_mean": 220.09208159000002,
+          "regression_pct": 0.01078864477339625
+        },
+        "15": {
+          "cases": 100,
+          "candidate_mean": 209.91007073400004,
+          "baseline_mean": 208.78351185600002,
+          "regression_pct": 0.5395823012963818
+        },
+        "16": {
+          "cases": 100,
+          "candidate_mean": 178.695575953125,
+          "baseline_mean": 183.56628605312497,
+          "regression_pct": -2.653379443864956
+        }
+      },
+      "changed_traces": 367,
+      "interval": "paired percentile bootstrap, stratified by target count; synthetic design only"
+    },
+    "stress": {
+      "cases": 140,
+      "candidate_failures": [],
+      "baseline_failures": [],
+      "all_valid": true,
+      "candidate_mean": 233.4693106826318,
+      "baseline_mean": 233.2834731714019,
+      "mean_delta_s": 0.18583751122989892,
+      "gain_pct": -0.07966167028614635,
+      "gain_ci95_pct": [
+        -0.653057335705193,
+        0.5668951331742871
+      ],
+      "candidate_p95": 315.5312027536363,
+      "baseline_p95": 315.5312027536363,
+      "wins": 30,
+      "ties": 66,
+      "worst_case": "stress_n16_00004",
+      "worst_regression_pct": 16.761576724867933,
+      "by_count": {
+        "10": {
+          "cases": 20,
+          "candidate_mean": 289.67811664,
+          "baseline_mean": 290.76034347999996,
+          "regression_pct": -0.37220579225049066
+        },
+        "11": {
+          "cases": 20,
+          "candidate_mean": 261.32468965000004,
+          "baseline_mean": 261.68680100454543,
+          "regression_pct": -0.1383758573819338
+        },
+        "12": {
+          "cases": 20,
+          "candidate_mean": 250.55707164999998,
+          "baseline_mean": 251.27284768333328,
+          "regression_pct": -0.28486007936494584
+        },
+        "13": {
+          "cases": 20,
+          "candidate_mean": 231.81750550000007,
+          "baseline_mean": 229.81480500000004,
+          "regression_pct": 0.8714410283532592
+        },
+        "14": {
+          "cases": 20,
+          "candidate_mean": 215.2165305357143,
+          "baseline_mean": 213.29543873214283,
+          "regression_pct": 0.9006717701000477
+        },
+        "15": {
+          "cases": 20,
+          "candidate_mean": 209.88194749333329,
+          "baseline_mean": 208.12178624666666,
+          "regression_pct": 0.8457361809207642
+        },
+        "16": {
+          "cases": 20,
+          "candidate_mean": 175.809313309375,
+          "baseline_mean": 178.032290053125,
+          "regression_pct": -1.2486368304798323
+        }
+      },
+      "changed_traces": 74,
+      "interval": "paired percentile bootstrap, stratified by target count; synthetic design only"
+    }
+  },
+  "gates": {
+    "all_valid": true,
+    "minimum_gain": true,
+    "positive_interval": true,
+    "count_regression": true,
+    "worst_case": false,
+    "p95": false,
+    "beats_old_learning": false,
+    "stress": false
+  },
+  "adopt": false
+}

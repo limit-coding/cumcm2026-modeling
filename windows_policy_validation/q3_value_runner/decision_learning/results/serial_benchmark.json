@@ -1,0 +1,48 @@
+{
+  "created_at": "2026-09-12T12:33:01.630500+00:00",
+  "environment": {
+    "python": "3.12.5",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "packages": {
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "shapely": "2.1.2",
+      "scikit-learn": "1.8.0"
+    }
+  },
+  "candidate_sha256": "6a3fa8c3faa5b081b8ab9cd877f09265d05727bb4fe9dacd5e70705b083412de",
+  "map_rule": "First prespecified test case for each target count; no selection on outcomes",
+  "results": [
+    {
+      "label": "bounded",
+      "cases": 7,
+      "wall_mean_s": 1.351564577298372,
+      "wall_median_s": 1.1198186669498682,
+      "wall_max_s": 2.2517309579998255,
+      "all_valid": true,
+      "all_traces_match": false,
+      "all_costs_match": false
+    },
+    {
+      "label": "old learned",
+      "cases": 7,
+      "wall_mean_s": 2.7150349999844496,
+      "wall_median_s": 1.630024207988754,
+      "wall_max_s": 5.691168082994409,
+      "all_valid": true,
+      "all_traces_match": false,
+      "all_costs_match": false
+    },
+    {
+      "label": "selected",
+      "cases": 7,
+      "wall_mean_s": 2.143271256022022,
+      "wall_median_s": 1.8614921669941396,
+      "wall_max_s": 3.7000142090255395,
+      "all_valid": true,
+      "all_traces_match": false,
+      "all_costs_match": false
+    }
+  ],
+  "passed": false
+}

@@ -1,5 +1,12 @@
 # 版本下载：v4、v5与稳定运行包
 
+## Windows 新策略验证包 · 2026-09-13
+
+[下载完整 ZIP](Windows-Policy-Validation-20260913.zip?raw=true) · [SHA-256](Windows-Policy-Validation-20260913.zip.sha256) · [操作说明](../windows_policy_validation/README.md) · [交付验证](../windows_policy_validation/VALIDATION.md)。
+
+含六个编号入口：Q3 bounded、固定参数学习版、价值树；Q4 Combo+、局部RL、扩展RL。全部解压后先双击 `00_检查全部策略.cmd`，再选择相应策略。实验包独立发布，原v4/v5和稳定包保留。
+
+
 2026-09-13按用户最新要求，v4、v5均提供下载。原包内容与各自历史校验记录保持一致。
 
 |版本|下载|说明|
