@@ -1,0 +1,36 @@
+{
+  "version": "v4",
+  "mode": 3,
+  "strategy": "local_50",
+  "archive": "B3-B4-Verified-20260912-v4.zip",
+  "archive_sha256": "353f9e52e36ddcfb3eab517506b7240573849f445930226de59106db1808160f",
+  "source_hashes": {
+    "output/B题第三问/code/controller.py": "b76330176460c71fd8356eb748f83558ae8fa11e81f7a8e03e3bce5aacfd6275",
+    "output/B题第三问/code/geometry3.py": "e5795738fa4906a7e296a85bcc2e4fcdfdc76ad608fefb3a56ba793aaeeccb8d",
+    "output/B题第一问/code/geometry.py": "0034fbb64e469971f55970ca66380e6a425b16b886e4fa82efdf70f1f7bd1cc1",
+    "output/测向残差预测实验/history_policy.py": "a7d1a3bd9f09248ab52f5d3e644e8f9ad952242a87e405d9706d9bdc3dd55d7c",
+    "output/01_41机制迁移实验/reference_b.py": "2f275bdde4e6e6699841658873f19f38336602cecac84e4facd25616bccec333",
+    "output/01_41机制迁移实验/transfer_policy.py": "4094aa3ea16a675e1261416c29f7fff1d5cd88a43e7fa911deabdfe4e7ee56e2",
+    "output/交替点组实验/group_policy.py": "da7403fa03e6d6af821f0f76d9dca2e7a7e90c7963eaa649b36a00cc886a1424",
+    "output/交替点组实验/geometry_groups.py": "57db8a8eedf9dfa35c05337e4eb490bef626eb327f9abf016fa5ba878df71489",
+    "output/扫描点密度实验/density.py": "38cfe6ec1c800cf2ae666ad1f44865ede15566754db30e12a490e3e4fef730d5",
+    "output/融合优化实验/guarded_policy.py": "17d50e2a2e774c31071238597e2d223496370e5e0df8a92df9aec583387e9de1",
+    "output/融合优化实验/routing_fusion.py": "f3582c7e6343f6d867d65e939d8fe6eb2105009ce428d97eaa8f17fd4c5e9036",
+    "output/融合优化实验/count_bound_policy.py": "68e20af4b24fe429b5e03e095875b4a5d261d0fccffeb0b9ebf9bc4d751f29c0",
+    "output/融合优化实验/fusion_policy.py": "beef59d07c2d0582c3a201b25ac4ff07e8238f83b8ba4426450ce28cd355e9e8",
+    "output/B题第三问/simulator/jammer_sim/__init__.py": "9d71dec2b42f7a9021928b8a45c8504001e467314024ba74fdf9e9861abf7c59",
+    "output/B题第三问/simulator/jammer_sim/scenario.py": "343202aa3ce5c5a4e5b6b16dee5c374572909f87286ef3dd6c1eca0ee32de9b2",
+    "output/B题第三问/simulator/jammer_sim/engine.py": "522fe20a5f57d9f2b97a1cab512dc3c2fb60dd2650995b5ac390748b17797de9",
+    "output/B题第三问/simulator/jammer_sim/protocol.py": "76f0304d8ddc82704e56171a682e72e479c4d9e15f8c83125ad9f57b60198d7a",
+    "output/B题第三问/simulator/jammer_sim/client.py": "bac3f1cfae278c89ff556821b8ae63dc1500eace9b2f1b9bcb2a087846f7dcb6",
+    "output/B题第四问/code/experiments4.py": "c3d1711c68a1fb4d248fe650e4dadb7317fd5368a8ed7976640144ba96bf7428",
+    "output/科研迁移稳定性实验/run_stability.py": "93f4d50fa00109d2a73200e2c07ea8cdb1381ed305132f38a7498d023b059439",
+    "output/B题第三问/results/selected_config.json": "1b9ecb6f882f728702604900d59ff948bafe0f0403b8602b587b8e92f5e80c7b"
+  },
+  "transformations": [
+    "Remove workspace bootstrap imports and sys.path insertion",
+    "Remove offline main functions and unused Ref01/Ref41/BoundOriginal/policy_class",
+    "Extract only safe_bounds from density and closest_clear from improvements",
+    "Extract existing local case/valid/execute and DirectionalSession; lock parent/config/output paths"
+  ]
+}
