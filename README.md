@@ -1,6 +1,6 @@
 # 数学建模备赛资料（来自 BZD数模社）
 
-**本分支最新稳定运行包（2026-09-13）**：[下载 Windows / macOS ZIP](releases/B3-B4-Stable-20260913.zip?raw=true) · [版本核验依据](releases/STABLE_REVIEW_20260913.md) · [解压试跑记录](releases/B3-B4-Stable-20260913.validation.json)。第三问 `bounded`、第四问 `exact`，原稳定算法保持不变；本次重新打包，153个文件，全部哈希及6项入口检查通过。先运行包内安装脚本建立本机Python环境。新跨频道独立复核已完成，但最坏单场退化未通过门槛；可见性增量扫描也未通过，均不升为默认。其他分支学习版／RL验证包及旧版本继续保留，未据不同实验直接统一排名。
+**只下载v4/v5新增算法（2026-09-13）**：[进入精简分支](https://github.com/limit-coding/cumcm2026-modeling/tree/runtime-v4-v5) · [v4第三问精简ZIP](https://github.com/limit-coding/cumcm2026-modeling/blob/runtime-v4-v5/downloads/B3-v4-NewAlgorithm-20260913.zip?raw=true) · [v5第四问精简ZIP](https://github.com/limit-coding/cumcm2026-modeling/blob/runtime-v4-v5/downloads/B4-v5-NewAlgorithm-20260913.zip?raw=true)。分别锁定local_50、j1_w100，34／37个文件，各约55KB；不含历史研究合集或旧策略菜单。33个场景配对、66次运行的动作与费用一致，并已从GitHub重新克隆核验全部79个发布文件。Windows/macOS脚本随包提供，macOS未实机验证。本次精简不改变算法原有采纳结论。下面main分支内容为既有项目与历史归档，日常下载这两版请使用精简分支。
 
 **官方演练成绩对比（2026-09-13）**：[下载可离线打开的 HTML 榜单](live_dashboard/comparison.html?raw=true) · [逐局成绩 JSON](live_dashboard/comparison.json) · [实时更新与使用说明](live_dashboard/README.md)。保留原十项策略历史成绩，当前仅轮流采样 learned、value、rl4、rl6 四项新候选；HTML 包含每局具体耗时、Policy 和同目标数量的单局总榜。GitHub 文件为上传时快照，本机看板持续读取 Excel。
 

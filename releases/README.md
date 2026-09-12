@@ -1,5 +1,11 @@
 # 版本下载：v4、v5与稳定运行包
 
+## 本次v4 / v5精简运行版
+
+[v4：仅第三问local_50及必要依赖](https://github.com/limit-coding/cumcm2026-modeling/blob/runtime-v4-v5/downloads/B3-v4-NewAlgorithm-20260913.zip?raw=true)（34文件，54,825字节） · [v5：仅第四问j1_w100及必要依赖](https://github.com/limit-coding/cumcm2026-modeling/blob/runtime-v4-v5/downloads/B4-v5-NewAlgorithm-20260913.zip?raw=true)（37文件，55,208字节）。
+
+按最新要求，新增算法运行文件放在同仓库 [runtime-v4-v5精简分支](https://github.com/limit-coding/cumcm2026-modeling/tree/runtime-v4-v5)，不上传本地研究目录，不包含旧策略菜单。精简前后33场配对、66次运行的动作和费用一致；ZIP解压试跑通过，远端79个文件逐字节复核通过。此为精简交付，不表示新增稳定性能提升。以下保留历史包说明。
+
 ## 最新稳定包 · 2026-09-13
 
 **[下载 Windows / macOS 稳定包](B3-B4-Stable-20260913.zip?raw=true)**（1.33 MB，153个文件，含清单） · [SHA-256](B3-B4-Stable-20260913.sha256) · [Windows解压验证](B3-B4-Stable-20260913.validation.json) · [当前采纳依据](STABLE_REVIEW_20260913.md)。
