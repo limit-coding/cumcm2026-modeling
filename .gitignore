@@ -43,3 +43,22 @@ fontcache/
 # Local optimization runtime and ad-hoc replay logs
 /output/持续优化/runtime/
 /output/融合优化实验/results/offline_*/
+/fusion_runs/
+
+# Reproducible simulator checkpoints and document-rendering intermediates
+/output/B题第三问/simulator_v2/runs/**/checkpoints/
+/output/B题*/qa/**/*.png
+/output/B题*/qa/**/*.pdf
+/output/B题*/qa/**/*.ttf
+
+# Deduplicated into 资料/; retain the original local copies
+/新资料/
+/论文模板/
+
+# Local runs and extracted copies of portable packages
+/fusion_compact_runs/
+/第三问Policy体验/B3-Policy-Experience/
+
+# These two archives contain unique benchmark evidence, not duplicated packages
+!/第三问Policy体验/Benchmark1000/Benchmark1000_完整证据.zip
+!/第三问Policy体验/Benchmark按数量/Benchmark_10到16个_每组200局.zip
