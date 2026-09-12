@@ -1,0 +1,449 @@
+%! Mode:: "TeX:UTF-8"
+%! TEX program = xelatex
+\PassOptionsToPackage{quiet}{xeCJK}
+\documentclass[withoutpreface,bwprint]{cumcmthesis}
+
+\usepackage{etoolbox}
+\usepackage{ctex}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{url}
+\usepackage{enumitem}
+\usepackage{makecell}
+\usepackage{adjustbox}
+\usepackage{threeparttable}
+\usepackage{placeins}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+
+\BeforeBeginEnvironment{tabular}{\zihao{-5}}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\renewcommand{\textbf}[1]{{\song\bfseries #1}}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\D}{\mathcal{D}}
+\newcommand{\TODO}[1]{\textcolor{gray!70}{\scriptsize\textbf{待填：#1}}}
+
+\title{无线电干扰源的快速定位与清除：从误差区域到连续覆盖}
+
+\begin{document}
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\maketitle
+
+\begin{abstract}
+本文解决的是一个“边找、边定位、边清除”的在线任务。难点主要有五个：测向存在 $\pm1^\circ$ 误差，接收半径未知，不同频道需要切换，机器狗移动有时间成本，而且问题四中的定向源还可能因为朝向原因暂时收不到信号。
+
+我们的处理思路很直接：\textbf{始终保留所有还可能是真实位置的点}。每得到一次新反馈，就把不可能的位置删掉；当剩余区域已经能被半径 $20$ m 的圆完全覆盖时，就可以保证一次清除。这样，“一定能找到、一定能清除”和“怎样更快”被分成两层：先保证正确，再优化路线和选点。
+
+问题一中，我们把每次示向度转成一个 $\pm1^\circ$ 扇形区域，多次观测的交集就是目标可能所在的区域。区域直径可由旋转卡壳求得，但我们证明：\textbf{直径不超过 $40$ m 并不代表直径为 $40$ m 的圆一定覆盖整个区域}。真正可靠的判据是最小覆盖圆半径不超过 $20$ m。我们构造了一个直径恰为 $40$ m 的等边三角形反例，其最小覆盖圆直径为 $46.1880$ m。
+
+问题二中，我们不要求第二次一定还能收到信号，而是把“有方向”“近距离”“无信号”三种结果都当作有效信息。以最坏情况下的定位区域直径最小为目标，得到近全局最优第二测点：沿首次示向线前进 $969.348$ m，再向任一侧偏移 $497.736$ m。此时最坏定位直径上界为 $98.0729$ m，比强制保证再次接收的方案下降 $11.62\%$。
+
+问题三中，为保证全向源不漏检，我们用原点加六个径向点共七个检测点连续覆盖整个半径 $1800$ m 的目标区域。发现目标后，用最小覆盖圆控制是否清除，并结合顺路补测、开放路径、2-opt 和滚动重规划减少移动时间。在 $400$ 个独立合成场景中，共 $5040$ 个目标全部清除，平均耗时为 $254.72$ s/个，比“先搜索后清除”降低 $33.98\%$。
+
+问题四中，普通圆盘覆盖已经不够，因为定向源可能把所有测点都放在“背面”。我们证明：对目标 $g$，只看距离它不超过 $1000$ m 的测点，只要 $g$ 位于这些测点的凸包中，就能保证无论源朝向哪里，总有至少一个测点收到信号。按这个条件设计出 $21$ 点双环覆盖，并用成对无信号探测和有限光学网格完成定位与清除。服务器独立复测中，$400$ 个混合场景的 $5040$ 个目标全部清除，平均耗时 $482.57$ s/个，比同覆盖基线降低 $23.85\%$。
+
+\vspace{0.4cm}
+\keywords{无线电干扰源；有界误差；最小覆盖圆；主动探测；连续覆盖}
+\end{abstract}
+
+\vspace{-1.4cm}
+
+\section{问题重述}
+
+\subsection{研究背景}
+题目要求机器狗在半径 $1800$ m 的区域内自动搜索并清除无线电干扰源。机器狗可以移动、切换频道、测向、进行近距离光学定位并最终激光清除。和普通定位问题相比，本题不仅要“算出目标在哪”，还必须考虑搜索路线、频道切换和在线反馈，因此本质上是一个带几何约束的在线规划问题。
+
+系统共有 $20$ 个频道，每个频道至多对应一个固定干扰源。机器狗速度为 $5$ m/s；测向误差不超过 $1^\circ$；干扰源接收半径未知，但一定在 $[1000,1500]$ m 内。检测、切换频道、光学定位和清除都会消耗虚拟时间\cite{problem2026}。
+
+\subsection{四个问题到底在问什么}
+\begin{enumerate}[label=（\arabic*）]
+  \item 给出多次测向结果，求目标可能区域有多大，并判断一次清除能不能保证成功。
+  \item 已经测过一次后，第二次应该走到哪里测，才能让最坏情况下的位置不确定性尽量小。
+  \item 面对多个全向源，设计一套不会漏目标、能自动停止、同时尽量省时间的完整策略。
+  \item 再加入定向源，解决“明明离得近却因为方向不对收不到”的问题，并重新设计搜索与清除策略。
+\end{enumerate}
+
+\subsection{整体思路}
+四问其实共用一个核心对象：\textbf{目标的可能位置集合 $P$}。每次测向都会把 $P$ 切掉一部分；收到 near、no\_signal 等反馈时，也继续删掉与反馈矛盾的位置。只要 $P$ 足够小，就可以清除。
+
+因此全文按下面的顺序展开：问题一先解决“如何表示和计算 $P$”；问题二解决“下一步去哪测”；问题三把单目标定位嵌入多目标搜索；问题四则修改接收条件，处理定向源。
+
+\section{模型假设}
+\begin{enumerate}[label=\arabic*.]
+  \item 单局测试内，干扰源的位置、频道、接收半径、类型和朝向保持不变，不同源之间互不干扰。
+  \item 测向误差只使用题目给出的确定性误差界，不额外假设高斯分布。问题一、二取 $\varepsilon=1^\circ$；程序实现考虑量化误差后取 $\varepsilon_c=1.0051^\circ$。
+  \item 机器狗按两指令点的直线距离计移动时间，检测时停止移动。
+  \item 程序只使用公开接口反馈，不读取真实目标位置、类型、朝向或总数。
+  \item 数值几何始终留安全余量：定位区域宁可略大，保证接收区域宁可略小，避免数值误差造成“假保证”。
+\end{enumerate}
+
+\section{符号说明}
+\begin{table}[H]
+\centering
+\caption{主要符号}
+\begin{tabularx}{\textwidth}{CLC}
+\toprule
+符号 & 含义 & 单位\\
+\midrule
+$S_i,\theta_i$ & 第 $i$ 个检测点及示向度 & m，度\\
+$g$ & 干扰源位置 & m\\
+$\varepsilon$ & 示向误差上界 & 度\\
+$P$ & 当前仍可能是真实位置的集合 & m\\
+$D(P)$ & $P$ 中两点最大距离，即区域直径 & m\\
+$c(P),r(P)$ & $P$ 的最小覆盖圆圆心与半径 & m\\
+$R$ & 干扰源真实接收半径 & m\\
+$T$ & 完整虚拟时间 & s\\
+$\D$ & 半径 $1800$ m 的目标区域 & m\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{问题一：测向结果怎样变成定位区域}
+
+\subsection{每次测向都对应一个扇形}
+令 $e(\theta)=(\cos\theta,\sin\theta)$。在检测点 $S_i$ 测得示向度 $\theta_i$ 时，真实方向最多偏离 $\pm\varepsilon$。因此目标一定落在这两条边界射线夹出的扇形中：
+\begin{equation}
+\begin{cases}
+\operatorname{cross}\!\left(e(\theta_i-\varepsilon),g-S_i\right)\ge0,\\
+\operatorname{cross}\!\left(e(\theta_i+\varepsilon),g-S_i\right)\le0.
+\end{cases}
+\label{eq:wedge}
+\end{equation}
+这个扇形本质上就是两个半平面的交。把所有观测对应的半平面全部相交，就得到目标可能区域
+\[
+P=\bigcap_{i=1}^{n}W(S_i,\theta_i,\varepsilon).
+\]
+因为半平面的交仍是凸集，所以 $P$ 是凸多边形或其退化情况。
+
+程序中先把约束写成 $a_j^\top x\le b_j$，按方向排序，再用双端队列做半平面交。正常情况下时间复杂度为 $O(n\log n)$。空集、无界、线段和单点单独判断，不用“大矩形截断”伪造有限结果。
+
+\subsection{区域直径怎么求}
+对凸多边形来说，最远的两个点一定可以在顶点中找到，因此
+\begin{equation}
+D(P)=\max_{x,y\in P}\norm{x-y}
+=\max_{1\le i,j\le h}\norm{v_i-v_j}.
+\end{equation}
+顶点已经按逆时针排好后，用旋转卡壳即可在 $O(h)$ 时间内找到最远点对\cite{toussaint1983}。
+
+\subsection{为什么“直径不超过 40 m”还不够}
+题目容易让人产生一个直觉：如果区域直径不超过 $40$ m，那么拿这条直径作圆的直径，似乎就能覆盖整个区域。这个直觉不成立。
+
+设最远点为 $a,b$，距离为 $D$。若半径为 $D/2$ 的圆同时包含 $a,b$，圆心只能是它们中点 $m=(a+b)/2$。因此真正要检查的是
+\begin{equation}
+\max_{v\in V(P)}\norm{v-m}\le \frac{D}{2}.
+\end{equation}
+若不满足，就必须直接求 $P$ 的最小覆盖圆。二维最小覆盖圆由两个或三个边界点决定，期望复杂度为 $O(h)$\cite{welzl1991}。
+
+对任意平面点集都有
+\begin{equation}
+\frac{D}{2}\le r(P)\le\frac{D}{\sqrt3}.
+\end{equation}
+所以一次清除真正可靠的充要判据是
+\[
+r(P)\le20\ \text{m}.
+\]
+
+我们构造了一个非常直接的反例：三次合法测向后，交会区域恰好是边长 $40$ m 的等边三角形。它的区域直径是 $40$ m，但最小覆盖圆半径为
+\[
+\frac{40}{\sqrt3}=23.0940\ \text{m},
+\]
+也就是最小覆盖圆直径 $46.1880$ m。因此，\textbf{直径为 $40$ m 仍然可能无法保证一次清除。}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{figures/q1_counterexample.png}
+\caption{符合 $\pm1^\circ$ 测向条件的等边三角形反例}
+\end{figure}
+
+\subsection{数值核验}
+固定种子生成 $2000$ 组合法测向数据，其中 $1997$ 组有界。我们用边界枚举、Qhull 半平面求交、顶点对穷举和支撑圆穷举分别复核。最大直径差为 $1.75\times10^{-10}$ m，最小覆盖圆半径最大差为 $1.71\times10^{-13}$ m，说明几何实现与独立算法一致。
+
+\section{问题二：第二个点到底该去哪测}
+
+\subsection{不要只追求两条射线夹角大}
+第一次测向后，我们已经知道目标落在一个窄扇形内。但第二次测量不一定返回新的方向：它也可能提示 near，甚至完全 no\_signal。因此第二测点的设计不能只看“交叉角度”，而要同时考虑三种可能结果。
+
+把第一次测点平移到原点，并把首次示向方向旋转到局部 $x$ 轴。第一次返回 direction 后，目标位置先验为
+\begin{equation}
+P_0=\left\{g\in\R^2:5<\norm g\le1500,
+\left|\operatorname{atan2}(g_y,g_x)\right|\le\varepsilon\right\}.
+\end{equation}
+同时，第一次能收到信号还说明未知接收半径 $R$ 必须满足
+\[
+R\ge \max(1000,\norm g),\qquad R\le1500.
+\]
+关键点是：\textbf{$R$ 是同一个固定值，不能在两次观测之间重新抽一个。}
+
+如果第二个点是 $q$，那么 no\_signal 只有在下面两个条件同时满足时才可能发生：
+\begin{equation}
+\norm{g-q}>1000,\qquad 2q^\top g<\norm q^2.
+\label{eq:nosignal}
+\end{equation}
+
+\subsection{把三种反馈都放进最坏情况}
+第二次检测可能得到三种结果：direction、near、no\_signal。分别记更新后的候选区域为
+\begin{align}
+P_{\rm dir}(q,\beta)&=P_0\cap W(q,\beta,\varepsilon)\cap\{5<\norm{g-q}\le1500\},\\
+P_{\rm near}(q)&=P_0\cap B(q,5),\\
+P_{\rm no}(q)&=P_0\cap\{\norm{g-q}>1000,\ 2q^\top g<\norm q^2\}.
+\end{align}
+对一个给定的 $q$，我们看三种结果中最差的那个，也就是更新后区域直径最大的情况：
+\begin{equation}
+J(q)=\max_{z:P_z\ne\varnothing}D(P_z).
+\end{equation}
+最终就是求
+\begin{equation}
+q^*\in\arg\min_{q\in\R^2}J(q).
+\end{equation}
+换句话说：\textbf{第二测点不是让平均情况最好，而是让最倒霉的反馈也尽量不差。}
+
+\subsection{最优点与可执行点}
+数值搜索先用差分进化和 Nelder--Mead 找候选，再用空间分支定界给出上下界。最终得到
+\begin{equation}
+q^*=(969.3477166,\ \pm497.7357687)\ \text{m},
+\qquad97.922899\le J^*\le98.072899\ \text{m}.
+\end{equation}
+上下界只差 $0.15$ m，因此已经非常接近全局最优。
+
+实际执行时可直接取整数点 $(969,\pm498)$ m。若首次示向单位向量为 $e$，左法向为 $n=(-e_y,e_x)$，则世界坐标中的第二测点写成
+\begin{equation}
+S_2=S_1+969e\pm498n.
+\end{equation}
+
+与“保证第二次一定还能收到信号”的方案相比，本文点位多走约 $85.52$ m，但最坏定位直径从 $110.9702$ m 降到 $98.0729$ m，改善 $11.62\%$。这说明\textbf{允许短暂失联并不一定是坏事，只要把 no\_signal 正确当成信息使用。}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/q2_active_region.png}
+\caption{问题二最优点及附近目标函数}
+\end{figure}
+
+\section{问题三：多个全向源怎么搜才不会漏}
+
+\subsection{时间目标和停止条件}
+完整任务时间为
+\begin{equation}
+T=\frac{L}{5}+5M+H+5K+3F,
+\label{eq:time}
+\end{equation}
+其中 $L$ 为路程，$M$ 为检测次数，$H$ 为频道切换次数，$K$、$F$ 分别为成功和失败清除次数。
+
+每个频道只维护三种状态：未发现、已发现待清除、已清除。这里最重要的是停止条件：\textbf{不能因为一段时间没信号就认为搜完了。}只有两种情况可以结束：已经清除上限 $16$ 个目标；或整个区域已经被保证搜索完，而且所有已发现目标都清除了。
+
+\subsection{七个点就能连续覆盖整个区域}
+全向源最小接收半径是 $1000$ m，所以只要所有可能位置都落在至少一个半径 $1000$ m 的检测圆内，就不会漏目标。
+
+我们先在原点检测，再沿六条相隔 $60^\circ$ 的射线各放一个点：
+\begin{equation}
+S_0=(0,0),\qquad
+S_k=\rho_ke\!\left(\phi+(k-1)\frac{\pi}{3}\right),
+\quad\rho_k\in[1125,1725].
+\end{equation}
+原点负责中心区域，六个外点负责外围。对外围任意点，离最近径向线最多差 $30^\circ$。检查区间端点即可证明它到对应外点的距离始终不超过 $1000$ m。
+
+对称布局下，理论最小半径为
+\begin{equation}
+\rho_{\min}=1800\cos30^\circ-
+\sqrt{1000^2-1800^2\sin^230^\circ}=1122.955832\ \text{m}.
+\end{equation}
+程序取 $1125$ m，留出数值余量。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\textwidth]{figures/q3_coverage.png}
+\caption{问题三的七点连续覆盖}
+\end{figure}
+
+\subsection{发现目标后怎么尽快缩小区域}
+对已发现目标，始终计算当前候选区域 $P$ 的最小覆盖圆 $B(c,r)$。
+
+如果 $r\le19.8$ m，就已经满足清除条件，直接前往合适位置清除。若 $r>19.8$ m，就继续测向。最保守的做法是去覆盖圆中心测，因为中心点对整个候选区域都在接收范围内。每做一次中心测量，覆盖半径最多缩小到
+\begin{equation}
+r_{j+1}\le\frac{r_j}{2\cos\varepsilon_c}\approx0.500077r_j.
+\end{equation}
+首次发现后 $r$ 不超过约 $750.3$ m，所以最多六次中心测量就能进入清除阈值。
+
+中心测量保证正确，但不一定最快。因此前三轮允许尝试“向前推进并侧移 $30$ m 或 $60$ m”的候选点，用一步前瞻比较移动和后续定位成本。如果收缩不明显，或进入第 $4$ 轮，就回到中心点方案，不继续冒险。
+
+全局路线把剩余搜索点和已发现目标的估计中心放在同一条开放路径里，先用最近邻得到初解，再做 2-opt 和径向微调；每执行一个节点后，根据最新观测重新规划。这样不是“一次把整条路线算死”，而是边走边改。
+
+\subsection{算法流程}
+\begin{enumerate}[label=步骤\arabic*：,leftmargin=5.5em]
+  \item 在原点扫描全部 $20$ 个频道。
+  \item 在 $12$ 个整体旋转角中选当前路线最短的七点布局，并固定本局旋转。
+  \item 更新所有频道状态。若已达到可靠停止条件，则结束。
+  \item 把剩余搜索点和目标定位点一起做开放路径规划，只执行当前计划的第一个节点。
+  \item 到搜索点时扫描未知频道；到目标点时继续定位，直到 $r\le19.8$ m 后清除。
+  \item 若出现接口异常、几何矛盾、保证接收却无信号等情况，标记为 incomplete，不把部分结果写成成功。
+  \item 最后统一调用 /exit，并按式\eqref{eq:time}重新核对虚拟时间。
+\end{enumerate}
+
+需要强调：七点连续覆盖、中心点收缩和最小覆盖圆判据负责\textbf{正确性}；整体旋转、一步前瞻、顺路补测和 2-opt 只负责\textbf{省时间}。即使关掉这些启发式优化，搜全与最终清除仍然成立。
+
+\subsection{实验结果}
+在 $400$ 个独立合成场景中，本文策略清除了全部 $5040$ 个目标，失败清除次数为 $0$。
+
+\begin{table}[H]
+\centering
+\caption{问题三独立测试结果}
+\begin{tabularx}{\textwidth}{LCCC}
+\toprule
+指标 & 本文策略 & 先搜索后清除 & 改善\\
+\midrule
+完整案例 & $400/400$ & $400/400$ & ---\\
+清除数/总数 & $5040/5040$ & $5040/5040$ & ---\\
+平均耗时/(s/个) & $254.72$ & $385.85$ & $33.98\%$\\
+P95 耗时/(s/个) & $337.55$ & $485.28$ & $30.44\%$\\
+平均完整任务时间/s & $3143.28$ & $4794.96$ & $34.45\%$\\
+平均移动距离/m & $11900.35$ & $19700.10$ & $39.59\%$\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+一次官方演练中，案例 Z66M-FMR3-UH7N-3ZF9 清除 $13/13$ 个目标，平均 $231.785227$ s/个。该结果只能说明程序在正式接口上跑通，不能代替题目要求的三次正式测试。
+
+\section{问题四：加入定向源后，为什么七点方案不够}
+
+\subsection{定向源改变了什么}
+定向源的接收区域不是完整圆盘，而是“圆盘的一半”。设源朝向单位向量为 $n$，其接收区域为
+\begin{equation}
+\mathcal R(g,R,n)=\{s:\norm{s-g}\le R,\ n^\top(s-g)\ge0\}.
+\end{equation}
+所以 no\_signal 现在有两种原因：要么太远，要么站在源的背面。问题三里“某点没信号就删掉一个 $1000$ m 圆盘”的做法不能再直接使用。
+
+\subsection{怎样保证任意朝向都至少收到一次}
+对目标 $g$，只看所有距离它不超过 $1000$ m 的已扫描点：
+\begin{equation}
+S_g=\{s\in S:\norm{s-g}\le1000\}.
+\end{equation}
+我们证明：无论接收半径和朝向如何，至少有一个测点能收到信号，当且仅当
+\begin{equation}
+g\in\operatorname{conv}(S_g).
+\label{eq:hullcondition}
+\end{equation}
+这句话的直观含义是：\textbf{目标必须被附近测点从各个方向“包住”}。如果所有近邻测点都在目标同一侧，那么总能找到一个朝向，让它们全部落在背面；只有目标处在这些测点的凸包里，才不可能把所有近邻测点同时甩到背面。
+
+\subsection{21 点双环覆盖}
+按上述条件，我们得到一个 $1+8+12$ 的双环布局：
+\begin{equation}
+S=\{(0,0)\}\cup\{995e(2\pi k/8)\}_{k=0}^{7}
+\cup\{1866e(2\pi j/12)\}_{j=0}^{11}.
+\end{equation}
+外环超出目标边界 $66$ m，但题目允许越界检测。
+
+为了不是只在网格上“看起来覆盖”，程序把目标域外包成多边形，把保证接收圆内包成多边形，再枚举三点组合形成覆盖片。共保留 $260$ 个有效覆盖片，并验证目标域减去这些覆盖片后的差集为空。也就是说，这里验证的是连续区域，不是离散采样点。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{figures/q4_coverage.png}
+\caption{问题四 21 点双环覆盖，以及七点方案的定向反例}
+\end{figure}
+
+\subsection{单次无信号没法用，那就成对探测}
+单个 no\_signal 不能判断是“太远”还是“在背面”。但如果先有一个确定收到信号的锚点 $A$，再在候选区域横向两侧各放一个探测点，就能把两个 no\_signal 联合起来使用。
+
+把 $A$ 设为局部原点，首次示向方向设为 $x$ 轴。若候选区域在 $x$ 方向投影为 $[a,b]$，横向宽度不超过 $h_0$，取
+\begin{equation}
+t=a+0.4(b-a),\qquad q_\pm=(t,\pm(h_0+0.1)).
+\end{equation}
+只有两点都保证在接收距离内时才执行。如果 $q_+$ 和 $q_-$ 同时 no\_signal，就能安全推出目标不在 $x\ge t$ 的部分，因此可更新为
+\begin{equation}
+P\leftarrow P\cap\{x\le t\}.
+\end{equation}
+直观上看，两个点分别卡在候选区域的上下两侧。如果真实目标真的在截线右边，那么它不可能把这两个点同时放在背面；而距离条件又排除了“两个都太远”。所以双 no\_signal 才能形成可靠裁剪。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.76\textwidth]{figures/q4_paired_probes.png}
+\caption{正信号锚点下的成对无信号分割}
+\end{figure}
+
+\subsection{最终怎么保证一定清掉}
+如果 $r(P)\le19.8$ m，仍然直接按最小覆盖圆清除。若 $19.8<r(P)\le50$ m，可以在圆心试探一次，失败就继续定位。
+
+如果一个目标连续 $12$ 轮局部测向仍没有清除，就不再依赖测向继续“猜”，而是启动光学网格保底。把最后一个正信号扇区的外包矩形划成边长不超过 $27$ m 的网格，在与 $P$ 相交的格心逐个探查。单格最远点到格心的距离为
+\[
+\frac{27\sqrt2}{2}\approx19.092\ \text{m}<20\ \text{m},
+\]
+因此一定能覆盖。根据扇区最大尺寸，每个目标最多需要
+\begin{equation}
+N_{\rm optical}\le
+\left\lceil\frac{1501}{27}\right\rceil
+\left\lceil\frac{53}{27}\right\rceil=112
+\end{equation}
+个光学候选点。这个 $112$ 是理论上界，不是仿真中碰巧观察到的最大值。
+
+\subsection{实验结果}
+服务器独立复测结果如下。
+\begin{table}[H]
+\centering
+\caption{问题四服务器独立复测结果}
+\begin{tabularx}{\textwidth}{LCCC}
+\toprule
+组别 & 场景数 & 清除数/总数 & 平均耗时/(s/个)\\
+\midrule
+本文策略（原独立集） & 400 & $5040/5040$ & $482.57$\\
+同二十一点覆盖基线 & 400 & $5040/5040$ & $633.74$\\
+二十七点三角网基线 & 400 & $5040/5040$ & $805.81$\\
+本文策略（新种子集） & 400 & $5180/5180$ & $462.48$\\
+边界压力场景 & 50 & $650/650$ & $556.50$\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+原独立集上，本文策略比同样使用 21 点覆盖但没有在线优化的基线快 $23.85\%$，比 27 点三角网基线快 $40.11\%$。全部 $1650$ 次服务器仿真都完成了全部清除。
+
+一次官方演练清除 $11/11$ 个目标，平均 $527.687448$ s/个，案例编码 7QNJ-AR2F-B5ED-RXFM。演练过程中有一次试探性光学探查失败，失败成本已正常计时。
+
+\section{统一检验与敏感性分析}
+
+\subsection{几何正确性怎么检查}
+问题一用两套独立半平面交算法以及支撑圆穷举互相核对。问题三和问题四都采用“目标区域外包、保证接收圆内包”的保守方向：只有在这种更严格的几何近似下仍能覆盖，才认为连续覆盖成立。
+
+在线控制过程中，真实目标位置只用于离线审计，检查每次更新后是否仍满足 $g\in P$；控制器本身不读取真值。若出现 $P$ 异常为空、保证接收却 no\_signal、或保证清除失败，程序直接记录异常并退出正常完成分支。
+
+\subsection{误差有多敏感}
+问题一的标准双站算例中，把角误差从 $1^\circ$ 增至 $1.005^\circ$，区域直径只增加约 $0.50\%$。问题二中，随着角误差从 $0.5^\circ$ 增到 $2^\circ$，最坏定位直径大致近似线性增加。问题三和问题四在多种固定偏差、随机偏差和空间平滑误差场中都保持全部清除，平均耗时波动较小。
+
+\subsection{统计口径}
+“案例平均耗时均值”是先对每一局算 $T/N$，再对所有局取平均；“汇总平均耗时”则是所有任务总时间除以所有清除目标数。两者权重不同，不能混用。正式测试表格只填模拟器实际给出的案例编码、清除数、平均时间和现实程序运行时间，不用合成结果替代正式结果。
+
+\section{模型评价与改进}
+
+\subsection{优点}
+\begin{enumerate}[label=\arabic*.]
+  \item \textbf{先保证正确，再谈快。} 连续覆盖、中心收缩、最小覆盖圆和光学网格负责“不会漏、最终能清”；前瞻、2-opt 和滚动规划只负责省时间。
+  \item \textbf{不依赖人为概率分布。} 测向误差直接按题面给出的确定性边界处理，不需要假设高斯噪声。
+  \item \textbf{四问共享同一套几何对象。} 问题一得到的候选区域和最小覆盖圆，直接成为后三问的状态表示和清除判据。
+  \item \textbf{容易审计。} 几何验证、仿真结果、接口日志和计时都可以独立复查，而不是只展示一条最好看的轨迹。
+\end{enumerate}
+
+\subsection{局限}
+问题二的近全局最优结果针对完整首次扇形；若目标域边界或障碍截断扇形，需要重新优化。问题三为了稳妥，对未知接收半径带来的部分 no\_signal 信息没有完全利用。问题四中，除成对探测外，大多数普通 no\_signal 仍被保守忽略。21 点布局已经有连续覆盖证明，但没有证明测点数是全局最少。
+
+此外，2-opt、一步前瞻和多起点搜索都属于启发式方法，因此我们只声称“保证完成 + 实验上更快”，不声称整个在线策略全局最优。
+
+\subsection{进一步改进}
+后续可以更完整地保留位置 $g$、接收半径 $R$ 和朝向 $n$ 的联合状态，让普通 no\_signal 也能提供更多信息；也可以把测点位置和访问顺序放进同一个优化模型联合求解，从而继续减少移动距离。
+
+\section*{AI工具使用声明}
+\addcontentsline{toc}{section}{AI工具使用声明}
+本参赛队在建模过程中使用了 AI 工具，主要用于题意核对、建模思路讨论、数学推导辅助、程序代码编写与调试、合成实验组织、结果一致性核验、图表与 LaTeX 排版及语言润色。论文中的模型选择、参数、运行结果和最终结论均需由参赛队员结合题面、程序、日志与正式测试进行人工复核，并按组委会要求如实披露。
+
+\clearpage
+\begin{thebibliography}{99}
+\bibitem{problem2026} 2026年高教社杯全国大学生数学建模竞赛组委会. B题：无线电干扰源的快速自动定位与清除[Z]. 2026.
+\bibitem{toussaint1983} Toussaint G T. Solving Geometric Problems with the Rotating Calipers[C]//Proceedings of IEEE MELECON. Athens, 1983.
+\bibitem{welzl1991} Welzl E. Smallest Enclosing Disks (Balls and Ellipsoids)[C]//New Results and New Trends in Computer Science. LNCS 555, 1991: 359--370.
+\bibitem{tokekar2013} Tokekar P, Isler V. Sensor Placement and Selection for Bearing Sensors with Bounded Uncertainty[C]//2013 IEEE International Conference on Robotics and Automation. Karlsruhe: IEEE, 2013: 2515--2520.
+\bibitem{boyd2004} Boyd S, Vandenberghe L. Convex Optimization[M]. Cambridge: Cambridge University Press, 2004.
+\bibitem{lavalle2006} LaValle S M. Planning Algorithms[M]. Cambridge: Cambridge University Press, 2006.
+\end{thebibliography}
+
+\appendix
+\section{正式测试待填写项}
+截至本文当前版本，问题三和问题四要求的三次正式测试仍需根据真实原始日志填写。演练和合成测试仅用于验证程序与策略，不替代正式测试结果。
+
+\end{document}
