@@ -1,5 +1,15 @@
 # 版本下载：v4、v5与稳定运行包
 
+## 最新稳定包 · 2026-09-13
+
+**[下载 Windows / macOS 稳定包](B3-B4-Stable-20260913.zip?raw=true)**（1.33 MB，153个文件，含清单） · [SHA-256](B3-B4-Stable-20260913.sha256) · [Windows解压验证](B3-B4-Stable-20260913.validation.json) · [当前采纳依据](STABLE_REVIEW_20260913.md)。
+
+本次按“先将现在最优版本打包上传至github”要求，重新发布本研究分支已通过完整条件的Q3 `bounded` / Q4 `exact`。算法与上次稳定包一致，补入最新核验说明；后续跨频道复核及增量扫描未达本分支门槛，不升级默认。不声称全局最优或对其他分支学习版／RL的统一排名。
+
+完整解压，Windows先运行 `Install-Windows.cmd`，再运行 `Run-Q3-Windows.cmd` 或 `Run-Q4-Windows.cmd`。macOS先执行 `bash Install-macOS.command`，再执行对应的 `Run-Q3-macOS.command` 或 `Run-Q4-macOS.command`。需Python（推荐3.12），首次安装依赖需要联网；本包不含旧电脑的 `.venv`。
+
+Windows全部文件哈希、采纳条件、两问同种子对照、两问默认试跑和候选选项拒绝共6项检查通过，所有试跑均13/13全清。macOS未实机验证。以下保留其他验证包和历史下载；其中“独立复核尚未运行”等文字描述原发布时的状态，当前结论见上方采纳依据。
+
 ## Windows 新策略验证包 · 2026-09-13
 
 [下载完整 ZIP](Windows-Policy-Validation-20260913.zip?raw=true) · [SHA-256](Windows-Policy-Validation-20260913.zip.sha256) · [操作说明](../windows_policy_validation/README.md) · [交付验证](../windows_policy_validation/VALIDATION.md)。
@@ -13,9 +23,9 @@
 |---|---|---|
 |v4|[下载 ZIP](B3-B4-Verified-20260912-v4.zip?raw=true)|13.75 MB，含四轮研究资料|
 |v5|[下载 ZIP](B3-B4-Verified-20260912-v5.zip?raw=true)|32.16 MB，补充研究资料与跨频道候选入口|
-|稳定包|[下载 ZIP](B3-B4-Stable-20260912.zip?raw=true)|1.33 MB，已采纳默认bounded/exact|
+|最新稳定包|[下载 ZIP](B3-B4-Stable-20260913.zip?raw=true)|1.33 MB，已采纳默认bounded/exact，含当前核验说明|
 
-## 当前日常推荐：稳定运行包
+## 历史稳定运行包 · 2026-09-12
 
 **下载：[Windows / macOS 稳定版 ZIP](B3-B4-Stable-20260912.zip?raw=true)**（1.33 MB，152个文件，含清单）。
 
