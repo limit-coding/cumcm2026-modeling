@@ -1,6 +1,27 @@
-# 已验证优化版独立运行包 v3（2026-09-12）
+# 已验证优化版独立运行包 v4（2026-09-12）
 
-**最新下载：[Windows / macOS 通用 v3 ZIP](B3-B4-Verified-20260912-v3.zip?raw=true)**（约10.55 MB，1356个文件，含清单）。
+**最新下载：[Windows / macOS 通用 v4 ZIP](B3-B4-Verified-20260912-v4.zip?raw=true)**（约13.75 MB，1731个文件，含清单）。
+[SHA-256](B3-B4-Verified-20260912-v4.sha256) · [解压试跑记录](B3-B4-Verified-20260912-v4.validation.json)
+
+本次按要求另外打包，保留v3及所有旧版。日常默认继续为第三问 `bounded`、第四问 `exact`。
+在v3基础上补入已完成的测向残差预测实验：候选代码、2699次策略运行的证据、
+原始数据、分源数图表、方法说明、来源甄别和可观测性反例。
+该实验独立700场确认平均仅快0.013048%，95%区间跨零且程序耗时未达门槛，
+因此只作为研究资料保留，不替换推荐策略。尚未完成验证的朝向分区实验不在本包内。
+
+完整解压后，Windows先运行 `Install-Windows.cmd`，再运行 `Run-Q3-Windows.cmd` 或 `Run-Q4-Windows.cmd`。
+macOS执行 `bash Install-macOS.command`，再执行对应的 `Run-Q3-macOS.command` 或 `Run-Q4-macOS.command`。
+需安装Python（推荐3.12），首次安装依赖需要联网；macOS尚未实机验证。
+
+研究候选回放：`python run_history_model.py --strategy local_50 --seed 42 --count 13`；
+替换为虚拟环境解释器，使用 `--strategy recommended` 则仍为bounded。
+源码基于提交 `94b3edfa`。包内提供四轮新增研究及原推荐策略的验证依据；具体交付检查见上面的解压试跑记录。
+Windows解压验证已通过：全部文件与四轮研究源码哈希匹配，10项命令检查全部成功，
+两问旧版/推荐版及新增研究候选均完成13/13清除；计算复用原版/组合版动作哈希和模拟费用一致。
+
+## v3历史发布记录
+
+**历史下载：[Windows / macOS 通用 v3 ZIP](B3-B4-Verified-20260912-v3.zip?raw=true)**（约10.55 MB，1356个文件，含清单）。
 [SHA-256](B3-B4-Verified-20260912-v3.sha256) · [解压试跑记录](B3-B4-Verified-20260912-v3.validation.json)
 
 本次新增已验证的“续策计算复用”代码、原始数据、方案比较、图表与审计记录。

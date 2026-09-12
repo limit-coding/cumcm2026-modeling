@@ -70,7 +70,8 @@ def main():
     if (root/'run_history_model.py').exists():
         replays = [json.JSONDecoder().raw_decode(c['stdout'])[0] for c in checks
                    if c['args'][0] == 'run_history_model.py' and '--strategy' in c['args']]
-        assert [r['variant'] for r in replays] == ['bounded', 'local_50']
+        # The history experiment calls its unchanged bounded control 'baseline'.
+        assert [r['variant'] for r in replays] == ['baseline', 'local_50']
         assert all(r['valid'] and r['cleared_count'] == 13 for r in replays)
     report = dict(package=package.name, sha256=hashlib.sha256(package.read_bytes()).hexdigest(),
                   source_commit=manifest['source_commit'], files=len(manifest['files']),
