@@ -1,0 +1,22 @@
+\section{复现材料与程序说明}
+本项目的 \texttt{data/} 保存论文采用的数值记录，\texttt{scripts/} 提供主表与图形重建程序，\texttt{source/} 保存模型求解、策略、模拟器及验证程序。源程序按原有相对目录保留，以免破坏模块导入及策略版本校验。完整文件与 SHA--256 摘要见 \texttt{data/source\_files.json}。
+
+\subsection{复现顺序与运行环境}
+使用 Python 3.12，安装 NumPy、SciPy、Shapely、Matplotlib 后，可在项目根目录运行 \texttt{python scripts/rebuild\_tables\_figures.py} 重建主表和两张新增图，并核验保存记录之间的一致性。完整算法复现及单案例检查命令见项目 \texttt{README.md}。第二问的高精度全域定界需要额外计算时间；第三、四问的大规模实验不得混用开发与留出种子。本地程序计时只代表相应软硬件环境。
+
+\subsection{文件与结果对应}
+\begin{table}[htbp]\centering
+\caption{主要复现材料的功能映射}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{37mm}L}\toprule
+材料 & 功能\\\midrule
+第一问几何程序 & 半平面交、直径、最小覆盖圆与合法反例\\
+第二问主动求解程序 & 三分支后验、候选测点、连续读数扫描与定界\\
+第三问迁移策略 & Bounded 的动态检测、共享检测及有界插入\\
+第四问优化策略 & Combo+ 的 $0.35$ 成对探测及几何回退\\
+模拟器与验证程序 & 场景生成、动作计费、真值包含与完成核验\\
+重汇总脚本与数据 & 逐案例统计、配对区间、论文图表生成\\\bottomrule
+\end{tabularx}\end{table}
+
+\section{完整源程序}
+以下按文件列出本项目所附完整源程序。正文只保留模型公式与执行逻辑，代码长度不计入正文页数。配置与数据文件另见项目文件清单。
+\input{sections/11_source_listings}

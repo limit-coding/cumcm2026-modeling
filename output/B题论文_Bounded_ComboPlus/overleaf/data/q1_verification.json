@@ -1,0 +1,27 @@
+{
+  "seed": 20260910,
+  "random_bearing_cases": 2000,
+  "bounded_cases": 1997,
+  "states": {
+    "polygon": 1997,
+    "unbounded": 3
+  },
+  "algorithms": {
+    "sorted_deque": 1997
+  },
+  "random_convex_polygon_cases": 1000,
+  "max_diameter_error_m": 1.7462298274040222e-10,
+  "max_vertex_hausdorff_error_m": 1.7462390792380518e-10,
+  "max_mec_radius_error_m": 1.7053025658242404e-13,
+  "max_constraint_violation_m": 4.547473508864641e-13,
+  "checks": [
+    "enumeration oracle",
+    "Qhull oracle",
+    "all-pairs diameter",
+    "all support circles",
+    "new observation monotonicity",
+    "duplicate constraints",
+    "coordinate scaling and translation",
+    "parallel antipodal ties"
+  ]
+}
