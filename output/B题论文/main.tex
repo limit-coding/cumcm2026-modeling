@@ -653,7 +653,10 @@ N_{\rm optical}\le
 \end{table}
 
 \paragraph{复现环境与顺序}
-主实验采用 Python 3.10，依赖 NumPy、SciPy、Shapely 与 Matplotlib；各问的版本约束分别保存在对应 \path{requirements.txt}，服务器复测的精确环境与代码哈希保存在 \path{output/B题第四问/results/provenance.json}。LaTeX 源码使用 XeLaTeX 编译。统一入口 \path{output/B题论文/reproduce_core.ps1} 可从任意当前目录解析仓库根目录：\texttt{-Mode check} 只核对文件，\texttt{-Mode geometry} 复算连续几何证书，\texttt{-Mode full} 执行下列本地合成验证并在任一子程序非零退出时停止。该入口不调用正式测试服务，也不生成或改写正式测试表。服务器复测依照相应目录内的复测说明执行。关键命令如下。
+主实验采用 Python 3.10，依赖 NumPy、SciPy、Shapely 与 Matplotlib；各问的版本约束分别保存在对应 \path{requirements.txt}，服务器复测的精确环境与代码哈希保存在 \path{output/B题第四问/results/provenance.json}。LaTeX 源码使用 XeLaTeX 编译。统一入口 \path{output/B题论文/reproduce_core.ps1} 可从任意当前目录解析仓库根目录：\texttt{-Mode check} 只核对文件，\texttt{-Mode geometry} 复算连续几何证书，\texttt{-Mode full} 执行下列本地合成验证并在任一子程序非零退出时停止。该入口不调用正式测试服务，也不生成或改写正式测试表。服务器复测依照相应目录内的复测说明执行。
+
+\clearpage
+\noindent\textbf{关键复现命令}
 \begin{verbatim}
 python output/B题第一问/code/experiments.py
 python output/B题第二问/code/active_reproduce.py
