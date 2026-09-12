@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+from contextlib import closing
 from datetime import datetime, timedelta, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import io
@@ -9,6 +10,7 @@ import json
 import math
 from pathlib import Path
 import re
+import sqlite3
 import threading
 import urllib.request
 import webbrowser
@@ -112,8 +114,51 @@ def parse_workbook(content):
                    datetime.fromisoformat(recent[0]["started"])).total_seconds()
         if seconds > 0:
             hourly = len(recent) * 3600 / seconds
+    short_recent = recent[-12:]
+    short_hourly = None
+    if len(short_recent) >= 8:
+        seconds = (datetime.fromisoformat(short_recent[-1]['finished']) -
+                   datetime.fromisoformat(short_recent[0]['started'])).total_seconds()
+        if seconds > 0:
+            short_hourly = len(short_recent) * 3600 / seconds
     return dict(overview=overview, runs=runs, workbook_note=summary.get("A3"),
-                hourly=hourly, rate_sample=len(recent))
+                hourly=hourly, rate_sample=len(recent),
+                short_hourly=short_hourly, short_rate_sample=len(short_recent))
+
+
+def add_program_times(runs, source):
+    """Join the exact recorded run to its policy timer; never substitute UI wall time."""
+    for run in runs:
+        run['program_seconds'] = None
+    source = Path(source).resolve()
+    try:
+        with closing(sqlite3.connect((source / 'observations.sqlite3').as_uri() + '?mode=ro', uri=True)) as db:
+            records = {}
+            for (payload,) in db.execute('SELECT data FROM runs'):
+                try:
+                    row = json.loads(payload)
+                    records[(row['index'], row['question'], row['label'], row['version'])] = row
+                except (ValueError, KeyError, TypeError):
+                    continue
+    except sqlite3.Error:
+        return
+    for run in runs:
+        row = records.get((run['index'], run['question'], run['name'], run['version']))
+        if not row or not row.get('directory'):
+            continue
+        try:
+            value = row.get('program_time_s')
+            if type(value) in (int, float) and math.isfinite(value) and value >= 0:
+                run['program_seconds'] = value
+                continue
+            path = (source / row['directory'] / 'summary.json').resolve()
+            if not path.is_relative_to(source):
+                continue
+            value = json.loads(path.read_text(encoding='utf-8-sig')).get('program_time_s')
+            if type(value) in (int, float) and math.isfinite(value) and value >= 0:
+                run['program_seconds'] = value
+        except (OSError, ValueError, TypeError, AttributeError):
+            continue
 
 
 class Snapshot:
@@ -140,6 +185,7 @@ class Snapshot:
                     if (before.st_mtime_ns, before.st_size) != (after.st_mtime_ns, after.st_size):
                         raise ValueError("Excel 正在更新")
                     parsed = parse_workbook(content)
+                    add_program_times(parsed['runs'], self.source)
                     parsed.update(source=path.name, source_updated=datetime.fromtimestamp(
                         before.st_mtime, TZ).isoformat())
                     self.cached, self.key = parsed, key

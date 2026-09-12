@@ -13,10 +13,10 @@ def export(source=DEFAULT_SOURCE, output=HERE / 'comparison.html'):
         raise RuntimeError(current['warning'])
     # Deliberately exclude case IDs, team IDs, evidence paths and error traces.
     run_fields = ('index', 'question', 'name', 'version', 'count', 'omni', 'directional',
-                  'cleared', 'total_seconds', 'mean', 'wall', 'passed', 'status', 'started', 'finished')
+                  'cleared', 'total_seconds', 'mean', 'wall', 'program_seconds', 'passed', 'status', 'started', 'finished')
     overview_fields = ('question', 'name', 'attempts', 'passed', 'failed', 'pass_rate',
                        'mean', 'median', 'p90', 'matched_mean', 'common_counts', 'min_group_runs')
-    data = {key: current[key] for key in ('source', 'source_updated', 'workbook_note', 'hourly', 'rate_sample')}
+    data = {key: current[key] for key in ('source', 'source_updated', 'workbook_note', 'hourly', 'rate_sample', 'short_hourly', 'short_rate_sample')}
     data.update(runs=[{k: r.get(k) for k in run_fields} for r in current['runs']],
                 overview=[{k: r.get(k) for k in overview_fields} for r in current['overview']],
                 status={'state': 'snapshot', 'active_labels': current['status'].get('active_labels'),

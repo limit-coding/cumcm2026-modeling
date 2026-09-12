@@ -5,12 +5,31 @@ import unittest
 from unittest.mock import patch
 import zipfile
 import io
+import sqlite3
 
-from server import DEFAULT_SOURCE, Snapshot, excel_time, parse_workbook, read_sheets
+from server import DEFAULT_SOURCE, Snapshot, add_program_times, excel_time, parse_workbook, read_sheets
 from export_snapshot import export
 
 
 class DashboardTests(unittest.TestCase):
+    def test_program_timer_exact_join_missing_invalid_and_zero(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            source = Path(tmp)
+            runs = []
+            with sqlite3.connect(source/'observations.sqlite3') as db:
+                db.execute('CREATE TABLE runs(data TEXT)')
+                for i, value in enumerate([2.95, None, -1, True, 0, float('nan'), 3.5]):
+                    folder = source/str(i)
+                    folder.mkdir()
+                    (folder/'summary.json').write_text(json.dumps({'program_time_s':value}))
+                    db.execute('INSERT INTO runs VALUES (?)', (json.dumps(dict(index=i, question=3, label='policy', version='v1', directory=str(i))),))
+                    runs.append(dict(index=i, question=3, name='policy', version='v1' if i!=6 else 'wrong', wall=19))
+            db.close()
+            add_program_times(runs, source)
+            self.assertEqual([r['program_seconds'] for r in runs], [2.95,None,None,None,0,None,None])
+            add_program_times(runs, source/'missing')
+            self.assertTrue(all(r['program_seconds'] is None for r in runs))
+
     @classmethod
     def setUpClass(cls):
         paths = [p for p in DEFAULT_SOURCE.glob('*.xlsx') if p.name in (
@@ -30,6 +49,11 @@ class DashboardTests(unittest.TestCase):
                 for r in passed:
                     self.assertAlmostEqual(r['total_seconds']/r['count'], r['mean'], places=8)
         self.assertGreater(data['hourly'], 0)
+        self.assertGreater(data['short_hourly'], 0)
+        recent = [r for r in data['runs'] if r['started'] and r['finished']][-12:]
+        from datetime import datetime
+        elapsed = (datetime.fromisoformat(recent[-1]['finished'])-datetime.fromisoformat(recent[0]['started'])).total_seconds()
+        self.assertAlmostEqual(data['short_hourly'], len(recent)*3600/elapsed)
 
     def test_cache_survives_incomplete_export_and_prefers_newest(self):
         with tempfile.TemporaryDirectory() as tmp:

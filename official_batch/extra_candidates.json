@@ -68,5 +68,31 @@
     "enabled": true,
     "source_kit": "windows_policy_validation",
     "source_release": "85c2c31d"
+  },
+  {
+    "key": "q3_v4_local_50_538f4a19",
+    "question": 3,
+    "label": "v4 残差预测 / local_50 [538f4a19]",
+    "implementation": "local_50",
+    "adapter": "runtime_v4_v5",
+    "source_version": "538f4a1934a89348",
+    "runtime": "versions/538f4a1934a89348/source",
+    "enabled": true,
+    "source_branch": "runtime-v4-v5",
+    "source_release": "3351d4f8f27fafec3d9a013f0838fc3d1b8c9f8d",
+    "package": "v4"
+  },
+  {
+    "key": "q4_v5_j1_w100_be40b174",
+    "question": 4,
+    "label": "v5 跨频道探针 / j1_w100 [be40b174]",
+    "implementation": "j1_w100",
+    "adapter": "runtime_v4_v5",
+    "source_version": "be40b174d5adabb8",
+    "runtime": "versions/be40b174d5adabb8/source",
+    "enabled": true,
+    "source_branch": "runtime-v4-v5",
+    "source_release": "3351d4f8f27fafec3d9a013f0838fc3d1b8c9f8d",
+    "package": "v5"
   }
 ]

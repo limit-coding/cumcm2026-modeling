@@ -12,14 +12,19 @@ import traceback
 def run_release(spec,check=False):
     import importlib
     runtime=Path(spec['runtime'])
-    if spec.get('adapter') == 'windows_validation':
-        from validation_policy import prepare
+    if spec.get('adapter') in ('windows_validation', 'runtime_v4_v5'):
+        if spec['adapter'] == 'runtime_v4_v5':
+            from runtime_v4_v5_policy import prepare
+            analysis_path = runtime/'_official_analysis.py'
+        else:
+            from validation_policy import prepare
+            analysis_path = runtime/'q3_value_runner/output/B题第三问/simulator/jammer_sim/analysis.py'
         create_controller = prepare(spec)
         actual = spec['implementation']
         # The learned runner vendors only the transport. Read metrics with the
         # kit's frozen standalone analyser without replacing its client package.
         module_spec = importlib.util.spec_from_file_location('frozen_event_analysis',
-            runtime/'q3_value_runner/output/B题第三问/simulator/jammer_sim/analysis.py')
+            analysis_path)
         analysis = importlib.util.module_from_spec(module_spec)
         module_spec.loader.exec_module(analysis)
         summarize_events, read_jsonl = analysis.summarize_events, analysis.read_jsonl

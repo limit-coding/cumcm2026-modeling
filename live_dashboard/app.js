@@ -9,6 +9,7 @@ const short = name => name.replace(" guarded_all", "").replace(" compact_near", 
 const time = value => value ? new Date(value).toLocaleTimeString("zh-CN", {hour12:false}) : "—";
 const average = values => values.length ? values.reduce((a,b) => a+b, 0) / values.length : null;
 const percentile = (values, p) => values.length ? [...values].sort((a,b)=>a-b)[Math.max(0,Math.ceil(p*values.length)-1)] : null;
+const programMean = runs => average(runs.filter(r=>r.passed && Number.isFinite(r.program_seconds) && r.program_seconds>=0).map(r=>r.program_seconds));
 function metrics(runs) {
   const good = runs.filter(r=>r.passed && typeof r.mean === "number"), values=good.map(r=>r.mean).sort((a,b)=>a-b), n=values.length;
   return {attempts:runs.length, passed:runs.filter(r=>r.passed).length, failed:runs.filter(r=>!r.passed).length,
@@ -31,8 +32,8 @@ function render(){
   $("failures").textContent=`通过 ${passed} 局 · 未通过 ${total-passed} 局`;
   const q3=data.runs.filter(r=>r.question===3).length,q4=total-q3;
   $("breakdown").textContent=`第三问 ${q3} 局 · 第四问 ${q4} 局`;$("q3count").textContent=q3;$("q4count").textContent=q4;
-  $("speed").textContent=data.hourly?num(data.hourly,0)+" 局/h":"—";
-  $("rateNote").textContent=`按最近 ${data.rate_sample} 局的起止时间计算`;
+  $("speed").textContent=data.short_hourly?num(data.short_hourly,0)+" 局/h":"—";
+  $("rateNote").textContent=`最近 ${data.short_rate_sample??0} 局（含等待） · 近 ${data.rate_sample} 局 ${num(data.hourly,0)} 局/h`;
   $("projection").textContent=data.hourly?"≈ "+num(Math.round(data.hourly*24/10)*10,0)+" 局":"—";
   $("perPolicy").textContent=data.hourly?`按当前 ${activeCount} 项均分约 ${num(data.hourly*24/activeCount,0)} 局/策略（历史速度估计）`:"需要至少 8 局已完成记录";
   const live=data.status||{}, stale=!live.updated || Date.now()-Date.parse(live.updated)>180000;
@@ -56,7 +57,10 @@ function render(){
   const matchedOption=$("metric").querySelector('[value="matched_mean"]');matchedOption.disabled=filtered;
   if(filtered && $("metric").value==="matched_mean")$("metric").value="mean";
   const metric=$("metric").value;
-  const rows=data.overview.filter(x=>x.question===question).map(x=>filtered?{...x,...metrics(selected.filter(r=>r.name===x.name))}:x);
+  const rows=data.overview.filter(x=>x.question===question).map(x=>{
+    const runs=selected.filter(r=>r.name===x.name);
+    return {...x,...(filtered?metrics(runs):{}),program_mean:programMean(runs),program_samples:runs.filter(r=>r.passed && Number.isFinite(r.program_seconds)).length};
+  });
   rows.sort((a,b)=>(b.pass_rate??-1)-(a.pass_rate??-1)||(a[metric]??Infinity)-(b[metric]??Infinity)||a.name.localeCompare(b.name));
   const baseline=rows.find(r=>r.name.includes("Baseline")), valid=rows.filter(r=>r[metric]!=null), max=Math.max(1,...valid.map(r=>r[metric]));
   const label=$("metric").selectedOptions[0].textContent;
@@ -67,12 +71,31 @@ function render(){
   $("ranking").innerHTML=rows.map((r,i)=>{
     const delta=r[metric]!=null && baseline?.[metric]>0?(r[metric]/baseline[metric]-1)*100:null;
     const deltaText=r===baseline?"基准":delta==null?"—":(delta<0?"快 ":"慢 ")+num(Math.abs(delta),1)+"%";
-    return `<tr><td><span class="rank ${i===0&&r[metric]!=null?'first':''}">${r[metric]!=null?i+1:'—'}</span><span class="name">${esc(short(r.name))}</span></td><td><span class="metric">${num(r[metric])}</span><span class="bar"><i style="width:${r[metric]==null?0:r[metric]/max*100}%"></i></span></td><td class="${r.failed?'bad':'good'}">${r.pass_rate==null?'—':num(r.pass_rate*100,1)+'%'}</td><td>${r.attempts}</td><td class="${r.failed?'bad':''}">${r.failed}</td><td>${num(r.p90)}</td><td class="${delta<0?'good':delta>0?'bad':''}">${deltaText}</td></tr>`;
+    return `<tr><td><span class="rank ${i===0&&r[metric]!=null?'first':''}">${r[metric]!=null?i+1:'—'}</span><span class="name">${esc(short(r.name))}</span></td><td><span class="metric">${num(r[metric])}</span><span class="bar"><i style="width:${r[metric]==null?0:r[metric]/max*100}%"></i></span></td><td class="program-time">${num(r.program_mean)}<small>${r.program_samples} 局有计时</small></td><td class="${r.failed?'bad':'good'}">${r.pass_rate==null?'—':num(r.pass_rate*100,1)+'%'}</td><td>${r.attempts}</td><td class="${r.failed?'bad':''}">${r.failed}</td><td>${num(r.p90)}</td><td class="${delta<0?'good':delta>0?'bad':''}">${deltaText}</td></tr>`;
   }).join("");
   const top=rows[0];
   $("reading").textContent=valid.length?`当前指标下 ${short(top.name)} 排在前面。${metric==='matched_mean'?`共同数量组最少 ${minimum} 局，`:`每策略样本为 ${Math.min(...rows.map(r=>r.attempts))}–${Math.max(...rows.map(r=>r.attempts))} 局，`}这是阶段性描述，尚未进行显著性检验。${question===4?'第四问还受定向目标比例影响。':''}`:"当前没有全部策略共同覆盖的数量组，可切换“总体平均耗时”查看原始成绩。";
-  $("recent").innerHTML=selected.slice(-12).reverse().map(r=>`<tr><td>#${r.index}</td><td>${esc(short(r.name))}</td><td>${num(r.count,0)}</td><td>${num(r.directional,0)}</td><td><span class="badge ${r.passed?'':'bad'}">${r.passed?'通过':'未通过'}</span></td><td>${r.passed?num(r.mean):'—'}</td><td>${num(r.wall,1)}</td><td>${time(r.finished)}</td></tr>`).join("")||'<tr><td colspan="8" class="empty">暂无符合条件的记录</td></tr>';
-  singleBoard();rawValues();coverage();draw();
+  $("recent").innerHTML=selected.slice(-12).reverse().map(r=>`<tr><td>#${r.index}</td><td>${esc(short(r.name))}</td><td>${num(r.count,0)}</td><td>${num(r.directional,0)}</td><td><span class="badge ${r.passed?'':'bad'}">${r.passed?'通过':'未通过'}</span></td><td>${r.passed?num(r.mean):'—'}</td><td class="program-time">${num(r.program_seconds)}</td><td>${time(r.finished)}</td></tr>`).join("")||'<tr><td colspan="8" class="empty">暂无符合条件的记录</td></tr>';
+  spreadBoard();singleBoard();rawValues();coverage();draw();
+}
+function spreadGroups(runs){
+  const groups=new Map();
+  for(const r of runs){
+    if(!r.passed || !Number.isFinite(r.mean) || r.mean<0 || !Number.isFinite(r.count) || r.count<=0)continue;
+    const key=JSON.stringify([r.count,r.name]);
+    if(!groups.has(key))groups.set(key,{count:r.count,name:r.name,values:[]});
+    groups.get(key).values.push(r.mean);
+  }
+  return [...groups.values()].sort((a,b)=>a.count-b.count||a.name.localeCompare(b.name)).map(g=>{
+    const n=g.values.length, mean=average(g.values), min=Math.min(...g.values), max=Math.max(...g.values);
+    const variance=n>=2?g.values.reduce((s,v)=>s+(v-mean)**2,0)/(n-1):null;
+    return {count:g.count,name:g.name,n,mean,min,max,variance,sd:variance==null?null:Math.sqrt(variance),range:n>=2?max-min:null};
+  });
+}
+function spreadBoard(){
+  const groups=spreadGroups(selectedRuns());
+  $("spreadNote").textContent=`${question===3?'第三问':'第四问'} · 同一策略、同一目标数量分别统计 · ${groups.length} 组`;
+  $("spreadRows").innerHTML=groups.map(g=>`<tr><td>${g.count} 个</td><td class="spread-name">${esc(short(g.name))}</td><td>${g.n}${g.n<2?'<small class="sample-note">样本不足</small>':''}</td><td>${num(g.mean)}</td><td>${num(g.sd)}</td><td>${num(g.variance)}</td><td>${num(g.min)}</td><td>${num(g.max)}</td><td class="program-time">${num(g.range)}</td></tr>`).join('')||'<tr><td colspan="9" class="empty">暂无符合条件的全清成绩</td></tr>';
 }
 function singleGroups(runs, mode){
   const groups=new Map();
@@ -101,7 +124,7 @@ function singleBoard(){
   $("singleNote").textContent=`${question===3?'第三问':'第四问'} · ${groups.length} 个数量组 · ${groups.reduce((n,g)=>n+g.total,0)} 局有效成绩 · ${mode==='best'?'每个 Policy 取最快一局':'所有 Policy 混合排名，同一 Policy 可多次出现'}`;
   $("singleBoards").innerHTML=groups.map(group=>{
     const entries=limit==='all'?group.entries:group.entries.slice(0,Number(limit));
-    return `<article class="single-group"><div class="single-head"><h3>${num(group.count,0)} 个目标</h3><span>显示 ${entries.length} / ${group.entries.length} 条${mode==='best'?'最佳成绩':''}</span></div><ol class="single-list">${entries.map(({run:r,rank})=>`<li><span class="single-rank ${rank===1?'winner':''}">${rank}</span><strong>${num(r.mean)}</strong><span class="single-policy" title="${esc(r.name)}">${esc(short(r.name))}</span><small title="完成于 ${esc(r.finished?new Date(r.finished).toLocaleString('zh-CN',{hour12:false}):'未记录')} · 定向 ${num(r.directional,0)} 个 · 整局虚拟总秒 ${num(r.total_seconds)}">#${esc(r.index)}</small></li>`).join('')}</ol></article>`;
+    return `<article class="single-group"><div class="single-head"><h3>${num(group.count,0)} 个目标</h3><span>显示 ${entries.length} / ${group.entries.length} 条${mode==='best'?'最佳成绩':''}</span></div><ol class="single-list">${entries.map(({run:r,rank})=>`<li><span class="single-rank ${rank===1?'winner':''}">${rank}</span><span class="single-times"><strong>${num(r.mean)}</strong><small>秒 / 源</small><span>执行 ${num(r.program_seconds)} 秒</span></span><span class="single-policy" title="${esc(r.name)}">${esc(short(r.name))}</span><small title="完成于 ${esc(r.finished?new Date(r.finished).toLocaleString('zh-CN',{hour12:false}):'未记录')} · 定向 ${num(r.directional,0)} 个 · 整局虚拟总秒 ${num(r.total_seconds)}">#${esc(r.index)}</small></li>`).join('')}</ol></article>`;
   }).join('')||'<p class="empty">当前筛选下没有可上榜的全清成绩</p>';
 }
 function rawGroups(runs, names, strategy){
@@ -122,12 +145,13 @@ function rawValues(){
   $("rawStrategy").value=names.includes(old)?old:'all';
   const groups=rawGroups(selectedRuns(),names,$("rawStrategy").value);
   const field=$("rawUnit").value, unit=field==='mean'?'秒 / 个目标':'整局虚拟总秒';
-  $("rawValuesTitle").textContent=`每一局的${unit}（按局号从早到晚）`;
+  $("rawValuesTitle").textContent=`每局成绩（${unit}）与程序执行秒`;
   $("rawNote").textContent=`${question===3?'第三问':'第四问'} · ${groups.length} 个策略数量组 · ${groups.reduce((n,g)=>n+g.runs.length,0)} 局完整记录 · ${frozenSnapshot?'离线成绩快照':'自动同步 Excel'}`;
   $("rawValues").innerHTML=groups.map(group=>`<tr><td><strong>${group.count==null?'数量未知':num(group.count,0)+' 个'}</strong></td><td class="raw-name">${esc(short(group.name))}</td><td>${group.runs.filter(r=>r.passed).length} / ${group.runs.length}</td><td><div class="raw-chips">${group.runs.map(r=>{
     const value=r[field], available=typeof value==='number'&&Number.isFinite(value);
     const detail=`第 ${r.index} 局 · ${r.finished?new Date(r.finished).toLocaleString('zh-CN',{hour12:false}):'未记录完成时间'} · 全向 ${num(r.omni,0)} / 定向 ${num(r.directional,0)} · 整局虚拟总秒 ${num(r.total_seconds)} · 秒/个 ${num(r.mean)}${r.passed?'':' · 未通过：'+(r.error||r.status||'原因未记录')}`;
-    return `<span class="raw-chip ${r.passed?'':'raw-failed'}" title="${esc(detail)}"><small>#${esc(r.index)}</small><b>${available?num(value):'缺失'}</b>${r.passed?'':'<em>未通过</em>'}</span>`;
+    const other=`执行 ${num(r.program_seconds)} 秒`;
+    return `<span class="raw-chip ${r.passed?'':'raw-failed'}" title="${esc(detail)}"><small>#${esc(r.index)}</small><b>${available?num(value):'缺失'} <span class="raw-unit">${field==='mean'?'秒/源':'秒/局'}</span></b><span class="raw-secondary">${other}</span>${r.passed?'':'<em>未通过</em>'}</span>`;
   }).join('')}</div></td></tr>`).join('')||'<tr><td colspan="4" class="empty">当前筛选下暂无记录</td></tr>';
 }
 function coverage(){
