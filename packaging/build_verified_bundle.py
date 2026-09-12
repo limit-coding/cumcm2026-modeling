@@ -1,6 +1,6 @@
 """Build the portable verified Q3/Q4 bundle from committed source bytes."""
 from pathlib import Path
-import hashlib, json, os, shutil, subprocess, zipfile
+import argparse, hashlib, json, os, re, shutil, subprocess, zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 GIT = shutil.which('git') or str(Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/git.exe')
@@ -11,6 +11,15 @@ def git(*args):
     return subprocess.check_output([GIT, *args], cwd=ROOT)
 
 def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--name', default=NAME)
+    ap.add_argument('--include-research', action='store_true')
+    args = ap.parse_args()
+    if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]*', args.name):
+        ap.error('--name must be a simple ASCII file name')
+    name = args.name
+    if (OUT/(name+'.zip')).exists():
+        ap.error('Package already exists; choose a new --name to preserve previous releases')
     ref = git('rev-parse', 'HEAD').decode().strip()
     def read(p): return git('show', f'{ref}:{p}')
     dirs = ['output/01_41机制迁移实验', 'output/第四问结构优化实验']
@@ -27,6 +36,12 @@ def main():
     for p in tracked:
         if any(p.startswith(d+'/') for d in dirs) and Path(p).suffix in {'.md', '.csv', '.png', '.bib'}:
             paths.add(p)
+    if args.include_research:
+        for d in ('output/路线边际价值实验', 'output/局部续策价值实验'):
+            manifest = json.loads(read(d+'/delivery_manifest.json'))
+            paths.update(manifest)
+            paths.add(d+'/delivery_manifest.json')
+            paths.update(json.loads(read(d+'/results/frozen.json')))
     files = {p: read(p) for p in sorted(paths)}
     extras = {
         'requirements.txt': 'numpy>=2.2,<3\nscipy>=1.15,<2\nshapely>=2.1,<3\nmatplotlib>=3.10,<4\n',
@@ -122,19 +137,28 @@ python launch.py --check
     for mode in (3,4):
         extras[f'Run-Q{mode}-Windows.cmd'] = f'@echo off\r\ncd /d "%~dp0"\r\nif not exist ".venv\\Scripts\\python.exe" (\r\n echo Run Install-Windows.cmd first.\r\n pause\r\n exit /b 1\r\n)\r\n".venv\\Scripts\\python.exe" -X utf8 launch.py --mode {mode} %*\r\npause\r\n'
         extras[f'Run-Q{mode}-macOS.command'] = f'#!/bin/bash\ncd "$(dirname "$0")" || exit 1\nif [ ! -x .venv/bin/python ]; then\n echo "Run bash Install-macOS.command first."\n exit 1\nfi\n.venv/bin/python -X utf8 launch.py --mode {mode} "$@"\nstatus=$?\nread -r -p "Press Enter to close..."\nexit "$status"\n'
+    if args.include_research:
+        extras['README.md'] += '''
+## 本次另包更新
+
+本包另附路线边际价值与局部续策价值两轮实验的候选代码、原始统计、图表和重放入口。
+后者独立700场确认名义平均快0.096065%，但未达到预设收益与CPU门槛；仅供研究，
+默认仍为已经验证的 bounded / exact。详见 `output/局部续策价值实验/README.md`。
+旧版运行包仍保留在仓库 releases 目录。此次未新建完整论文、Word或PDF。
+'''
     files.update({p:s.encode('utf-8') for p,s in extras.items()})
     manifest = dict(source_commit=ref, files={p:hashlib.sha256(b).hexdigest() for p,b in sorted(files.items())})
     files['MANIFEST.json'] = json.dumps(manifest,ensure_ascii=False,indent=2).encode('utf-8')
     OUT.mkdir(exist_ok=True)
-    target=OUT/(NAME+'.zip')
+    target=OUT/(name+'.zip')
     with zipfile.ZipFile(target,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
         for p,b in sorted(files.items()):
-            info=zipfile.ZipInfo(NAME+'/'+p, date_time=(2026,9,12,0,0,0))
+            info=zipfile.ZipInfo(name+'/'+p, date_time=(2026,9,12,0,0,0))
             info.compress_type=zipfile.ZIP_DEFLATED
             info.external_attr=(0o100755 if p.endswith('.command') else 0o100644)<<16
             z.writestr(info,b)
     digest=hashlib.sha256(target.read_bytes()).hexdigest()
-    (OUT/(NAME+'.sha256')).write_text(digest+'  '+target.name+'\n',encoding='utf-8')
+    (OUT/(name+'.sha256')).write_text(digest+'  '+target.name+'\n',encoding='utf-8')
     print(json.dumps(dict(path=str(target),files=len(files),bytes=target.stat().st_size,sha256=digest,source_commit=ref)))
 
 if __name__=='__main__': main()
