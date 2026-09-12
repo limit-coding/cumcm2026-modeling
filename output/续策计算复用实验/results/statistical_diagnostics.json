@@ -1,0 +1,55 @@
+{
+  "missing": 0,
+  "excluded": 0,
+  "descriptives": {
+    "original": {
+      "n": 35,
+      "mean": 3.9457658942905254,
+      "sd": 1.4005630062429695,
+      "median": 3.677225499995984,
+      "minimum": 2.1200446499860846,
+      "maximum": 8.152399300015531
+    },
+    "both": {
+      "n": 35,
+      "mean": 2.6510984971445786,
+      "sd": 0.9423722157542871,
+      "median": 2.4359360499947798,
+      "minimum": 1.623090350010898,
+      "maximum": 5.7850023500213865
+    }
+  },
+  "repeats": {
+    "original": {
+      "median_absolute_repeat_gap_s": 0.13650190003681928,
+      "max_absolute_repeat_gap_s": 0.38711150002200156
+    },
+    "both": {
+      "median_absolute_repeat_gap_s": 0.10691669990774244,
+      "max_absolute_repeat_gap_s": 0.3756874000537209
+    }
+  },
+  "helper_sha256": "3fabf359ab0128bbfc498dadb53a4782431cde473c0a6681ea7298a605757018",
+  "normality_diagnostic": {
+    "test": "Shapiro-Wilk",
+    "statistic": 0.9289344614863395,
+    "p_value": 0.02601050906290605,
+    "is_normal": false,
+    "interpretation": "Data do not appear normally distributed (W = 0.929, p = 0.026)",
+    "n": 35,
+    "recommendation": "Consider non-parametric alternative or transformation"
+  },
+  "outlier_diagnostic": {
+    "method": "iqr",
+    "threshold": 1.5,
+    "n_outliers": 0,
+    "pct_outliers": 0.0,
+    "outlier_indices": [],
+    "outlier_values": [],
+    "lower_bound": -0.11788761249772506,
+    "upper_bound": 2.5344616875445354,
+    "interpretation": "Found 0 outliers (0.0% of data)",
+    "recommendation": "Investigate outliers for data entry errors. Consider: (1) removing if errors, (2) winsorizing, (3) keeping if legitimate, (4) using robust methods"
+  },
+  "interpretation": "Diagnostics only. The prespecified stratified paired bootstrap is unchanged. All scenes including outliers remain. Hardware-specific wall-clock results; five independent scenes per count."
+}

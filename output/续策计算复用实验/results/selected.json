@@ -1,0 +1,37 @@
+{
+  "selected": "both",
+  "eligible": [
+    "lazy",
+    "memo",
+    "both"
+  ],
+  "metrics": {
+    "original": {
+      "mean_s": 4.338621828572026,
+      "p95_s": 5.783381685012136,
+      "mean_skips": 0.0,
+      "mean_hits": 0.0
+    },
+    "lazy": {
+      "mean_s": 3.4592434214303336,
+      "p95_s": 4.821605289998115,
+      "mean_skips": 175.28571428571428,
+      "mean_hits": 0.0
+    },
+    "memo": {
+      "mean_s": 3.702248428582347,
+      "p95_s": 4.552530919993297,
+      "mean_skips": 0.0,
+      "mean_hits": 2703.4285714285716
+    },
+    "both": {
+      "mean_s": 2.8096201785707047,
+      "p95_s": 3.816681139988941,
+      "mean_skips": 175.28571428571428,
+      "mean_hits": 2466.6428571428573
+    }
+  },
+  "identity_comparisons": 189,
+  "identity_failures": [],
+  "scope": "research implementation only"
+}

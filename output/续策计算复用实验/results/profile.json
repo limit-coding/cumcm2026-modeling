@@ -1,0 +1,1845 @@
+{
+  "additional_runs": 2,
+  "note": "Instrumented profile; not used for runtime adoption gates",
+  "runs": [
+    {
+      "variant": "original",
+      "summary": {
+        "source": "existing local synthetic engine; not official score",
+        "config": {
+          "policy": "adaptive",
+          "local": "lookahead",
+          "lateral": 30.0,
+          "opportunistic_area": 2400000.0,
+          "improve_route": true,
+          "rho": 1125.0,
+          "rotation": 0.0,
+          "sector_pruning": true,
+          "flexible_stations": true,
+          "auto_rotation": true,
+          "share_measurements": true,
+          "use_negative_information": true
+        },
+        "complete": true,
+        "stop_reason": "continuous_coverage_and_all_found_cleared",
+        "cleared_count": 13,
+        "cleared_channels": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          13,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "virtual_time_s": 3328.505989,
+        "average_time_s": 256.03892223076923,
+        "program_time_s": 8.9818518999964,
+        "move_m": 12877.529953069514,
+        "measure_count": 117,
+        "switch_count": 103,
+        "clear_count": 13,
+        "failed_clears": 0,
+        "remaining_area_m2": 0.0,
+        "actions": 132,
+        "scan_count": 7,
+        "group_mode": "pool",
+        "points_per_group": 3,
+        "rho_m": 1125.907293273231,
+        "group_scans": [
+          0,
+          0
+        ],
+        "group_measures": [
+          0,
+          0
+        ],
+        "group_switches": 0,
+        "phase_move_m": {
+          "scan": 7388.817993432917,
+          "localize": 5488.711959636596,
+          "share": 0.0
+        },
+        "a_discovered_count": 0,
+        "discovery_group": {
+          "4": null,
+          "15": null,
+          "18": null,
+          "19": null,
+          "13": null,
+          "16": null,
+          "17": null,
+          "11": null,
+          "20": null,
+          "9": null,
+          "10": null,
+          "3": null,
+          "5": null
+        },
+        "empty_channels": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          12,
+          14
+        ],
+        "negative_overlay_fallbacks": 0,
+        "visits": [
+          {
+            "index": null,
+            "group": null,
+            "channels": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "point": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "index": null,
+            "group": null,
+            "channels": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              16,
+              17,
+              20
+            ],
+            "point": [
+              973.9114594016703,
+              -562.0325125827138
+            ]
+          },
+          {
+            "index": null,
+            "group": null,
+            "channels": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              14,
+              20
+            ],
+            "point": [
+              0.09629371675010708,
+              -1281.6590697783638
+            ]
+          },
+          {
+            "index": null,
+            "group": null,
+            "channels": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12,
+              14
+            ],
+            "point": [
+              -945.2703123358311,
+              -517.4060399217924
+            ]
+          },
+          {
+            "index": null,
+            "group": null,
+            "channels": [
+              14,
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12
+            ],
+            "point": [
+              -973.6772955078292,
+              562.0151852975652
+            ]
+          },
+          {
+            "index": null,
+            "group": null,
+            "channels": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              10,
+              12,
+              14
+            ],
+            "point": [
+              -41.45133535361575,
+              1223.0236349668066
+            ]
+          },
+          {
+            "index": null,
+            "group": null,
+            "channels": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              12,
+              14
+            ],
+            "point": [
+              1115.4235262342495,
+              643.9900731317854
+            ]
+          }
+        ],
+        "rr_history": {},
+        "fusion_variant": "all",
+        "fusion_options": {
+          "region": true,
+          "route": true,
+          "step": true
+        },
+        "planning": {
+          "region_accepts": 79,
+          "region_rejects": 91,
+          "static_saving_m": 143.76688510164195,
+          "plans": 31
+        },
+        "certified_scans": 6,
+        "max_local_steps": 2,
+        "count_bound_eliminated": [],
+        "count_bound_enabled": true,
+        "latency_weight": 0.25,
+        "latency_guard_used": 0,
+        "release_variant": "guarded_all",
+        "transfer_variant": "bounded",
+        "mechanisms": {
+          "information_waypoints": 12,
+          "joint_measurements": 2,
+          "extra_measurements": 15,
+          "dynamic_actions": 12,
+          "center_fallbacks": 0,
+          "candidates": 252
+        },
+        "route_variant": "d2_50",
+        "route_stats": {
+          "valuations": 0,
+          "sum_abs_adjustment_s": 0.0,
+          "contexts": 31
+        },
+        "continuation_stats": {
+          "valuations": 360,
+          "branch_pairs": 5130,
+          "near_deleted": 357
+        },
+        "reuse_variant": "original",
+        "reuse_stats": {},
+        "mode": 3,
+        "stage": "profile",
+        "n": 13,
+        "seed": 170203084,
+        "layout": "uniform",
+        "error": "smooth",
+        "profile": 0,
+        "variant": "original",
+        "scenario_sha256": "ad1b1d24496ad744e35f1aac8f5efe2450e6f03aafdb5913e6b54068ba67a230",
+        "cleared_fraction": 1.0,
+        "total_targets": 13,
+        "directed_count": 0,
+        "max_inclusion_violation_m": 0.0,
+        "inclusion_checks": 40,
+        "time_error_s": 0.0,
+        "cost_seconds": {
+          "move": 2575.505989,
+          "switch": 103.0,
+          "measure": 585.0,
+          "optical": 39.0,
+          "laser": 26.0
+        },
+        "evaluator_agrees": true,
+        "action_trace_sha256": "8c9cf6466060a7522b817be212fe5997b2b2b5be79b76835681726ab6ad5afba",
+        "valid": true,
+        "execute_wall_s": 9.146449099993333,
+        "repeat": 0
+      },
+      "top_60_by_own_time": [
+        {
+          "file": "output/B\u9898\u7b2c\u4e00\u95ee/code/geometry.py",
+          "line": 315,
+          "function": "enclosing_circle",
+          "primitive_calls": 46907,
+          "total_calls": 46907,
+          "own_seconds": 1.7273055000000002,
+          "cumulative_seconds": 5.1567715000000005
+        },
+        {
+          "file": "_linalg.py",
+          "line": 2599,
+          "function": "norm",
+          "primitive_calls": 690922,
+          "total_calls": 690922,
+          "own_seconds": 1.0320711,
+          "cumulative_seconds": 2.0143686
+        },
+        {
+          "file": "output/B\u9898\u7b2c\u4e09\u95ee/code/geometry3.py",
+          "line": 22,
+          "function": "clip",
+          "primitive_calls": 44248,
+          "total_calls": 44248,
+          "own_seconds": 0.5373841,
+          "cumulative_seconds": 0.7749401
+        },
+        {
+          "file": "output/B\u9898\u7b2c\u4e00\u95ee/code/geometry.py",
+          "line": 328,
+          "function": "outside",
+          "primitive_calls": 396610,
+          "total_calls": 396610,
+          "own_seconds": 0.48372060000000006,
+          "cumulative_seconds": 1.4866551000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "primitive_calls": 353277,
+          "total_calls": 353277,
+          "own_seconds": 0.4442493,
+          "cumulative_seconds": 0.4442493
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'dot' of 'numpy.ndarray' objects>",
+          "primitive_calls": 610080,
+          "total_calls": 610080,
+          "own_seconds": 0.415239,
+          "cumulative_seconds": 0.415239
+        },
+        {
+          "file": "_ufunc_config.py",
+          "line": 496,
+          "function": "inner",
+          "primitive_calls": 46907,
+          "total_calls": 46907,
+          "own_seconds": 0.316699,
+          "cumulative_seconds": 0.35792640000000003
+        },
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 31,
+          "function": "samples",
+          "primitive_calls": 14780,
+          "total_calls": 14780,
+          "own_seconds": 0.2605099,
+          "cumulative_seconds": 0.8282700000000001
+        },
+        {
+          "file": "_methods.py",
+          "line": 115,
+          "function": "_mean",
+          "primitive_calls": 77978,
+          "total_calls": 77978,
+          "own_seconds": 0.2408807,
+          "cumulative_seconds": 0.5235445000000001
+        },
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 76,
+          "function": "fisher_radius",
+          "primitive_calls": 10023,
+          "total_calls": 10023,
+          "own_seconds": 0.1713252,
+          "cumulative_seconds": 0.9767034000000001
+        },
+        {
+          "file": "numeric.py",
+          "line": 1230,
+          "function": "roll",
+          "primitive_calls": 14780,
+          "total_calls": 14780,
+          "own_seconds": 0.1440662,
+          "cumulative_seconds": 0.2005287
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.issubclass>",
+          "primitive_calls": 1531152,
+          "total_calls": 1531152,
+          "own_seconds": 0.1343027,
+          "cumulative_seconds": 0.1343027
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'ravel' of 'numpy.ndarray' objects>",
+          "primitive_calls": 630959,
+          "total_calls": 630959,
+          "own_seconds": 0.1326228,
+          "cumulative_seconds": 0.1326228
+        },
+        {
+          "file": "output/B\u9898\u7b2c\u4e09\u95ee/code/geometry3.py",
+          "line": 42,
+          "function": "bearing_clip",
+          "primitive_calls": 19558,
+          "total_calls": 19558,
+          "own_seconds": 0.11854680000000001,
+          "cumulative_seconds": 0.9092498000000001
+        },
+        {
+          "file": "fromnumeric.py",
+          "line": 66,
+          "function": "_wrapreduction",
+          "primitive_calls": 78283,
+          "total_calls": 78283,
+          "own_seconds": 0.1174411,
+          "cumulative_seconds": 0.2346996
+        },
+        {
+          "file": "_linalg.py",
+          "line": 168,
+          "function": "isComplexType",
+          "primitive_calls": 654691,
+          "total_calls": 654691,
+          "own_seconds": 0.11510680000000001,
+          "cumulative_seconds": 0.1664903
+        },
+        {
+          "file": "_methods.py",
+          "line": 73,
+          "function": "_count_reduce_items",
+          "primitive_calls": 77978,
+          "total_calls": 77978,
+          "own_seconds": 0.11457540000000001,
+          "cumulative_seconds": 0.13801460000000002
+        },
+        {
+          "file": "_optimize.py",
+          "line": 2289,
+          "function": "_minimize_scalar_bounded",
+          "primitive_calls": 1312,
+          "total_calls": 1312,
+          "own_seconds": 0.11029810000000001,
+          "cumulative_seconds": 1.3009166
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy.asarray>",
+          "primitive_calls": 790838,
+          "total_calls": 790838,
+          "own_seconds": 0.0925773,
+          "cumulative_seconds": 0.09259160000000001
+        },
+        {
+          "file": "output/\u5c40\u90e8\u7eed\u7b56\u4ef7\u503c\u5b9e\u9a8c/continuation_policy.py",
+          "line": 24,
+          "function": "continuation",
+          "primitive_calls": 9903,
+          "total_calls": 9903,
+          "own_seconds": 0.0864193,
+          "cumulative_seconds": 4.262106800000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy.array>",
+          "primitive_calls": 99891,
+          "total_calls": 99891,
+          "own_seconds": 0.0790078,
+          "cumulative_seconds": 0.0792907
+        },
+        {
+          "file": "set_operations.py",
+          "line": 463,
+          "function": "union_all",
+          "primitive_calls": 457,
+          "total_calls": 457,
+          "own_seconds": 0.06778390000000001,
+          "cumulative_seconds": 0.0683541
+        },
+        {
+          "file": "_linalg.py",
+          "line": 362,
+          "function": "solve",
+          "primitive_calls": 8129,
+          "total_calls": 8129,
+          "own_seconds": 0.0676115,
+          "cumulative_seconds": 0.14130720000000002
+        },
+        {
+          "file": "_linalg.py",
+          "line": 1264,
+          "function": "eigvalsh",
+          "primitive_calls": 10023,
+          "total_calls": 10023,
+          "own_seconds": 0.0667258,
+          "cumulative_seconds": 0.1343186
+        },
+        {
+          "file": "fromnumeric.py",
+          "line": 3011,
+          "function": "max",
+          "primitive_calls": 75795,
+          "total_calls": 75795,
+          "own_seconds": 0.0650614,
+          "cumulative_seconds": 0.29155230000000004
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.max>",
+          "primitive_calls": 436586,
+          "total_calls": 436586,
+          "own_seconds": 0.06451910000000001,
+          "cumulative_seconds": 0.06452010000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.len>",
+          "primitive_calls": 540762,
+          "total_calls": 540762,
+          "own_seconds": 0.06062940000000001,
+          "cumulative_seconds": 0.06062940000000001
+        },
+        {
+          "file": "_linalg.py",
+          "line": 2595,
+          "function": "_norm_dispatcher",
+          "primitive_calls": 690922,
+          "total_calls": 690922,
+          "own_seconds": 0.0579604,
+          "cumulative_seconds": 0.0579604
+        },
+        {
+          "file": "output/B\u9898\u7b2c\u4e09\u95ee/code/geometry3.py",
+          "line": 110,
+          "function": "clear_point",
+          "primitive_calls": 18527,
+          "total_calls": 18527,
+          "own_seconds": 0.0530817,
+          "cumulative_seconds": 2.0821688000000003
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'copy' of 'numpy.ndarray' objects>",
+          "primitive_calls": 146896,
+          "total_calls": 146896,
+          "own_seconds": 0.0528765,
+          "cumulative_seconds": 0.0528765
+        },
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 106,
+          "function": "score",
+          "primitive_calls": 10023,
+          "total_calls": 10023,
+          "own_seconds": 0.050004,
+          "cumulative_seconds": 1.094341
+        },
+        {
+          "file": "set_operations.py",
+          "line": 112,
+          "function": "intersection",
+          "primitive_calls": 527,
+          "total_calls": 527,
+          "own_seconds": 0.046778600000000004,
+          "cumulative_seconds": 0.046778600000000004
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.sum>",
+          "primitive_calls": 38722,
+          "total_calls": 38722,
+          "own_seconds": 0.0443682,
+          "cumulative_seconds": 0.09496560000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.isinstance>",
+          "primitive_calls": 296902,
+          "total_calls": 296902,
+          "own_seconds": 0.043309400000000005,
+          "cumulative_seconds": 0.0435598
+        },
+        {
+          "file": "output/\u878d\u5408\u4f18\u5316\u5b9e\u9a8c/routing_fusion.py",
+          "line": 17,
+          "function": "<genexpr>",
+          "primitive_calls": 341352,
+          "total_calls": 341352,
+          "own_seconds": 0.0432953,
+          "cumulative_seconds": 0.0432953
+        },
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 54,
+          "function": "predict",
+          "primitive_calls": 342,
+          "total_calls": 342,
+          "own_seconds": 0.0429375,
+          "cumulative_seconds": 1.6262419000000001
+        },
+        {
+          "file": "output/\u5c40\u90e8\u7eed\u7b56\u4ef7\u503c\u5b9e\u9a8c/continuation_policy.py",
+          "line": 13,
+          "function": "feedback",
+          "primitive_calls": 15225,
+          "total_calls": 15225,
+          "own_seconds": 0.0428742,
+          "cumulative_seconds": 0.7243306
+        },
+        {
+          "file": "shape_base.py",
+          "line": 218,
+          "function": "vstack",
+          "primitive_calls": 14790,
+          "total_calls": 14790,
+          "own_seconds": 0.039835100000000005,
+          "cumulative_seconds": 0.0836065
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'mean' of 'numpy.ndarray' objects>",
+          "primitive_calls": 71710,
+          "total_calls": 71710,
+          "own_seconds": 0.0385539,
+          "cumulative_seconds": 0.5188775
+        },
+        {
+          "file": "set_operations.py",
+          "line": 39,
+          "function": "difference",
+          "primitive_calls": 509,
+          "total_calls": 509,
+          "own_seconds": 0.0330595,
+          "cumulative_seconds": 0.0330595
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'append' of 'list' objects>",
+          "primitive_calls": 222876,
+          "total_calls": 222876,
+          "own_seconds": 0.031328100000000005,
+          "cumulative_seconds": 0.031328100000000005
+        },
+        {
+          "file": "output/\u878d\u5408\u4f18\u5316\u5b9e\u9a8c/routing_fusion.py",
+          "line": 14,
+          "function": "improved_order",
+          "primitive_calls": 93,
+          "total_calls": 93,
+          "own_seconds": 0.031158,
+          "cumulative_seconds": 0.1525319
+        },
+        {
+          "file": "output/B\u9898\u7b2c\u4e09\u95ee/code/geometry3.py",
+          "line": 60,
+          "function": "circle",
+          "primitive_calls": 46907,
+          "total_calls": 46907,
+          "own_seconds": 0.030557800000000003,
+          "cumulative_seconds": 5.1873293
+        },
+        {
+          "file": "shape_base.py",
+          "line": 78,
+          "function": "atleast_2d",
+          "primitive_calls": 15298,
+          "total_calls": 15298,
+          "own_seconds": 0.029700800000000003,
+          "cumulative_seconds": 0.0403444
+        },
+        {
+          "file": "numeric.py",
+          "line": 1431,
+          "function": "normalize_axis_tuple",
+          "primitive_calls": 14780,
+          "total_calls": 14780,
+          "own_seconds": 0.0294498,
+          "cumulative_seconds": 0.043459000000000005
+        },
+        {
+          "file": "constructive.py",
+          "line": 136,
+          "function": "buffer",
+          "primitive_calls": 946,
+          "total_calls": 946,
+          "own_seconds": 0.029314600000000003,
+          "cumulative_seconds": 0.0332941
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'cumsum' of 'numpy.ndarray' objects>",
+          "primitive_calls": 14780,
+          "total_calls": 14780,
+          "own_seconds": 0.028968900000000002,
+          "cumulative_seconds": 0.028968900000000002
+        },
+        {
+          "file": "output/\u5c40\u90e8\u7eed\u7b56\u4ef7\u503c\u5b9e\u9a8c/continuation_policy.py",
+          "line": 45,
+          "function": "prediction",
+          "primitive_calls": 360,
+          "total_calls": 360,
+          "own_seconds": 0.025763300000000003,
+          "cumulative_seconds": 6.5689419000000004
+        },
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 86,
+          "function": "sensor_candidates",
+          "primitive_calls": 89,
+          "total_calls": 89,
+          "own_seconds": 0.024768000000000002,
+          "cumulative_seconds": 1.2607673000000001
+        },
+        {
+          "file": "threading.py",
+          "line": 126,
+          "function": "RLock",
+          "primitive_calls": 46907,
+          "total_calls": 46907,
+          "own_seconds": 0.0244826,
+          "cumulative_seconds": 0.0244826
+        },
+        {
+          "file": "numeric.py",
+          "line": 909,
+          "function": "outer",
+          "primitive_calls": 10023,
+          "total_calls": 10023,
+          "own_seconds": 0.024139900000000002,
+          "cumulative_seconds": 0.030745
+        },
+        {
+          "file": "_linalg.py",
+          "line": 188,
+          "function": "_commonType",
+          "primitive_calls": 18241,
+          "total_calls": 18241,
+          "own_seconds": 0.0236255,
+          "cumulative_seconds": 0.0447638
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'all' of 'numpy.ndarray' objects>",
+          "primitive_calls": 46751,
+          "total_calls": 46751,
+          "own_seconds": 0.0234835,
+          "cumulative_seconds": 0.0932887
+        },
+        {
+          "file": "fromnumeric.py",
+          "line": 48,
+          "function": "_wrapfunc",
+          "primitive_calls": 33219,
+          "total_calls": 33219,
+          "own_seconds": 0.0229637,
+          "cumulative_seconds": 0.08104130000000001
+        },
+        {
+          "file": "output/\u878d\u5408\u4f18\u5316\u5b9e\u9a8c/routing_fusion.py",
+          "line": 17,
+          "function": "cost",
+          "primitive_calls": 38012,
+          "total_calls": 38012,
+          "own_seconds": 0.0227176,
+          "cumulative_seconds": 0.1097645
+        },
+        {
+          "file": "output/B\u9898\u7b2c\u4e09\u95ee/code/geometry3.py",
+          "line": 101,
+          "function": "cost",
+          "primitive_calls": 10530,
+          "total_calls": 10530,
+          "own_seconds": 0.022541000000000002,
+          "cumulative_seconds": 0.06889540000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy._core._multiarray_umath._make_extobj>",
+          "primitive_calls": 65148,
+          "total_calls": 65148,
+          "own_seconds": 0.0220512,
+          "cumulative_seconds": 0.0220512
+        },
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 43,
+          "function": "overhead",
+          "primitive_calls": 6859,
+          "total_calls": 6859,
+          "own_seconds": 0.0220156,
+          "cumulative_seconds": 1.0920962
+        },
+        {
+          "file": "_twodim_base_impl.py",
+          "line": 176,
+          "function": "eye",
+          "primitive_calls": 10023,
+          "total_calls": 10023,
+          "own_seconds": 0.020781300000000003,
+          "cumulative_seconds": 0.027558700000000002
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy.zeros>",
+          "primitive_calls": 57781,
+          "total_calls": 57781,
+          "own_seconds": 0.020391100000000002,
+          "cumulative_seconds": 0.020391100000000002
+        }
+      ],
+      "continuation": [
+        {
+          "file": "output/\u5c40\u90e8\u7eed\u7b56\u4ef7\u503c\u5b9e\u9a8c/continuation_policy.py",
+          "line": 24,
+          "function": "continuation",
+          "primitive_calls": 9903,
+          "total_calls": 9903,
+          "own_seconds": 0.0864193,
+          "cumulative_seconds": 4.262106800000001
+        },
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 54,
+          "function": "predict",
+          "primitive_calls": 342,
+          "total_calls": 342,
+          "own_seconds": 0.0429375,
+          "cumulative_seconds": 1.6262419000000001
+        },
+        {
+          "file": "output/B\u9898\u7b2c\u4e09\u95ee/code/geometry3.py",
+          "line": 60,
+          "function": "circle",
+          "primitive_calls": 46907,
+          "total_calls": 46907,
+          "own_seconds": 0.030557800000000003,
+          "cumulative_seconds": 5.1873293
+        },
+        {
+          "file": "output/\u5c40\u90e8\u7eed\u7b56\u4ef7\u503c\u5b9e\u9a8c/continuation_policy.py",
+          "line": 45,
+          "function": "prediction",
+          "primitive_calls": 360,
+          "total_calls": 360,
+          "own_seconds": 0.025763300000000003,
+          "cumulative_seconds": 6.5689419000000004
+        },
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 129,
+          "function": "prediction",
+          "primitive_calls": 360,
+          "total_calls": 360,
+          "own_seconds": 0.0015901,
+          "cumulative_seconds": 1.6281304
+        }
+      ]
+    },
+    {
+      "variant": "both",
+      "summary": {
+        "source": "existing local synthetic engine; not official score",
+        "config": {
+          "policy": "adaptive",
+          "local": "lookahead",
+          "lateral": 30.0,
+          "opportunistic_area": 2400000.0,
+          "improve_route": true,
+          "rho": 1125.0,
+          "rotation": 0.0,
+          "sector_pruning": true,
+          "flexible_stations": true,
+          "auto_rotation": true,
+          "share_measurements": true,
+          "use_negative_information": true
+        },
+        "complete": true,
+        "stop_reason": "continuous_coverage_and_all_found_cleared",
+        "cleared_count": 13,
+        "cleared_channels": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          13,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "virtual_time_s": 3328.505989,
+        "average_time_s": 256.03892223076923,
+        "program_time_s": 5.24088329996448,
+        "move_m": 12877.529953069514,
+        "measure_count": 117,
+        "switch_count": 103,
+        "clear_count": 13,
+        "failed_clears": 0,
+        "remaining_area_m2": 0.0,
+        "actions": 132,
+        "scan_count": 7,
+        "group_mode": "pool",
+        "points_per_group": 3,
+        "rho_m": 1125.907293273231,
+        "group_scans": [
+          0,
+          0
+        ],
+        "group_measures": [
+          0,
+          0
+        ],
+        "group_switches": 0,
+        "phase_move_m": {
+          "scan": 7388.817993432917,
+          "localize": 5488.711959636596,
+          "share": 0.0
+        },
+        "a_discovered_count": 0,
+        "discovery_group": {
+          "4": null,
+          "15": null,
+          "18": null,
+          "19": null,
+          "13": null,
+          "16": null,
+          "17": null,
+          "11": null,
+          "20": null,
+          "9": null,
+          "10": null,
+          "3": null,
+          "5": null
+        },
+        "empty_channels": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          12,
+          14
+        ],
+        "negative_overlay_fallbacks": 0,
+        "visits": [
+          {
+            "index": null,
+            "group": null,
+            "channels": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "point": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "index": null,
+            "group": null,
+            "channels": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              16,
+              17,
+              20
+            ],
+            "point": [
+              973.9114594016703,
+              -562.0325125827138
+            ]
+          },
+          {
+            "index": null,
+            "group": null,
+            "channels": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              14,
+              20
+            ],
+            "point": [
+              0.09629371675010708,
+              -1281.6590697783638
+            ]
+          },
+          {
+            "index": null,
+            "group": null,
+            "channels": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12,
+              14
+            ],
+            "point": [
+              -945.2703123358311,
+              -517.4060399217924
+            ]
+          },
+          {
+            "index": null,
+            "group": null,
+            "channels": [
+              14,
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12
+            ],
+            "point": [
+              -973.6772955078292,
+              562.0151852975652
+            ]
+          },
+          {
+            "index": null,
+            "group": null,
+            "channels": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              10,
+              12,
+              14
+            ],
+            "point": [
+              -41.45133535361575,
+              1223.0236349668066
+            ]
+          },
+          {
+            "index": null,
+            "group": null,
+            "channels": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              12,
+              14
+            ],
+            "point": [
+              1115.4235262342495,
+              643.9900731317854
+            ]
+          }
+        ],
+        "rr_history": {},
+        "fusion_variant": "all",
+        "fusion_options": {
+          "region": true,
+          "route": true,
+          "step": true
+        },
+        "planning": {
+          "region_accepts": 79,
+          "region_rejects": 91,
+          "static_saving_m": 143.76688510164195,
+          "plans": 31
+        },
+        "certified_scans": 6,
+        "max_local_steps": 2,
+        "count_bound_eliminated": [],
+        "count_bound_enabled": true,
+        "latency_weight": 0.25,
+        "latency_guard_used": 0,
+        "release_variant": "guarded_all",
+        "transfer_variant": "bounded",
+        "mechanisms": {
+          "information_waypoints": 12,
+          "joint_measurements": 2,
+          "extra_measurements": 15,
+          "dynamic_actions": 12,
+          "center_fallbacks": 0,
+          "candidates": 252
+        },
+        "route_variant": "d2_50",
+        "route_stats": {
+          "valuations": 0,
+          "sum_abs_adjustment_s": 0.0,
+          "contexts": 31
+        },
+        "continuation_stats": {
+          "valuations": 108,
+          "branch_pairs": 1620,
+          "near_deleted": 3
+        },
+        "reuse_variant": "both",
+        "reuse_stats": {
+          "primary_skips": 252,
+          "cache_hits": 690,
+          "cache_misses": 2547,
+          "cache_evictions": 0,
+          "peak_entries": 372
+        },
+        "mode": 3,
+        "stage": "profile",
+        "n": 13,
+        "seed": 170203084,
+        "layout": "uniform",
+        "error": "smooth",
+        "profile": 0,
+        "variant": "both",
+        "scenario_sha256": "ad1b1d24496ad744e35f1aac8f5efe2450e6f03aafdb5913e6b54068ba67a230",
+        "cleared_fraction": 1.0,
+        "total_targets": 13,
+        "directed_count": 0,
+        "max_inclusion_violation_m": 0.0,
+        "inclusion_checks": 40,
+        "time_error_s": 0.0,
+        "cost_seconds": {
+          "move": 2575.505989,
+          "switch": 103.0,
+          "measure": 585.0,
+          "optical": 39.0,
+          "laser": 26.0
+        },
+        "evaluator_agrees": true,
+        "action_trace_sha256": "8c9cf6466060a7522b817be212fe5997b2b2b5be79b76835681726ab6ad5afba",
+        "valid": true,
+        "execute_wall_s": 5.248529900040012,
+        "repeat": 0
+      },
+      "top_60_by_own_time": [
+        {
+          "file": "output/B\u9898\u7b2c\u4e00\u95ee/code/geometry.py",
+          "line": 315,
+          "function": "enclosing_circle",
+          "primitive_calls": 23219,
+          "total_calls": 23219,
+          "own_seconds": 0.8254162,
+          "cumulative_seconds": 2.4921034
+        },
+        {
+          "file": "_linalg.py",
+          "line": 2599,
+          "function": "norm",
+          "primitive_calls": 374186,
+          "total_calls": 374186,
+          "own_seconds": 0.5295191,
+          "cumulative_seconds": 1.0184716
+        },
+        {
+          "file": "output/B\u9898\u7b2c\u4e09\u95ee/code/geometry3.py",
+          "line": 22,
+          "function": "clip",
+          "primitive_calls": 25694,
+          "total_calls": 25694,
+          "own_seconds": 0.2685292,
+          "cumulative_seconds": 0.38614200000000004
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "primitive_calls": 207910,
+          "total_calls": 207910,
+          "own_seconds": 0.23474530000000002,
+          "cumulative_seconds": 0.23474530000000002
+        },
+        {
+          "file": "output/B\u9898\u7b2c\u4e00\u95ee/code/geometry.py",
+          "line": 328,
+          "function": "outside",
+          "primitive_calls": 202103,
+          "total_calls": 202103,
+          "own_seconds": 0.23255530000000002,
+          "cumulative_seconds": 0.713227
+        },
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 31,
+          "function": "samples",
+          "primitive_calls": 13390,
+          "total_calls": 13390,
+          "own_seconds": 0.22116870000000002,
+          "cumulative_seconds": 0.7033033000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'dot' of 'numpy.ndarray' objects>",
+          "primitive_calls": 333300,
+          "total_calls": 333300,
+          "own_seconds": 0.2012603,
+          "cumulative_seconds": 0.2012603
+        },
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 76,
+          "function": "fisher_radius",
+          "primitive_calls": 10023,
+          "total_calls": 10023,
+          "own_seconds": 0.1629572,
+          "cumulative_seconds": 0.9373994000000001
+        },
+        {
+          "file": "_methods.py",
+          "line": 115,
+          "function": "_mean",
+          "primitive_calls": 51510,
+          "total_calls": 51510,
+          "own_seconds": 0.1480861,
+          "cumulative_seconds": 0.3216427
+        },
+        {
+          "file": "_ufunc_config.py",
+          "line": 496,
+          "function": "inner",
+          "primitive_calls": 23219,
+          "total_calls": 23219,
+          "own_seconds": 0.14751050000000002,
+          "cumulative_seconds": 0.16668100000000002
+        },
+        {
+          "file": "numeric.py",
+          "line": 1230,
+          "function": "roll",
+          "primitive_calls": 13390,
+          "total_calls": 13390,
+          "own_seconds": 0.11907580000000001,
+          "cumulative_seconds": 0.16718180000000002
+        },
+        {
+          "file": "_optimize.py",
+          "line": 2289,
+          "function": "_minimize_scalar_bounded",
+          "primitive_calls": 1311,
+          "total_calls": 1311,
+          "own_seconds": 0.1048348,
+          "cumulative_seconds": 1.2247748
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.issubclass>",
+          "primitive_calls": 871564,
+          "total_calls": 871564,
+          "own_seconds": 0.0745909,
+          "cumulative_seconds": 0.0745909
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'ravel' of 'numpy.ndarray' objects>",
+          "primitive_calls": 353774,
+          "total_calls": 353774,
+          "own_seconds": 0.0696442,
+          "cumulative_seconds": 0.0696442
+        },
+        {
+          "file": "_methods.py",
+          "line": 73,
+          "function": "_count_reduce_items",
+          "primitive_calls": 51510,
+          "total_calls": 51510,
+          "own_seconds": 0.0689095,
+          "cumulative_seconds": 0.08408180000000001
+        },
+        {
+          "file": "_linalg.py",
+          "line": 168,
+          "function": "isComplexType",
+          "primitive_calls": 371050,
+          "total_calls": 371050,
+          "own_seconds": 0.0645923,
+          "cumulative_seconds": 0.09222870000000001
+        },
+        {
+          "file": "_linalg.py",
+          "line": 1264,
+          "function": "eigvalsh",
+          "primitive_calls": 10023,
+          "total_calls": 10023,
+          "own_seconds": 0.0643846,
+          "cumulative_seconds": 0.1313955
+        },
+        {
+          "file": "output/B\u9898\u7b2c\u4e09\u95ee/code/geometry3.py",
+          "line": 42,
+          "function": "bearing_clip",
+          "primitive_calls": 10281,
+          "total_calls": 10281,
+          "own_seconds": 0.0584618,
+          "cumulative_seconds": 0.4422995
+        },
+        {
+          "file": "fromnumeric.py",
+          "line": 66,
+          "function": "_wrapreduction",
+          "primitive_calls": 39483,
+          "total_calls": 39483,
+          "own_seconds": 0.053626200000000006,
+          "cumulative_seconds": 0.10791750000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy.asarray>",
+          "primitive_calls": 445434,
+          "total_calls": 445434,
+          "own_seconds": 0.0502109,
+          "cumulative_seconds": 0.0502256
+        },
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 106,
+          "function": "score",
+          "primitive_calls": 10023,
+          "total_calls": 10023,
+          "own_seconds": 0.048333600000000004,
+          "cumulative_seconds": 1.0515903
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy.array>",
+          "primitive_calls": 59593,
+          "total_calls": 59593,
+          "own_seconds": 0.0439605,
+          "cumulative_seconds": 0.044244500000000006
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.sum>",
+          "primitive_calls": 38722,
+          "total_calls": 38722,
+          "own_seconds": 0.0435202,
+          "cumulative_seconds": 0.0935888
+        },
+        {
+          "file": "output/\u878d\u5408\u4f18\u5316\u5b9e\u9a8c/routing_fusion.py",
+          "line": 17,
+          "function": "<genexpr>",
+          "primitive_calls": 341352,
+          "total_calls": 341352,
+          "own_seconds": 0.042732400000000004,
+          "cumulative_seconds": 0.042732400000000004
+        },
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 54,
+          "function": "predict",
+          "primitive_calls": 342,
+          "total_calls": 342,
+          "own_seconds": 0.040291,
+          "cumulative_seconds": 1.5106155
+        },
+        {
+          "file": "_linalg.py",
+          "line": 362,
+          "function": "solve",
+          "primitive_calls": 5842,
+          "total_calls": 5842,
+          "own_seconds": 0.037975800000000004,
+          "cumulative_seconds": 0.0884091
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.max>",
+          "primitive_calls": 257326,
+          "total_calls": 257326,
+          "own_seconds": 0.0374234,
+          "cumulative_seconds": 0.0374234
+        },
+        {
+          "file": "shape_base.py",
+          "line": 218,
+          "function": "vstack",
+          "primitive_calls": 13400,
+          "total_calls": 13400,
+          "own_seconds": 0.0348971,
+          "cumulative_seconds": 0.0735428
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.len>",
+          "primitive_calls": 305063,
+          "total_calls": 305063,
+          "own_seconds": 0.0318952,
+          "cumulative_seconds": 0.0318952
+        },
+        {
+          "file": "_linalg.py",
+          "line": 2595,
+          "function": "_norm_dispatcher",
+          "primitive_calls": 374186,
+          "total_calls": 374186,
+          "own_seconds": 0.0304313,
+          "cumulative_seconds": 0.0304313
+        },
+        {
+          "file": "output/\u878d\u5408\u4f18\u5316\u5b9e\u9a8c/routing_fusion.py",
+          "line": 14,
+          "function": "improved_order",
+          "primitive_calls": 93,
+          "total_calls": 93,
+          "own_seconds": 0.0300849,
+          "cumulative_seconds": 0.1487543
+        },
+        {
+          "file": "fromnumeric.py",
+          "line": 3011,
+          "function": "max",
+          "primitive_calls": 36995,
+          "total_calls": 36995,
+          "own_seconds": 0.029236,
+          "cumulative_seconds": 0.1291412
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.isinstance>",
+          "primitive_calls": 189166,
+          "total_calls": 189166,
+          "own_seconds": 0.0272925,
+          "cumulative_seconds": 0.0275016
+        },
+        {
+          "file": "shape_base.py",
+          "line": 78,
+          "function": "atleast_2d",
+          "primitive_calls": 13908,
+          "total_calls": 13908,
+          "own_seconds": 0.025888300000000003,
+          "cumulative_seconds": 0.035558900000000004
+        },
+        {
+          "file": "numeric.py",
+          "line": 1431,
+          "function": "normalize_axis_tuple",
+          "primitive_calls": 13390,
+          "total_calls": 13390,
+          "own_seconds": 0.024694,
+          "cumulative_seconds": 0.0369774
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'cumsum' of 'numpy.ndarray' objects>",
+          "primitive_calls": 13390,
+          "total_calls": 13390,
+          "own_seconds": 0.0243213,
+          "cumulative_seconds": 0.0243213
+        },
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 86,
+          "function": "sensor_candidates",
+          "primitive_calls": 89,
+          "total_calls": 89,
+          "own_seconds": 0.0241157,
+          "cumulative_seconds": 1.2111273
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'mean' of 'numpy.ndarray' objects>",
+          "primitive_calls": 46632,
+          "total_calls": 46632,
+          "own_seconds": 0.023827,
+          "cumulative_seconds": 0.31434300000000004
+        },
+        {
+          "file": "numeric.py",
+          "line": 909,
+          "function": "outer",
+          "primitive_calls": 10023,
+          "total_calls": 10023,
+          "own_seconds": 0.0229782,
+          "cumulative_seconds": 0.029065300000000002
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'copy' of 'numpy.ndarray' objects>",
+          "primitive_calls": 71816,
+          "total_calls": 71816,
+          "own_seconds": 0.022953,
+          "cumulative_seconds": 0.022953
+        },
+        {
+          "file": "output/\u878d\u5408\u4f18\u5316\u5b9e\u9a8c/routing_fusion.py",
+          "line": 17,
+          "function": "cost",
+          "primitive_calls": 38012,
+          "total_calls": 38012,
+          "own_seconds": 0.0224619,
+          "cumulative_seconds": 0.1081015
+        },
+        {
+          "file": "set_operations.py",
+          "line": 39,
+          "function": "difference",
+          "primitive_calls": 347,
+          "total_calls": 347,
+          "own_seconds": 0.0220194,
+          "cumulative_seconds": 0.0220194
+        },
+        {
+          "file": "output/B\u9898\u7b2c\u4e09\u95ee/code/geometry3.py",
+          "line": 101,
+          "function": "cost",
+          "primitive_calls": 10530,
+          "total_calls": 10530,
+          "own_seconds": 0.021568900000000002,
+          "cumulative_seconds": 0.06728160000000001
+        },
+        {
+          "file": "output/\u5c40\u90e8\u7eed\u7b56\u4ef7\u503c\u5b9e\u9a8c/continuation_policy.py",
+          "line": 24,
+          "function": "continuation",
+          "primitive_calls": 2547,
+          "total_calls": 2547,
+          "own_seconds": 0.0213752,
+          "cumulative_seconds": 1.1950693000000001
+        },
+        {
+          "file": "_twodim_base_impl.py",
+          "line": 176,
+          "function": "eye",
+          "primitive_calls": 10023,
+          "total_calls": 10023,
+          "own_seconds": 0.020208300000000002,
+          "cumulative_seconds": 0.0266563
+        },
+        {
+          "file": "fromnumeric.py",
+          "line": 48,
+          "function": "_wrapfunc",
+          "primitive_calls": 30437,
+          "total_calls": 30437,
+          "own_seconds": 0.0201162,
+          "cumulative_seconds": 0.0688345
+        },
+        {
+          "file": "_linalg.py",
+          "line": 188,
+          "function": "_commonType",
+          "primitive_calls": 15954,
+          "total_calls": 15954,
+          "own_seconds": 0.0200234,
+          "cumulative_seconds": 0.0372513
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'append' of 'list' objects>",
+          "primitive_calls": 145588,
+          "total_calls": 145588,
+          "own_seconds": 0.0195216,
+          "cumulative_seconds": 0.0195216
+        },
+        {
+          "file": "set_operations.py",
+          "line": 112,
+          "function": "intersection",
+          "primitive_calls": 203,
+          "total_calls": 203,
+          "own_seconds": 0.0149592,
+          "cumulative_seconds": 0.0149592
+        },
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 43,
+          "function": "overhead",
+          "primitive_calls": 5703,
+          "total_calls": 5703,
+          "own_seconds": 0.0149277,
+          "cumulative_seconds": 0.8082796000000001
+        },
+        {
+          "file": "output/B\u9898\u7b2c\u4e09\u95ee/code/geometry3.py",
+          "line": 60,
+          "function": "circle",
+          "primitive_calls": 23219,
+          "total_calls": 23219,
+          "own_seconds": 0.0148742,
+          "cumulative_seconds": 2.5069776000000004
+        },
+        {
+          "file": "output/\u7eed\u7b56\u8ba1\u7b97\u590d\u7528\u5b9e\u9a8c/reuse_policy.py",
+          "line": 24,
+          "function": "rollout",
+          "primitive_calls": 3237,
+          "total_calls": 3237,
+          "own_seconds": 0.013173200000000001,
+          "cumulative_seconds": 1.2213201
+        },
+        {
+          "file": "constructive.py",
+          "line": 136,
+          "function": "buffer",
+          "primitive_calls": 379,
+          "total_calls": 379,
+          "own_seconds": 0.0130749,
+          "cumulative_seconds": 0.014894500000000001
+        },
+        {
+          "file": "output/B\u9898\u7b2c\u4e09\u95ee/code/geometry3.py",
+          "line": 162,
+          "function": "route_order",
+          "primitive_calls": 384,
+          "total_calls": 384,
+          "own_seconds": 0.013047000000000001,
+          "cumulative_seconds": 0.023646300000000002
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy._core._multiarray_umath._make_extobj>",
+          "primitive_calls": 39173,
+          "total_calls": 39173,
+          "own_seconds": 0.012962900000000001,
+          "cumulative_seconds": 0.012962900000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'all' of 'numpy.ndarray' objects>",
+          "primitive_calls": 28197,
+          "total_calls": 28197,
+          "own_seconds": 0.012772200000000001,
+          "cumulative_seconds": 0.05041
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy.asanyarray>",
+          "primitive_calls": 94548,
+          "total_calls": 94548,
+          "own_seconds": 0.0123088,
+          "cumulative_seconds": 0.0123088
+        },
+        {
+          "file": "output/B\u9898\u7b2c\u4e09\u95ee/code/geometry3.py",
+          "line": 110,
+          "function": "clear_point",
+          "primitive_calls": 5050,
+          "total_calls": 5050,
+          "own_seconds": 0.0123084,
+          "cumulative_seconds": 0.5550952
+        },
+        {
+          "file": "output/\u5c40\u90e8\u7eed\u7b56\u4ef7\u503c\u5b9e\u9a8c/continuation_policy.py",
+          "line": 13,
+          "function": "feedback",
+          "primitive_calls": 4383,
+          "total_calls": 4383,
+          "own_seconds": 0.012143600000000001,
+          "cumulative_seconds": 0.2075972
+        },
+        {
+          "file": "io.py",
+          "line": 120,
+          "function": "to_wkb",
+          "primitive_calls": 665,
+          "total_calls": 665,
+          "own_seconds": 0.0120371,
+          "cumulative_seconds": 0.0137567
+        }
+      ],
+      "continuation": [
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 54,
+          "function": "predict",
+          "primitive_calls": 342,
+          "total_calls": 342,
+          "own_seconds": 0.040291,
+          "cumulative_seconds": 1.5106155
+        },
+        {
+          "file": "output/\u5c40\u90e8\u7eed\u7b56\u4ef7\u503c\u5b9e\u9a8c/continuation_policy.py",
+          "line": 24,
+          "function": "continuation",
+          "primitive_calls": 2547,
+          "total_calls": 2547,
+          "own_seconds": 0.0213752,
+          "cumulative_seconds": 1.1950693000000001
+        },
+        {
+          "file": "output/B\u9898\u7b2c\u4e09\u95ee/code/geometry3.py",
+          "line": 60,
+          "function": "circle",
+          "primitive_calls": 23219,
+          "total_calls": 23219,
+          "own_seconds": 0.0148742,
+          "cumulative_seconds": 2.5069776000000004
+        },
+        {
+          "file": "output/\u7eed\u7b56\u8ba1\u7b97\u590d\u7528\u5b9e\u9a8c/reuse_policy.py",
+          "line": 24,
+          "function": "rollout",
+          "primitive_calls": 3237,
+          "total_calls": 3237,
+          "own_seconds": 0.013173200000000001,
+          "cumulative_seconds": 1.2213201
+        },
+        {
+          "file": "output/\u7eed\u7b56\u8ba1\u7b97\u590d\u7528\u5b9e\u9a8c/reuse_policy.py",
+          "line": 40,
+          "function": "prediction",
+          "primitive_calls": 360,
+          "total_calls": 360,
+          "own_seconds": 0.006916500000000001,
+          "cumulative_seconds": 2.9361812
+        },
+        {
+          "file": "output/01_41\u673a\u5236\u8fc1\u79fb\u5b9e\u9a8c/reference_b.py",
+          "line": 129,
+          "function": "prediction",
+          "primitive_calls": 360,
+          "total_calls": 360,
+          "own_seconds": 0.0016167,
+          "cumulative_seconds": 1.5125021
+        }
+      ]
+    }
+  ]
+}
