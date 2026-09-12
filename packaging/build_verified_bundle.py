@@ -47,7 +47,16 @@ def main():
             paths.update(manifest)
             paths.add(d+'/delivery_manifest.json')
             paths.update(json.loads(read(d+'/results/frozen.json')))
-    files = {p: read(p) for p in sorted(paths)}
+    # Batch immutable blobs instead of spawning git once per saved event log.
+    ordered=sorted(paths)
+    payload=''.join(f'{ref}:{p}\n' for p in ordered).encode('utf-8')
+    data=subprocess.check_output([GIT,'cat-file','--batch'],input=payload,cwd=ROOT)
+    files={};offset=0
+    for p in ordered:
+        end=data.index(b'\n',offset);header=data[offset:end].split()
+        if len(header)!=3 or header[1]!=b'blob':raise RuntimeError('Missing committed bundle file: '+p)
+        size=int(header[2]);files[p]=data[end+1:end+1+size];offset=end+size+2
+    assert offset==len(data)
     if args.include_research:
         # Experimental replay checks exact bytes, including historical CRLF.
         # Recover these from the committed audited snapshots, not checkout filters.
@@ -64,7 +73,7 @@ def main():
                     restored[p] = data
         files.update(restored)
     extras = {
-        'requirements.txt': 'numpy>=2.2,<3\nscipy>=1.15,<2\nshapely>=2.1,<3\nmatplotlib>=3.10,<4\n',
+        'requirements.txt': 'numpy>=2.2,<3\nscipy>=1.15,<2\nshapely>=2.1,<3\nmatplotlib>=3.10,<4\npandas>=2.2,<4\nseaborn>=0.13,<1\n',
         'launch.py': '''from pathlib import Path
 import argparse, hashlib, json, subprocess, sys
 ROOT=Path(__file__).resolve().parent
