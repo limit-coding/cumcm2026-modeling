@@ -1,6 +1,23 @@
-# 已验证优化版独立运行包 v4（2026-09-12）
+# 优化版独立运行包 v5（2026-09-12）
 
-**最新下载：[Windows / macOS 通用 v4 ZIP](B3-B4-Verified-20260912-v4.zip?raw=true)**（约13.75 MB，1731个文件，含清单）。
+**最新下载：[Windows / macOS 通用 v5 ZIP](B3-B4-Verified-20260912-v5.zip?raw=true)**（32.16 MB，4004个文件，含清单）。
+[SHA-256](B3-B4-Verified-20260912-v5.sha256) · [解压试跑记录](B3-B4-Verified-20260912-v5.validation.json)
+
+用户本次明确要求将当前版本另外打包上传。v5保留第三问 `bounded`、第四问 `exact` 为通过完整采纳流程的默认策略，并提供最新跨频道候选 `j1_w100` 的独立启动入口。
+
+跨频道候选在10—16源各100场配对确认中，平均比exact快1.127535%，501/700场更快，最坏单场慢14.30%，历史与压力门槛通过；它比未发布prior平均慢0.400%，未通过当轮全部预设条件，后续固定候选复核尚未运行。因此将其明确标为研究候选，不宣称全局最优或每场更快。详见包内 `output/跨频道探针实验/README.md`。
+
+Windows：先双击 `Install-Windows.cmd`，再运行 `Run-Q3-Windows.cmd` 或 `Run-Q4-Windows.cmd`；试用最新第四问候选则运行 `Run-Q4-Cross-Candidate-Windows.cmd`。
+
+macOS：先执行 `bash Install-macOS.command`，再执行相应 `Run-Q3-macOS.command`、`Run-Q4-macOS.command` 或 `Run-Q4-Cross-Candidate-macOS.command`。需安装Python（推荐3.12），首次安装依赖需要联网；macOS尚未实机验证。
+
+本包基于源码提交 `c791ffc6`，在v4基础上补入已完成的朝向分区、联合记忆、分支探针、全程续行和跨频道探针五轮实验，包含方法、原始数据、分源数统计、图表和来源甄别。分析所需pandas、seaborn也列入安装依赖。原始研究文档的“仅本地保存”描述当轮归档状态；本次上传是之后单独获得的授权，旧包保持不变。
+
+Windows解压检查包括全部包文件及九轮研究清单/冻结源码哈希，两问默认校验与旧版对比、最新候选直接/统一启动入口动作一致性，共18项命令。具体结果与环境见上方验证记录。本次未生成完整论文或新Word/PDF。
+
+## v4历史记录
+
+**历史下载：[Windows / macOS 通用 v4 ZIP](B3-B4-Verified-20260912-v4.zip?raw=true)**（约13.75 MB，1731个文件，含清单）。
 [SHA-256](B3-B4-Verified-20260912-v4.sha256) · [解压试跑记录](B3-B4-Verified-20260912-v4.validation.json)
 
 本次按要求另外打包，保留v3及所有旧版。日常默认继续为第三问 `bounded`、第四问 `exact`。
