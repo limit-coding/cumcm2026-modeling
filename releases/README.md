@@ -1,6 +1,33 @@
-# 已验证优化版独立运行包 v2（2026-09-12）
+# 已验证优化版独立运行包 v3（2026-09-12）
 
-**最新下载：[Windows / macOS 通用 v2 ZIP](B3-B4-Verified-20260912-v2.zip?raw=true)**（约 7.40 MB）。
+**最新下载：[Windows / macOS 通用 v3 ZIP](B3-B4-Verified-20260912-v3.zip?raw=true)**（约10.55 MB，1356个文件，含清单）。
+[SHA-256](B3-B4-Verified-20260912-v3.sha256) · [解压试跑记录](B3-B4-Verified-20260912-v3.validation.json)
+
+本次新增已验证的“续策计算复用”代码、原始数据、方案比较、图表与审计记录。
+研究候选组合版 `both` 相对原 `d2_50` 的独立串行程序耗时降低 **32.81%**，
+700对新场景与84对压力场景的动作和模拟费用一致。这是程序计算加速，
+不是机器狗任务时间降低32.81%；日常默认继续为第三问 `bounded`、第四问 `exact`。
+
+完整解压后，Windows 先运行 `Install-Windows.cmd`，再运行 `Run-Q3-Windows.cmd` 或 `Run-Q4-Windows.cmd`。
+macOS 在终端执行 `bash Install-macOS.command`，再执行 `bash Run-Q3-macOS.command` 或 `bash Run-Q4-macOS.command`。
+需安装 Python（推荐3.12），首次安装依赖需要联网。macOS尚未实机验证。
+
+计算加速研究入口及原实现对照（替换为安装生成的虚拟环境Python）：
+
+```sh
+python run_reuse_model.py --strategy recommended --seed 42 --count 13
+python run_reuse_model.py --strategy original --seed 42 --count 13
+```
+
+包内 `output/续策计算复用实验/README.md` 提供完整方案和验证依据。
+源码基于提交 `8646a4fa`；仅纳入已提交并验证的版本，不包含尚未完成验证的残差预测实验。
+已在Windows解压验证全部文件与三轮研究源码哈希，完成两问同种子旧版/推荐版试跑、
+局部续策候选回放，以及计算复用原版/组合版回放；后两者动作哈希、模拟费用和清除数量一致。
+v3使用独立文件名，以下旧包及其历史记录保留。
+
+## v2历史发布记录
+
+**历史下载：[Windows / macOS 通用 v2 ZIP](B3-B4-Verified-20260912-v2.zip?raw=true)**（约 7.40 MB）。
 [SHA-256](B3-B4-Verified-20260912-v2.sha256) · [解压试跑记录](B3-B4-Verified-20260912-v2.validation.json)
 
 第三问默认 `bounded`，第四问默认 `exact`。本次另外打包，不覆盖旧版。
