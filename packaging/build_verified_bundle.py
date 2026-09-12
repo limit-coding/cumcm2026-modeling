@@ -34,6 +34,10 @@ def main():
              'output/科研迁移稳定性实验/results/final_decision.json'}
     for d in dirs:
         decision = json.loads(read(d+'/results/decision.json'))
+        choice = decision['recommended']
+        gates = decision.get('gates', decision.get('lanes', {}).get(choice, {}).get('gates', {}))
+        if not decision.get('adopt') or not gates or not all(gates.values()):
+            raise RuntimeError('Default policy has not passed all adoption gates: '+d)
         paths.update(decision['hashes'])
         paths.update(d+'/'+p for p in ['results/decision.json', 'results/frozen.json', 'results/selected.json',
                                      'canonical_source_hashes.json'])
@@ -204,8 +208,23 @@ Windows另有 `Run-Q4-Cross-Candidate-Windows.cmd`，macOS另有
 '''
         extras['Run-Q4-Cross-Candidate-Windows.cmd'] = extras['Run-Q4-Windows.cmd'].replace('launch.py --mode 4','launch.py --mode 4 --candidate')
         extras['Run-Q4-Cross-Candidate-macOS.command'] = extras['Run-Q4-macOS.command'].replace('launch.py --mode 4','launch.py --mode 4 --candidate')
+    if not args.include_research:
+        # Stable packages expose only adopted defaults and their original controls.
+        extras['launch.py'] = extras['launch.py'].replace(
+            "    ap.add_argument('--candidate', action='store_true', help='Run the latest Q4 cross-channel research candidate')\n", '')
+        extras['launch.py'] = extras['launch.py'].replace(
+            "    if a.candidate and (a.mode!=4 or a.compare or a.check):\n"
+            "        ap.error('--candidate requires --mode 4 and cannot be combined with --compare or --check')\n", '')
+        extras['launch.py'] = extras['launch.py'].replace(
+            "    if a.candidate:\n"
+            "        subprocess.run([sys.executable,'-X','utf8',str(ROOT/'run_cross_model.py'),'--strategy','j1_w100',*args],cwd=ROOT,check=True)\n"
+            "    elif a.compare:\n", "    if a.compare:\n")
+        assert '--candidate' not in extras['launch.py'] and 'a.candidate' not in extras['launch.py']
+        extras['README.md'] += '\n本包为 stable 发布：只提供已通过采纳条件的 bounded/exact 默认及旧版对照入口。它与撤回v5前的仓库默认算法相同，不是新的性能升级；未完成独立复核的跨频道候选不作为本包入口。\n'
     files.update({p:s.encode('utf-8') for p,s in extras.items()})
-    manifest = dict(source_commit=ref, files={p:hashlib.sha256(b).hexdigest() for p,b in sorted(files.items())})
+    manifest = dict(source_commit=ref, channel='research' if args.include_research else 'stable',
+                    defaults={'q3':'bounded','q4':'exact'},
+                    files={p:hashlib.sha256(b).hexdigest() for p,b in sorted(files.items())})
     files['MANIFEST.json'] = json.dumps(manifest,ensure_ascii=False,indent=2).encode('utf-8')
     OUT.mkdir(exist_ok=True)
     target=OUT/(name+'.zip')
