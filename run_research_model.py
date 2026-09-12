@@ -27,6 +27,14 @@ def main():
         spec=importlib.util.spec_from_file_location('transfer_experiment',here/'experiment.py')
         module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
         execute=module.execute;result_folder=here/'results'
+    elif args.mode==4 and not args.baseline:
+        from released_q4_redesign import recommendation as redesign_recommendation
+        variant=redesign_recommendation()
+        here=ROOT/'output/第四问结构优化实验'
+        sys.path.insert(0,str(here))
+        spec=importlib.util.spec_from_file_location('redesign_experiment',here/'experiment.py')
+        module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+        execute=module.execute;result_folder=here/'results'
     else:
         variant=('guarded_all' if args.mode==3 else 'q4_original') if args.baseline else recommendation(args.mode)
     # Count and directional profile configure only the evaluator, not the policy.
