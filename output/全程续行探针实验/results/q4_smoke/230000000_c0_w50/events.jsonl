@@ -1,0 +1,819 @@
+{"kind": "request", "path": "/enter", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-1"}, "monotonic_s": 297654.0642451}
+{"kind": "attempt", "request_id": "research-1", "attempt": 0, "monotonic_s": 297654.0642465}
+{"kind": "response", "path": "/enter", "request_id": "research-1", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227244, "virtual_time_s": 0.0, "max_virtual_duration_s": 360000, "max_real_duration_s": 1200, "remaining_real_duration_s": 1200}, "monotonic_s": 297654.0643265}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-2", "position": {"x": 0.0, "y": 0.0}, "channel": 1}, "monotonic_s": 297654.1336605}
+{"kind": "attempt", "request_id": "research-2", "attempt": 0, "monotonic_s": 297654.1336628}
+{"kind": "response", "path": "/measure", "request_id": "research-2", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227313, "virtual_time_s": 5.0, "measure_result": "direction", "svd_deg": 325.31}, "monotonic_s": 297654.133798}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-3", "position": {"x": 0.0, "y": 0.0}, "channel": 2}, "monotonic_s": 297654.155978}
+{"kind": "attempt", "request_id": "research-3", "attempt": 0, "monotonic_s": 297654.1559793}
+{"kind": "response", "path": "/measure", "request_id": "research-3", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227336, "virtual_time_s": 11.0, "measure_result": "direction", "svd_deg": 81.81}, "monotonic_s": 297654.156098}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-4", "position": {"x": 0.0, "y": 0.0}, "channel": 3}, "monotonic_s": 297654.1569417}
+{"kind": "attempt", "request_id": "research-4", "attempt": 0, "monotonic_s": 297654.1569424}
+{"kind": "response", "path": "/measure", "request_id": "research-4", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227337, "virtual_time_s": 17.0, "measure_result": "no_signal"}, "monotonic_s": 297654.1570096}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-5", "position": {"x": 0.0, "y": 0.0}, "channel": 4}, "monotonic_s": 297654.1570313}
+{"kind": "attempt", "request_id": "research-5", "attempt": 0, "monotonic_s": 297654.1570319}
+{"kind": "response", "path": "/measure", "request_id": "research-5", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227337, "virtual_time_s": 23.0, "measure_result": "no_signal"}, "monotonic_s": 297654.1570846}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-6", "position": {"x": 0.0, "y": 0.0}, "channel": 5}, "monotonic_s": 297654.1571024}
+{"kind": "attempt", "request_id": "research-6", "attempt": 0, "monotonic_s": 297654.1571029}
+{"kind": "response", "path": "/measure", "request_id": "research-6", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227337, "virtual_time_s": 29.0, "measure_result": "no_signal"}, "monotonic_s": 297654.1571647}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-7", "position": {"x": 0.0, "y": 0.0}, "channel": 6}, "monotonic_s": 297654.1571819}
+{"kind": "attempt", "request_id": "research-7", "attempt": 0, "monotonic_s": 297654.1571824}
+{"kind": "response", "path": "/measure", "request_id": "research-7", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227337, "virtual_time_s": 35.0, "measure_result": "direction", "svd_deg": 114.4}, "monotonic_s": 297654.1572347}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-8", "position": {"x": 0.0, "y": 0.0}, "channel": 7}, "monotonic_s": 297654.1579825}
+{"kind": "attempt", "request_id": "research-8", "attempt": 0, "monotonic_s": 297654.1579831}
+{"kind": "response", "path": "/measure", "request_id": "research-8", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227338, "virtual_time_s": 41.0, "measure_result": "direction", "svd_deg": 222.78}, "monotonic_s": 297654.1580401}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-9", "position": {"x": 0.0, "y": 0.0}, "channel": 8}, "monotonic_s": 297654.1588032}
+{"kind": "attempt", "request_id": "research-9", "attempt": 0, "monotonic_s": 297654.1588039}
+{"kind": "response", "path": "/measure", "request_id": "research-9", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227338, "virtual_time_s": 47.0, "measure_result": "no_signal"}, "monotonic_s": 297654.1588592}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-10", "position": {"x": 0.0, "y": 0.0}, "channel": 9}, "monotonic_s": 297654.1588774}
+{"kind": "attempt", "request_id": "research-10", "attempt": 0, "monotonic_s": 297654.158878}
+{"kind": "response", "path": "/measure", "request_id": "research-10", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227338, "virtual_time_s": 53.0, "measure_result": "no_signal"}, "monotonic_s": 297654.1589232}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-11", "position": {"x": 0.0, "y": 0.0}, "channel": 10}, "monotonic_s": 297654.1589386}
+{"kind": "attempt", "request_id": "research-11", "attempt": 0, "monotonic_s": 297654.1589391}
+{"kind": "response", "path": "/measure", "request_id": "research-11", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227338, "virtual_time_s": 59.0, "measure_result": "no_signal"}, "monotonic_s": 297654.1589815}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-12", "position": {"x": 0.0, "y": 0.0}, "channel": 11}, "monotonic_s": 297654.1589965}
+{"kind": "attempt", "request_id": "research-12", "attempt": 0, "monotonic_s": 297654.1589969}
+{"kind": "response", "path": "/measure", "request_id": "research-12", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227339, "virtual_time_s": 65.0, "measure_result": "no_signal"}, "monotonic_s": 297654.1590389}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-13", "position": {"x": 0.0, "y": 0.0}, "channel": 12}, "monotonic_s": 297654.1590542}
+{"kind": "attempt", "request_id": "research-13", "attempt": 0, "monotonic_s": 297654.1590547}
+{"kind": "response", "path": "/measure", "request_id": "research-13", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227339, "virtual_time_s": 71.0, "measure_result": "direction", "svd_deg": 89.33}, "monotonic_s": 297654.1591018}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-14", "position": {"x": 0.0, "y": 0.0}, "channel": 13}, "monotonic_s": 297654.1600231}
+{"kind": "attempt", "request_id": "research-14", "attempt": 0, "monotonic_s": 297654.1600239}
+{"kind": "response", "path": "/measure", "request_id": "research-14", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227340, "virtual_time_s": 77.0, "measure_result": "no_signal"}, "monotonic_s": 297654.1601012}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-15", "position": {"x": 0.0, "y": 0.0}, "channel": 14}, "monotonic_s": 297654.1601228}
+{"kind": "attempt", "request_id": "research-15", "attempt": 0, "monotonic_s": 297654.1601234}
+{"kind": "response", "path": "/measure", "request_id": "research-15", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227340, "virtual_time_s": 83.0, "measure_result": "direction", "svd_deg": 323.54}, "monotonic_s": 297654.1601852}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-16", "position": {"x": 0.0, "y": 0.0}, "channel": 15}, "monotonic_s": 297654.1609982}
+{"kind": "attempt", "request_id": "research-16", "attempt": 0, "monotonic_s": 297654.1609989}
+{"kind": "response", "path": "/measure", "request_id": "research-16", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227341, "virtual_time_s": 89.0, "measure_result": "no_signal"}, "monotonic_s": 297654.1610585}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-17", "position": {"x": 0.0, "y": 0.0}, "channel": 16}, "monotonic_s": 297654.161078}
+{"kind": "attempt", "request_id": "research-17", "attempt": 0, "monotonic_s": 297654.1610785}
+{"kind": "response", "path": "/measure", "request_id": "research-17", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227341, "virtual_time_s": 95.0, "measure_result": "no_signal"}, "monotonic_s": 297654.161127}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-18", "position": {"x": 0.0, "y": 0.0}, "channel": 17}, "monotonic_s": 297654.1611429}
+{"kind": "attempt", "request_id": "research-18", "attempt": 0, "monotonic_s": 297654.1611433}
+{"kind": "response", "path": "/measure", "request_id": "research-18", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227341, "virtual_time_s": 101.0, "measure_result": "no_signal"}, "monotonic_s": 297654.1611917}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-19", "position": {"x": 0.0, "y": 0.0}, "channel": 18}, "monotonic_s": 297654.1612084}
+{"kind": "attempt", "request_id": "research-19", "attempt": 0, "monotonic_s": 297654.1612089}
+{"kind": "response", "path": "/measure", "request_id": "research-19", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227341, "virtual_time_s": 107.0, "measure_result": "no_signal"}, "monotonic_s": 297654.161251}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-20", "position": {"x": 0.0, "y": 0.0}, "channel": 19}, "monotonic_s": 297654.1612675}
+{"kind": "attempt", "request_id": "research-20", "attempt": 0, "monotonic_s": 297654.1612679}
+{"kind": "response", "path": "/measure", "request_id": "research-20", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227341, "virtual_time_s": 113.0, "measure_result": "no_signal"}, "monotonic_s": 297654.1613106}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-21", "position": {"x": 0.0, "y": 0.0}, "channel": 20}, "monotonic_s": 297654.1613259}
+{"kind": "attempt", "request_id": "research-21", "attempt": 0, "monotonic_s": 297654.1613263}
+{"kind": "response", "path": "/measure", "request_id": "research-21", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227341, "virtual_time_s": 119.0, "measure_result": "no_signal"}, "monotonic_s": 297654.1613669}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-22", "position": {"x": -458.4111662241473, "y": -388.202786036006}, "channel": 7}, "monotonic_s": 297654.18949}
+{"kind": "attempt", "request_id": "research-22", "attempt": 0, "monotonic_s": 297654.1894912}
+{"kind": "response", "path": "/measure", "request_id": "research-22", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227369, "virtual_time_s": 245.140285, "measure_result": "direction", "svd_deg": 228.47}, "monotonic_s": 297654.1896579}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-23", "position": {"x": -605.11761908368, "y": -569.2284078079753}, "channel": 7}, "monotonic_s": 297654.2369763}
+{"kind": "attempt", "request_id": "research-23", "attempt": 0, "monotonic_s": 297654.2369776}
+{"kind": "response", "path": "/measure", "request_id": "research-23", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227417, "virtual_time_s": 296.742027, "measure_result": "direction", "svd_deg": 211.45}, "monotonic_s": 297654.2370798}
+{"kind": "request", "path": "/clear", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-24", "position": {"x": -634.9310393805654, "y": -588.188822112746}, "channel": 7}, "monotonic_s": 297654.2495316}
+{"kind": "attempt", "request_id": "research-24", "attempt": 0, "monotonic_s": 297654.2495327}
+{"kind": "response", "path": "/clear", "request_id": "research-24", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227429, "virtual_time_s": 308.808391, "clear_result": "success"}, "monotonic_s": 297654.2496316}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-25", "position": {"x": -703.5712472806149, "y": -703.5712472806147}, "channel": 3}, "monotonic_s": 297654.2605798}
+{"kind": "attempt", "request_id": "research-25", "attempt": 0, "monotonic_s": 297654.2605809}
+{"kind": "response", "path": "/measure", "request_id": "research-25", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227440, "virtual_time_s": 341.659523, "measure_result": "no_signal"}, "monotonic_s": 297654.260689}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-26", "position": {"x": -703.5712472806149, "y": -703.5712472806147}, "channel": 4}, "monotonic_s": 297654.2607319}
+{"kind": "attempt", "request_id": "research-26", "attempt": 0, "monotonic_s": 297654.2607326}
+{"kind": "response", "path": "/measure", "request_id": "research-26", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227440, "virtual_time_s": 347.659523, "measure_result": "no_signal"}, "monotonic_s": 297654.2607939}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-27", "position": {"x": -703.5712472806149, "y": -703.5712472806147}, "channel": 5}, "monotonic_s": 297654.2608143}
+{"kind": "attempt", "request_id": "research-27", "attempt": 0, "monotonic_s": 297654.2608149}
+{"kind": "response", "path": "/measure", "request_id": "research-27", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227440, "virtual_time_s": 353.659523, "measure_result": "no_signal"}, "monotonic_s": 297654.2608722}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-28", "position": {"x": -703.5712472806149, "y": -703.5712472806147}, "channel": 8}, "monotonic_s": 297654.26089}
+{"kind": "attempt", "request_id": "research-28", "attempt": 0, "monotonic_s": 297654.2608905}
+{"kind": "response", "path": "/measure", "request_id": "research-28", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227440, "virtual_time_s": 359.659523, "measure_result": "no_signal"}, "monotonic_s": 297654.260945}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-29", "position": {"x": -703.5712472806149, "y": -703.5712472806147}, "channel": 9}, "monotonic_s": 297654.2609628}
+{"kind": "attempt", "request_id": "research-29", "attempt": 0, "monotonic_s": 297654.2609633}
+{"kind": "response", "path": "/measure", "request_id": "research-29", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227441, "virtual_time_s": 365.659523, "measure_result": "no_signal"}, "monotonic_s": 297654.2610101}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-30", "position": {"x": -703.5712472806149, "y": -703.5712472806147}, "channel": 10}, "monotonic_s": 297654.2610259}
+{"kind": "attempt", "request_id": "research-30", "attempt": 0, "monotonic_s": 297654.2610264}
+{"kind": "response", "path": "/measure", "request_id": "research-30", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227441, "virtual_time_s": 371.659523, "measure_result": "no_signal"}, "monotonic_s": 297654.261081}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-31", "position": {"x": -703.5712472806149, "y": -703.5712472806147}, "channel": 11}, "monotonic_s": 297654.2610963}
+{"kind": "attempt", "request_id": "research-31", "attempt": 0, "monotonic_s": 297654.2610968}
+{"kind": "response", "path": "/measure", "request_id": "research-31", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227441, "virtual_time_s": 377.659523, "measure_result": "no_signal"}, "monotonic_s": 297654.2611421}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-32", "position": {"x": -703.5712472806149, "y": -703.5712472806147}, "channel": 13}, "monotonic_s": 297654.2611572}
+{"kind": "attempt", "request_id": "research-32", "attempt": 0, "monotonic_s": 297654.2611577}
+{"kind": "response", "path": "/measure", "request_id": "research-32", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227441, "virtual_time_s": 383.659523, "measure_result": "no_signal"}, "monotonic_s": 297654.2612044}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-33", "position": {"x": -703.5712472806149, "y": -703.5712472806147}, "channel": 15}, "monotonic_s": 297654.2612194}
+{"kind": "attempt", "request_id": "research-33", "attempt": 0, "monotonic_s": 297654.2612198}
+{"kind": "response", "path": "/measure", "request_id": "research-33", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227441, "virtual_time_s": 389.659523, "measure_result": "no_signal"}, "monotonic_s": 297654.261265}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-34", "position": {"x": -703.5712472806149, "y": -703.5712472806147}, "channel": 16}, "monotonic_s": 297654.2612814}
+{"kind": "attempt", "request_id": "research-34", "attempt": 0, "monotonic_s": 297654.2612819}
+{"kind": "response", "path": "/measure", "request_id": "research-34", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227441, "virtual_time_s": 395.659523, "measure_result": "no_signal"}, "monotonic_s": 297654.2613256}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-35", "position": {"x": -703.5712472806149, "y": -703.5712472806147}, "channel": 17}, "monotonic_s": 297654.2613402}
+{"kind": "attempt", "request_id": "research-35", "attempt": 0, "monotonic_s": 297654.2613407}
+{"kind": "response", "path": "/measure", "request_id": "research-35", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227441, "virtual_time_s": 401.659523, "measure_result": "direction", "svd_deg": 300.9}, "monotonic_s": 297654.2613963}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-36", "position": {"x": -703.5712472806149, "y": -703.5712472806147}, "channel": 18}, "monotonic_s": 297654.262235}
+{"kind": "attempt", "request_id": "research-36", "attempt": 0, "monotonic_s": 297654.2622356}
+{"kind": "response", "path": "/measure", "request_id": "research-36", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227442, "virtual_time_s": 407.659523, "measure_result": "no_signal"}, "monotonic_s": 297654.2622927}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-37", "position": {"x": -703.5712472806149, "y": -703.5712472806147}, "channel": 19}, "monotonic_s": 297654.2623116}
+{"kind": "attempt", "request_id": "research-37", "attempt": 0, "monotonic_s": 297654.2623124}
+{"kind": "response", "path": "/measure", "request_id": "research-37", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227442, "virtual_time_s": 413.659523, "measure_result": "no_signal"}, "monotonic_s": 297654.2623637}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-38", "position": {"x": -703.5712472806149, "y": -703.5712472806147}, "channel": 20}, "monotonic_s": 297654.2623798}
+{"kind": "attempt", "request_id": "research-38", "attempt": 0, "monotonic_s": 297654.2623804}
+{"kind": "response", "path": "/measure", "request_id": "research-38", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227442, "virtual_time_s": 419.659523, "measure_result": "no_signal"}, "monotonic_s": 297654.2624264}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-39", "position": {"x": -995.0, "y": 1.2185235651516165e-13}, "channel": 20}, "monotonic_s": 297654.2713356}
+{"kind": "attempt", "request_id": "research-39", "attempt": 0, "monotonic_s": 297654.2713368}
+{"kind": "response", "path": "/measure", "request_id": "research-39", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227451, "virtual_time_s": 576.967529, "measure_result": "no_signal"}, "monotonic_s": 297654.2714834}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-40", "position": {"x": -995.0, "y": 1.2185235651516165e-13}, "channel": 3}, "monotonic_s": 297654.2715327}
+{"kind": "attempt", "request_id": "research-40", "attempt": 0, "monotonic_s": 297654.2715335}
+{"kind": "response", "path": "/measure", "request_id": "research-40", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227451, "virtual_time_s": 582.967529, "measure_result": "no_signal"}, "monotonic_s": 297654.271601}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-41", "position": {"x": -995.0, "y": 1.2185235651516165e-13}, "channel": 4}, "monotonic_s": 297654.2716217}
+{"kind": "attempt", "request_id": "research-41", "attempt": 0, "monotonic_s": 297654.2716223}
+{"kind": "response", "path": "/measure", "request_id": "research-41", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227451, "virtual_time_s": 588.967529, "measure_result": "no_signal"}, "monotonic_s": 297654.2716758}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-42", "position": {"x": -995.0, "y": 1.2185235651516165e-13}, "channel": 5}, "monotonic_s": 297654.2716934}
+{"kind": "attempt", "request_id": "research-42", "attempt": 0, "monotonic_s": 297654.271694}
+{"kind": "response", "path": "/measure", "request_id": "research-42", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227451, "virtual_time_s": 594.967529, "measure_result": "no_signal"}, "monotonic_s": 297654.2717522}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-43", "position": {"x": -995.0, "y": 1.2185235651516165e-13}, "channel": 8}, "monotonic_s": 297654.2717705}
+{"kind": "attempt", "request_id": "research-43", "attempt": 0, "monotonic_s": 297654.271771}
+{"kind": "response", "path": "/measure", "request_id": "research-43", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227451, "virtual_time_s": 600.967529, "measure_result": "no_signal"}, "monotonic_s": 297654.2718209}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-44", "position": {"x": -995.0, "y": 1.2185235651516165e-13}, "channel": 9}, "monotonic_s": 297654.2718385}
+{"kind": "attempt", "request_id": "research-44", "attempt": 0, "monotonic_s": 297654.271839}
+{"kind": "response", "path": "/measure", "request_id": "research-44", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227451, "virtual_time_s": 606.967529, "measure_result": "no_signal"}, "monotonic_s": 297654.2718869}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-45", "position": {"x": -995.0, "y": 1.2185235651516165e-13}, "channel": 10}, "monotonic_s": 297654.2719033}
+{"kind": "attempt", "request_id": "research-45", "attempt": 0, "monotonic_s": 297654.2719039}
+{"kind": "response", "path": "/measure", "request_id": "research-45", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227451, "virtual_time_s": 612.967529, "measure_result": "no_signal"}, "monotonic_s": 297654.2719518}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-46", "position": {"x": -995.0, "y": 1.2185235651516165e-13}, "channel": 11}, "monotonic_s": 297654.2719675}
+{"kind": "attempt", "request_id": "research-46", "attempt": 0, "monotonic_s": 297654.271968}
+{"kind": "response", "path": "/measure", "request_id": "research-46", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227452, "virtual_time_s": 618.967529, "measure_result": "no_signal"}, "monotonic_s": 297654.2720152}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-47", "position": {"x": -995.0, "y": 1.2185235651516165e-13}, "channel": 13}, "monotonic_s": 297654.2720303}
+{"kind": "attempt", "request_id": "research-47", "attempt": 0, "monotonic_s": 297654.2720308}
+{"kind": "response", "path": "/measure", "request_id": "research-47", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227452, "virtual_time_s": 624.967529, "measure_result": "no_signal"}, "monotonic_s": 297654.2720761}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-48", "position": {"x": -995.0, "y": 1.2185235651516165e-13}, "channel": 15}, "monotonic_s": 297654.2720914}
+{"kind": "attempt", "request_id": "research-48", "attempt": 0, "monotonic_s": 297654.2720919}
+{"kind": "response", "path": "/measure", "request_id": "research-48", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227452, "virtual_time_s": 630.967529, "measure_result": "no_signal"}, "monotonic_s": 297654.2721387}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-49", "position": {"x": -995.0, "y": 1.2185235651516165e-13}, "channel": 16}, "monotonic_s": 297654.2721528}
+{"kind": "attempt", "request_id": "research-49", "attempt": 0, "monotonic_s": 297654.2721533}
+{"kind": "response", "path": "/measure", "request_id": "research-49", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227452, "virtual_time_s": 636.967529, "measure_result": "no_signal"}, "monotonic_s": 297654.2721982}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-50", "position": {"x": -995.0, "y": 1.2185235651516165e-13}, "channel": 18}, "monotonic_s": 297654.27222}
+{"kind": "attempt", "request_id": "research-50", "attempt": 0, "monotonic_s": 297654.2722205}
+{"kind": "response", "path": "/measure", "request_id": "research-50", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227452, "virtual_time_s": 642.967529, "measure_result": "no_signal"}, "monotonic_s": 297654.2722698}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-51", "position": {"x": -995.0, "y": 1.2185235651516165e-13}, "channel": 19}, "monotonic_s": 297654.2722855}
+{"kind": "attempt", "request_id": "research-51", "attempt": 0, "monotonic_s": 297654.272286}
+{"kind": "response", "path": "/measure", "request_id": "research-51", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227452, "virtual_time_s": 648.967529, "measure_result": "no_signal"}, "monotonic_s": 297654.2723327}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-52", "position": {"x": -995.0, "y": 1.2185235651516165e-13}, "channel": 6}, "monotonic_s": 297654.2733329}
+{"kind": "attempt", "request_id": "research-52", "attempt": 0, "monotonic_s": 297654.2733335}
+{"kind": "response", "path": "/measure", "request_id": "research-52", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227453, "virtual_time_s": 654.967529, "measure_result": "direction", "svd_deg": 50.64}, "monotonic_s": 297654.2734089}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-53", "position": {"x": -703.5712472806147, "y": 703.5712472806148}, "channel": 3}, "monotonic_s": 297654.2814642}
+{"kind": "attempt", "request_id": "research-53", "attempt": 0, "monotonic_s": 297654.2814652}
+{"kind": "response", "path": "/measure", "request_id": "research-53", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227461, "virtual_time_s": 813.275535, "measure_result": "no_signal"}, "monotonic_s": 297654.2815744}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-54", "position": {"x": -703.5712472806147, "y": 703.5712472806148}, "channel": 4}, "monotonic_s": 297654.2816774}
+{"kind": "attempt", "request_id": "research-54", "attempt": 0, "monotonic_s": 297654.281678}
+{"kind": "response", "path": "/measure", "request_id": "research-54", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227461, "virtual_time_s": 819.275535, "measure_result": "no_signal"}, "monotonic_s": 297654.2817397}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-55", "position": {"x": -703.5712472806147, "y": 703.5712472806148}, "channel": 5}, "monotonic_s": 297654.2817594}
+{"kind": "attempt", "request_id": "research-55", "attempt": 0, "monotonic_s": 297654.2817599}
+{"kind": "response", "path": "/measure", "request_id": "research-55", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227461, "virtual_time_s": 825.275535, "measure_result": "no_signal"}, "monotonic_s": 297654.2818145}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-56", "position": {"x": -703.5712472806147, "y": 703.5712472806148}, "channel": 8}, "monotonic_s": 297654.2818325}
+{"kind": "attempt", "request_id": "research-56", "attempt": 0, "monotonic_s": 297654.2818331}
+{"kind": "response", "path": "/measure", "request_id": "research-56", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227461, "virtual_time_s": 831.275535, "measure_result": "no_signal"}, "monotonic_s": 297654.2818804}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-57", "position": {"x": -703.5712472806147, "y": 703.5712472806148}, "channel": 9}, "monotonic_s": 297654.281897}
+{"kind": "attempt", "request_id": "research-57", "attempt": 0, "monotonic_s": 297654.2818975}
+{"kind": "response", "path": "/measure", "request_id": "research-57", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227461, "virtual_time_s": 837.275535, "measure_result": "no_signal"}, "monotonic_s": 297654.2819441}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-58", "position": {"x": -703.5712472806147, "y": 703.5712472806148}, "channel": 10}, "monotonic_s": 297654.2819601}
+{"kind": "attempt", "request_id": "research-58", "attempt": 0, "monotonic_s": 297654.2819606}
+{"kind": "response", "path": "/measure", "request_id": "research-58", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227462, "virtual_time_s": 843.275535, "measure_result": "no_signal"}, "monotonic_s": 297654.2820061}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-59", "position": {"x": -703.5712472806147, "y": 703.5712472806148}, "channel": 11}, "monotonic_s": 297654.2820213}
+{"kind": "attempt", "request_id": "research-59", "attempt": 0, "monotonic_s": 297654.2820218}
+{"kind": "response", "path": "/measure", "request_id": "research-59", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227462, "virtual_time_s": 849.275535, "measure_result": "no_signal"}, "monotonic_s": 297654.2820671}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-60", "position": {"x": -703.5712472806147, "y": 703.5712472806148}, "channel": 13}, "monotonic_s": 297654.2820828}
+{"kind": "attempt", "request_id": "research-60", "attempt": 0, "monotonic_s": 297654.2820833}
+{"kind": "response", "path": "/measure", "request_id": "research-60", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227462, "virtual_time_s": 855.275535, "measure_result": "no_signal"}, "monotonic_s": 297654.2821263}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-61", "position": {"x": -703.5712472806147, "y": 703.5712472806148}, "channel": 15}, "monotonic_s": 297654.282141}
+{"kind": "attempt", "request_id": "research-61", "attempt": 0, "monotonic_s": 297654.2821415}
+{"kind": "response", "path": "/measure", "request_id": "research-61", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227462, "virtual_time_s": 861.275535, "measure_result": "no_signal"}, "monotonic_s": 297654.2821838}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-62", "position": {"x": -703.5712472806147, "y": 703.5712472806148}, "channel": 16}, "monotonic_s": 297654.2821981}
+{"kind": "attempt", "request_id": "research-62", "attempt": 0, "monotonic_s": 297654.2821986}
+{"kind": "response", "path": "/measure", "request_id": "research-62", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227462, "virtual_time_s": 867.275535, "measure_result": "no_signal"}, "monotonic_s": 297654.2822409}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-63", "position": {"x": -703.5712472806147, "y": 703.5712472806148}, "channel": 18}, "monotonic_s": 297654.282255}
+{"kind": "attempt", "request_id": "research-63", "attempt": 0, "monotonic_s": 297654.2822555}
+{"kind": "response", "path": "/measure", "request_id": "research-63", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227462, "virtual_time_s": 873.275535, "measure_result": "no_signal"}, "monotonic_s": 297654.2822975}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-64", "position": {"x": -703.5712472806147, "y": 703.5712472806148}, "channel": 19}, "monotonic_s": 297654.2823118}
+{"kind": "attempt", "request_id": "research-64", "attempt": 0, "monotonic_s": 297654.2823122}
+{"kind": "response", "path": "/measure", "request_id": "research-64", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227462, "virtual_time_s": 879.275535, "measure_result": "no_signal"}, "monotonic_s": 297654.2823549}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-65", "position": {"x": -703.5712472806147, "y": 703.5712472806148}, "channel": 20}, "monotonic_s": 297654.2823692}
+{"kind": "attempt", "request_id": "research-65", "attempt": 0, "monotonic_s": 297654.2823697}
+{"kind": "response", "path": "/measure", "request_id": "research-65", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227462, "virtual_time_s": 885.275535, "measure_result": "no_signal"}, "monotonic_s": 297654.2824136}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-66", "position": {"x": -703.5712472806147, "y": 703.5712472806148}, "channel": 2}, "monotonic_s": 297654.2850279}
+{"kind": "attempt", "request_id": "research-66", "attempt": 0, "monotonic_s": 297654.2850291}
+{"kind": "response", "path": "/measure", "request_id": "research-66", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227465, "virtual_time_s": 891.275535, "measure_result": "direction", "svd_deg": 16.0}, "monotonic_s": 297654.2851434}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-67", "position": {"x": -703.5712472806147, "y": 703.5712472806148}, "channel": 12}, "monotonic_s": 297654.2860122}
+{"kind": "attempt", "request_id": "research-67", "attempt": 0, "monotonic_s": 297654.2860131}
+{"kind": "response", "path": "/measure", "request_id": "research-67", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227466, "virtual_time_s": 897.275535, "measure_result": "direction", "svd_deg": 359.13}, "monotonic_s": 297654.2861019}
+{"kind": "request", "path": "/clear", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-68", "position": {"x": -354.18707324448246, "y": 781.9561543004941}, "channel": 6}, "monotonic_s": 297654.2962131}
+{"kind": "attempt", "request_id": "research-68", "attempt": 0, "monotonic_s": 297654.2962141}
+{"kind": "response", "path": "/clear", "request_id": "research-68", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227476, "virtual_time_s": 973.889359, "clear_result": "success"}, "monotonic_s": 297654.2963124}
+{"kind": "request", "path": "/clear", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-69", "position": {"x": 5.071484884086779, "y": 693.0267120753408}, "channel": 12}, "monotonic_s": 297654.3053717}
+{"kind": "attempt", "request_id": "research-69", "attempt": 0, "monotonic_s": 297654.3053728}
+{"kind": "response", "path": "/clear", "request_id": "research-69", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227485, "virtual_time_s": 1052.909669, "clear_result": "success"}, "monotonic_s": 297654.305474}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-70", "position": {"x": 6.092617825758082e-14, "y": 995.0}, "channel": 3}, "monotonic_s": 297654.3121766}
+{"kind": "attempt", "request_id": "research-70", "attempt": 0, "monotonic_s": 297654.3121774}
+{"kind": "response", "path": "/measure", "request_id": "research-70", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227492, "virtual_time_s": 1119.312843, "measure_result": "no_signal"}, "monotonic_s": 297654.3122656}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-71", "position": {"x": 6.092617825758082e-14, "y": 995.0}, "channel": 4}, "monotonic_s": 297654.3123011}
+{"kind": "attempt", "request_id": "research-71", "attempt": 0, "monotonic_s": 297654.3123017}
+{"kind": "response", "path": "/measure", "request_id": "research-71", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227492, "virtual_time_s": 1125.312843, "measure_result": "no_signal"}, "monotonic_s": 297654.3123575}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-72", "position": {"x": 6.092617825758082e-14, "y": 995.0}, "channel": 5}, "monotonic_s": 297654.3123766}
+{"kind": "attempt", "request_id": "research-72", "attempt": 0, "monotonic_s": 297654.3123772}
+{"kind": "response", "path": "/measure", "request_id": "research-72", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227492, "virtual_time_s": 1131.312843, "measure_result": "no_signal"}, "monotonic_s": 297654.3124348}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-73", "position": {"x": 6.092617825758082e-14, "y": 995.0}, "channel": 8}, "monotonic_s": 297654.312452}
+{"kind": "attempt", "request_id": "research-73", "attempt": 0, "monotonic_s": 297654.3124526}
+{"kind": "response", "path": "/measure", "request_id": "research-73", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227492, "virtual_time_s": 1137.312843, "measure_result": "no_signal"}, "monotonic_s": 297654.3125001}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-74", "position": {"x": 6.092617825758082e-14, "y": 995.0}, "channel": 9}, "monotonic_s": 297654.3125165}
+{"kind": "attempt", "request_id": "research-74", "attempt": 0, "monotonic_s": 297654.312517}
+{"kind": "response", "path": "/measure", "request_id": "research-74", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227492, "virtual_time_s": 1143.312843, "measure_result": "no_signal"}, "monotonic_s": 297654.3125647}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-75", "position": {"x": 6.092617825758082e-14, "y": 995.0}, "channel": 10}, "monotonic_s": 297654.3125812}
+{"kind": "attempt", "request_id": "research-75", "attempt": 0, "monotonic_s": 297654.3125817}
+{"kind": "response", "path": "/measure", "request_id": "research-75", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227492, "virtual_time_s": 1149.312843, "measure_result": "no_signal"}, "monotonic_s": 297654.312626}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-76", "position": {"x": 6.092617825758082e-14, "y": 995.0}, "channel": 11}, "monotonic_s": 297654.3126411}
+{"kind": "attempt", "request_id": "research-76", "attempt": 0, "monotonic_s": 297654.3126416}
+{"kind": "response", "path": "/measure", "request_id": "research-76", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227492, "virtual_time_s": 1155.312843, "measure_result": "no_signal"}, "monotonic_s": 297654.3126849}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-77", "position": {"x": 6.092617825758082e-14, "y": 995.0}, "channel": 13}, "monotonic_s": 297654.3126998}
+{"kind": "attempt", "request_id": "research-77", "attempt": 0, "monotonic_s": 297654.3127003}
+{"kind": "response", "path": "/measure", "request_id": "research-77", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227492, "virtual_time_s": 1161.312843, "measure_result": "no_signal"}, "monotonic_s": 297654.3127437}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-78", "position": {"x": 6.092617825758082e-14, "y": 995.0}, "channel": 15}, "monotonic_s": 297654.3127599}
+{"kind": "attempt", "request_id": "research-78", "attempt": 0, "monotonic_s": 297654.3127604}
+{"kind": "response", "path": "/measure", "request_id": "research-78", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227492, "virtual_time_s": 1167.312843, "measure_result": "no_signal"}, "monotonic_s": 297654.3128053}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-79", "position": {"x": 6.092617825758082e-14, "y": 995.0}, "channel": 16}, "monotonic_s": 297654.3128209}
+{"kind": "attempt", "request_id": "research-79", "attempt": 0, "monotonic_s": 297654.3128214}
+{"kind": "response", "path": "/measure", "request_id": "research-79", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227492, "virtual_time_s": 1173.312843, "measure_result": "no_signal"}, "monotonic_s": 297654.3130482}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-80", "position": {"x": 6.092617825758082e-14, "y": 995.0}, "channel": 18}, "monotonic_s": 297654.3131063}
+{"kind": "attempt", "request_id": "research-80", "attempt": 0, "monotonic_s": 297654.3131075}
+{"kind": "response", "path": "/measure", "request_id": "research-80", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227493, "virtual_time_s": 1179.312843, "measure_result": "no_signal"}, "monotonic_s": 297654.3133688}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-81", "position": {"x": 6.092617825758082e-14, "y": 995.0}, "channel": 19}, "monotonic_s": 297654.3134195}
+{"kind": "attempt", "request_id": "research-81", "attempt": 0, "monotonic_s": 297654.3134207}
+{"kind": "response", "path": "/measure", "request_id": "research-81", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227493, "virtual_time_s": 1185.312843, "measure_result": "no_signal"}, "monotonic_s": 297654.31352}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-82", "position": {"x": 6.092617825758082e-14, "y": 995.0}, "channel": 20}, "monotonic_s": 297654.3135485}
+{"kind": "attempt", "request_id": "research-82", "attempt": 0, "monotonic_s": 297654.3135493}
+{"kind": "response", "path": "/measure", "request_id": "research-82", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227493, "virtual_time_s": 1191.312843, "measure_result": "no_signal"}, "monotonic_s": 297654.3136214}
+{"kind": "request", "path": "/clear", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-83", "position": {"x": 136.42470650860565, "y": 944.8970393428185}, "channel": 2}, "monotonic_s": 297654.3228098}
+{"kind": "attempt", "request_id": "research-83", "attempt": 0, "monotonic_s": 297654.3228111}
+{"kind": "response", "path": "/clear", "request_id": "research-83", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227502, "virtual_time_s": 1225.379668, "clear_result": "success"}, "monotonic_s": 297654.3229406}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-84", "position": {"x": 703.5712472806148, "y": 703.5712472806148}, "channel": 20}, "monotonic_s": 297654.328656}
+{"kind": "attempt", "request_id": "research-84", "attempt": 0, "monotonic_s": 297654.3286572}
+{"kind": "response", "path": "/measure", "request_id": "research-84", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227508, "virtual_time_s": 1353.650644, "measure_result": "no_signal"}, "monotonic_s": 297654.3287592}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-85", "position": {"x": 703.5712472806148, "y": 703.5712472806148}, "channel": 3}, "monotonic_s": 297654.3287965}
+{"kind": "attempt", "request_id": "research-85", "attempt": 0, "monotonic_s": 297654.3287971}
+{"kind": "response", "path": "/measure", "request_id": "research-85", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227508, "virtual_time_s": 1359.650644, "measure_result": "no_signal"}, "monotonic_s": 297654.3288684}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-86", "position": {"x": 703.5712472806148, "y": 703.5712472806148}, "channel": 4}, "monotonic_s": 297654.3288899}
+{"kind": "attempt", "request_id": "research-86", "attempt": 0, "monotonic_s": 297654.3288905}
+{"kind": "response", "path": "/measure", "request_id": "research-86", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227508, "virtual_time_s": 1365.650644, "measure_result": "no_signal"}, "monotonic_s": 297654.3289482}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-87", "position": {"x": 703.5712472806148, "y": 703.5712472806148}, "channel": 5}, "monotonic_s": 297654.3289671}
+{"kind": "attempt", "request_id": "research-87", "attempt": 0, "monotonic_s": 297654.3289676}
+{"kind": "response", "path": "/measure", "request_id": "research-87", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227509, "virtual_time_s": 1371.650644, "measure_result": "no_signal"}, "monotonic_s": 297654.3290207}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-88", "position": {"x": 703.5712472806148, "y": 703.5712472806148}, "channel": 8}, "monotonic_s": 297654.3290387}
+{"kind": "attempt", "request_id": "research-88", "attempt": 0, "monotonic_s": 297654.3290393}
+{"kind": "response", "path": "/measure", "request_id": "research-88", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227509, "virtual_time_s": 1377.650644, "measure_result": "no_signal"}, "monotonic_s": 297654.3290897}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-89", "position": {"x": 703.5712472806148, "y": 703.5712472806148}, "channel": 9}, "monotonic_s": 297654.3291074}
+{"kind": "attempt", "request_id": "research-89", "attempt": 0, "monotonic_s": 297654.329108}
+{"kind": "response", "path": "/measure", "request_id": "research-89", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227509, "virtual_time_s": 1383.650644, "measure_result": "no_signal"}, "monotonic_s": 297654.3291559}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-90", "position": {"x": 703.5712472806148, "y": 703.5712472806148}, "channel": 10}, "monotonic_s": 297654.3291724}
+{"kind": "attempt", "request_id": "research-90", "attempt": 0, "monotonic_s": 297654.3291729}
+{"kind": "response", "path": "/measure", "request_id": "research-90", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227509, "virtual_time_s": 1389.650644, "measure_result": "no_signal"}, "monotonic_s": 297654.3292668}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-91", "position": {"x": 703.5712472806148, "y": 703.5712472806148}, "channel": 11}, "monotonic_s": 297654.329308}
+{"kind": "attempt", "request_id": "research-91", "attempt": 0, "monotonic_s": 297654.329309}
+{"kind": "response", "path": "/measure", "request_id": "research-91", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227509, "virtual_time_s": 1395.650644, "measure_result": "no_signal"}, "monotonic_s": 297654.3293762}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-92", "position": {"x": 703.5712472806148, "y": 703.5712472806148}, "channel": 13}, "monotonic_s": 297654.3293974}
+{"kind": "attempt", "request_id": "research-92", "attempt": 0, "monotonic_s": 297654.329398}
+{"kind": "response", "path": "/measure", "request_id": "research-92", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227509, "virtual_time_s": 1401.650644, "measure_result": "direction", "svd_deg": 298.35}, "monotonic_s": 297654.3294594}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-93", "position": {"x": 703.5712472806148, "y": 703.5712472806148}, "channel": 15}, "monotonic_s": 297654.330402}
+{"kind": "attempt", "request_id": "research-93", "attempt": 0, "monotonic_s": 297654.3304028}
+{"kind": "response", "path": "/measure", "request_id": "research-93", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227510, "virtual_time_s": 1407.650644, "measure_result": "no_signal"}, "monotonic_s": 297654.3304774}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-94", "position": {"x": 703.5712472806148, "y": 703.5712472806148}, "channel": 16}, "monotonic_s": 297654.3305009}
+{"kind": "attempt", "request_id": "research-94", "attempt": 0, "monotonic_s": 297654.3305014}
+{"kind": "response", "path": "/measure", "request_id": "research-94", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227510, "virtual_time_s": 1413.650644, "measure_result": "no_signal"}, "monotonic_s": 297654.3305573}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-95", "position": {"x": 703.5712472806148, "y": 703.5712472806148}, "channel": 18}, "monotonic_s": 297654.3305753}
+{"kind": "attempt", "request_id": "research-95", "attempt": 0, "monotonic_s": 297654.3305758}
+{"kind": "response", "path": "/measure", "request_id": "research-95", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227510, "virtual_time_s": 1419.650644, "measure_result": "no_signal"}, "monotonic_s": 297654.3306261}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-96", "position": {"x": 703.5712472806148, "y": 703.5712472806148}, "channel": 19}, "monotonic_s": 297654.3306431}
+{"kind": "attempt", "request_id": "research-96", "attempt": 0, "monotonic_s": 297654.3306436}
+{"kind": "response", "path": "/measure", "request_id": "research-96", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227510, "virtual_time_s": 1425.650644, "measure_result": "no_signal"}, "monotonic_s": 297654.3306941}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-97", "position": {"x": 965.2572436120983, "y": 162.9479794392734}, "channel": 13}, "monotonic_s": 297654.3565772}
+{"kind": "attempt", "request_id": "research-97", "attempt": 0, "monotonic_s": 297654.3565788}
+{"kind": "response", "path": "/measure", "request_id": "research-97", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227536, "virtual_time_s": 1551.776091, "measure_result": "direction", "svd_deg": 300.81}, "monotonic_s": 297654.3566888}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-98", "position": {"x": 965.2572436120983, "y": 162.9479794392734}, "channel": 1}, "monotonic_s": 297654.357724}
+{"kind": "attempt", "request_id": "research-98", "attempt": 0, "monotonic_s": 297654.3577246}
+{"kind": "response", "path": "/measure", "request_id": "research-98", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227537, "virtual_time_s": 1557.776091, "measure_result": "direction", "svd_deg": 275.64}, "monotonic_s": 297654.3577999}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-99", "position": {"x": 965.2572436120983, "y": 162.9479794392734}, "channel": 14}, "monotonic_s": 297654.3583212}
+{"kind": "attempt", "request_id": "research-99", "attempt": 0, "monotonic_s": 297654.3583218}
+{"kind": "response", "path": "/measure", "request_id": "research-99", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227538, "virtual_time_s": 1563.776091, "measure_result": "direction", "svd_deg": 253.79}, "monotonic_s": 297654.3583898}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-100", "position": {"x": 995.0, "y": 0.0}, "channel": 3}, "monotonic_s": 297654.3658256}
+{"kind": "attempt", "request_id": "research-100", "attempt": 0, "monotonic_s": 297654.3658265}
+{"kind": "response", "path": "/measure", "request_id": "research-100", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227545, "virtual_time_s": 1602.904131, "measure_result": "no_signal"}, "monotonic_s": 297654.3659073}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-101", "position": {"x": 995.0, "y": 0.0}, "channel": 4}, "monotonic_s": 297654.3659401}
+{"kind": "attempt", "request_id": "research-101", "attempt": 0, "monotonic_s": 297654.3659406}
+{"kind": "response", "path": "/measure", "request_id": "research-101", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227546, "virtual_time_s": 1608.904131, "measure_result": "no_signal"}, "monotonic_s": 297654.3659908}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-102", "position": {"x": 995.0, "y": 0.0}, "channel": 5}, "monotonic_s": 297654.3660094}
+{"kind": "attempt", "request_id": "research-102", "attempt": 0, "monotonic_s": 297654.3660099}
+{"kind": "response", "path": "/measure", "request_id": "research-102", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227546, "virtual_time_s": 1614.904131, "measure_result": "no_signal"}, "monotonic_s": 297654.3660582}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-103", "position": {"x": 995.0, "y": 0.0}, "channel": 8}, "monotonic_s": 297654.3660749}
+{"kind": "attempt", "request_id": "research-103", "attempt": 0, "monotonic_s": 297654.3660755}
+{"kind": "response", "path": "/measure", "request_id": "research-103", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227546, "virtual_time_s": 1620.904131, "measure_result": "no_signal"}, "monotonic_s": 297654.3661246}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-104", "position": {"x": 995.0, "y": 0.0}, "channel": 9}, "monotonic_s": 297654.3661423}
+{"kind": "attempt", "request_id": "research-104", "attempt": 0, "monotonic_s": 297654.3661428}
+{"kind": "response", "path": "/measure", "request_id": "research-104", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227546, "virtual_time_s": 1626.904131, "measure_result": "no_signal"}, "monotonic_s": 297654.3661848}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-105", "position": {"x": 995.0, "y": 0.0}, "channel": 10}, "monotonic_s": 297654.3661995}
+{"kind": "attempt", "request_id": "research-105", "attempt": 0, "monotonic_s": 297654.3661999}
+{"kind": "response", "path": "/measure", "request_id": "research-105", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227546, "virtual_time_s": 1632.904131, "measure_result": "no_signal"}, "monotonic_s": 297654.3662461}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-106", "position": {"x": 995.0, "y": 0.0}, "channel": 11}, "monotonic_s": 297654.3662607}
+{"kind": "attempt", "request_id": "research-106", "attempt": 0, "monotonic_s": 297654.3662611}
+{"kind": "response", "path": "/measure", "request_id": "research-106", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227546, "virtual_time_s": 1638.904131, "measure_result": "no_signal"}, "monotonic_s": 297654.3663019}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-107", "position": {"x": 995.0, "y": 0.0}, "channel": 15}, "monotonic_s": 297654.3663163}
+{"kind": "attempt", "request_id": "research-107", "attempt": 0, "monotonic_s": 297654.3663169}
+{"kind": "response", "path": "/measure", "request_id": "research-107", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227546, "virtual_time_s": 1644.904131, "measure_result": "no_signal"}, "monotonic_s": 297654.3663569}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-108", "position": {"x": 995.0, "y": 0.0}, "channel": 16}, "monotonic_s": 297654.3663716}
+{"kind": "attempt", "request_id": "research-108", "attempt": 0, "monotonic_s": 297654.366372}
+{"kind": "response", "path": "/measure", "request_id": "research-108", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227546, "virtual_time_s": 1650.904131, "measure_result": "no_signal"}, "monotonic_s": 297654.3664116}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-109", "position": {"x": 995.0, "y": 0.0}, "channel": 18}, "monotonic_s": 297654.3664278}
+{"kind": "attempt", "request_id": "research-109", "attempt": 0, "monotonic_s": 297654.3664282}
+{"kind": "response", "path": "/measure", "request_id": "research-109", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227546, "virtual_time_s": 1656.904131, "measure_result": "no_signal"}, "monotonic_s": 297654.3664677}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-110", "position": {"x": 995.0, "y": 0.0}, "channel": 19}, "monotonic_s": 297654.3664827}
+{"kind": "attempt", "request_id": "research-110", "attempt": 0, "monotonic_s": 297654.3664831}
+{"kind": "response", "path": "/measure", "request_id": "research-110", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227546, "virtual_time_s": 1662.904131, "measure_result": "direction", "svd_deg": 310.32}, "monotonic_s": 297654.366532}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-111", "position": {"x": 995.0, "y": 0.0}, "channel": 20}, "monotonic_s": 297654.367566}
+{"kind": "attempt", "request_id": "research-111", "attempt": 0, "monotonic_s": 297654.367567}
+{"kind": "response", "path": "/measure", "request_id": "research-111", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227547, "virtual_time_s": 1668.904131, "measure_result": "no_signal"}, "monotonic_s": 297654.3676569}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-112", "position": {"x": 995.0, "y": 0.0}, "channel": 13}, "monotonic_s": 297654.370989}
+{"kind": "attempt", "request_id": "research-112", "attempt": 0, "monotonic_s": 297654.3709898}
+{"kind": "response", "path": "/measure", "request_id": "research-112", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227551, "virtual_time_s": 1674.904131, "measure_result": "direction", "svd_deg": 308.0}, "monotonic_s": 297654.3710694}
+{"kind": "request", "path": "/clear", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-113", "position": {"x": 755.8152902194975, "y": -558.8970525824568}, "channel": 14}, "monotonic_s": 297654.3777432}
+{"kind": "attempt", "request_id": "research-113", "attempt": 0, "monotonic_s": 297654.3777442}
+{"kind": "response", "path": "/clear", "request_id": "research-113", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227557, "virtual_time_s": 1801.489532, "clear_result": "success"}, "monotonic_s": 297654.3778335}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-114", "position": {"x": 755.8152902194975, "y": -558.8970525824568}, "channel": 13}, "monotonic_s": 297654.3785112}
+{"kind": "attempt", "request_id": "research-114", "attempt": 0, "monotonic_s": 297654.3785118}
+{"kind": "response", "path": "/measure", "request_id": "research-114", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227558, "virtual_time_s": 1806.489532, "measure_result": "direction", "svd_deg": 20.28}, "monotonic_s": 297654.3785893}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-115", "position": {"x": 755.8152902194975, "y": -558.8970525824568}, "channel": 17}, "monotonic_s": 297654.3793008}
+{"kind": "attempt", "request_id": "research-115", "attempt": 0, "monotonic_s": 297654.3793016}
+{"kind": "response", "path": "/measure", "request_id": "research-115", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227559, "virtual_time_s": 1812.489532, "measure_result": "direction", "svd_deg": 232.0}, "monotonic_s": 297654.3793872}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-116", "position": {"x": 755.8152902194975, "y": -558.8970525824568}, "channel": 19}, "monotonic_s": 297654.3802026}
+{"kind": "attempt", "request_id": "research-116", "attempt": 0, "monotonic_s": 297654.3802038}
+{"kind": "response", "path": "/measure", "request_id": "research-116", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227560, "virtual_time_s": 1818.489532, "measure_result": "direction", "svd_deg": 6.33}, "monotonic_s": 297654.3803134}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-117", "position": {"x": 703.5712472806147, "y": -703.5712472806149}, "channel": 3}, "monotonic_s": 297654.3865963}
+{"kind": "attempt", "request_id": "research-117", "attempt": 0, "monotonic_s": 297654.3865973}
+{"kind": "response", "path": "/measure", "request_id": "research-117", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227566, "virtual_time_s": 1855.253188, "measure_result": "no_signal"}, "monotonic_s": 297654.3866937}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-118", "position": {"x": 703.5712472806147, "y": -703.5712472806149}, "channel": 4}, "monotonic_s": 297654.3867263}
+{"kind": "attempt", "request_id": "research-118", "attempt": 0, "monotonic_s": 297654.3867269}
+{"kind": "response", "path": "/measure", "request_id": "research-118", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227566, "virtual_time_s": 1861.253188, "measure_result": "no_signal"}, "monotonic_s": 297654.3867839}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-119", "position": {"x": 703.5712472806147, "y": -703.5712472806149}, "channel": 5}, "monotonic_s": 297654.3868026}
+{"kind": "attempt", "request_id": "research-119", "attempt": 0, "monotonic_s": 297654.3868031}
+{"kind": "response", "path": "/measure", "request_id": "research-119", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227566, "virtual_time_s": 1867.253188, "measure_result": "no_signal"}, "monotonic_s": 297654.3868579}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-120", "position": {"x": 703.5712472806147, "y": -703.5712472806149}, "channel": 8}, "monotonic_s": 297654.3868753}
+{"kind": "attempt", "request_id": "research-120", "attempt": 0, "monotonic_s": 297654.3868758}
+{"kind": "response", "path": "/measure", "request_id": "research-120", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227566, "virtual_time_s": 1873.253188, "measure_result": "no_signal"}, "monotonic_s": 297654.3869242}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-121", "position": {"x": 703.5712472806147, "y": -703.5712472806149}, "channel": 9}, "monotonic_s": 297654.386941}
+{"kind": "attempt", "request_id": "research-121", "attempt": 0, "monotonic_s": 297654.3869415}
+{"kind": "response", "path": "/measure", "request_id": "research-121", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227567, "virtual_time_s": 1879.253188, "measure_result": "no_signal"}, "monotonic_s": 297654.3869914}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-122", "position": {"x": 703.5712472806147, "y": -703.5712472806149}, "channel": 10}, "monotonic_s": 297654.387008}
+{"kind": "attempt", "request_id": "research-122", "attempt": 0, "monotonic_s": 297654.3870085}
+{"kind": "response", "path": "/measure", "request_id": "research-122", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227567, "virtual_time_s": 1885.253188, "measure_result": "no_signal"}, "monotonic_s": 297654.3870548}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-123", "position": {"x": 703.5712472806147, "y": -703.5712472806149}, "channel": 11}, "monotonic_s": 297654.3870709}
+{"kind": "attempt", "request_id": "research-123", "attempt": 0, "monotonic_s": 297654.3870714}
+{"kind": "response", "path": "/measure", "request_id": "research-123", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227567, "virtual_time_s": 1891.253188, "measure_result": "no_signal"}, "monotonic_s": 297654.3871156}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-124", "position": {"x": 703.5712472806147, "y": -703.5712472806149}, "channel": 15}, "monotonic_s": 297654.387131}
+{"kind": "attempt", "request_id": "research-124", "attempt": 0, "monotonic_s": 297654.3871315}
+{"kind": "response", "path": "/measure", "request_id": "research-124", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227567, "virtual_time_s": 1897.253188, "measure_result": "no_signal"}, "monotonic_s": 297654.3871742}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-125", "position": {"x": 703.5712472806147, "y": -703.5712472806149}, "channel": 16}, "monotonic_s": 297654.3871886}
+{"kind": "attempt", "request_id": "research-125", "attempt": 0, "monotonic_s": 297654.3871891}
+{"kind": "response", "path": "/measure", "request_id": "research-125", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227567, "virtual_time_s": 1903.253188, "measure_result": "no_signal"}, "monotonic_s": 297654.3872308}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-126", "position": {"x": 703.5712472806147, "y": -703.5712472806149}, "channel": 18}, "monotonic_s": 297654.3872455}
+{"kind": "attempt", "request_id": "research-126", "attempt": 0, "monotonic_s": 297654.387246}
+{"kind": "response", "path": "/measure", "request_id": "research-126", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227567, "virtual_time_s": 1909.253188, "measure_result": "no_signal"}, "monotonic_s": 297654.3872951}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-127", "position": {"x": 703.5712472806147, "y": -703.5712472806149}, "channel": 20}, "monotonic_s": 297654.3873099}
+{"kind": "attempt", "request_id": "research-127", "attempt": 0, "monotonic_s": 297654.3873104}
+{"kind": "response", "path": "/measure", "request_id": "research-127", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227567, "virtual_time_s": 1915.253188, "measure_result": "no_signal"}, "monotonic_s": 297654.3873524}
+{"kind": "request", "path": "/clear", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-128", "position": {"x": 1054.2541027183324, "y": -730.5765111393748}, "channel": 1}, "monotonic_s": 297654.3965766}
+{"kind": "attempt", "request_id": "research-128", "attempt": 0, "monotonic_s": 297654.3965775}
+{"kind": "response", "path": "/clear", "request_id": "research-128", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227576, "virtual_time_s": 1990.597413, "clear_result": "success"}, "monotonic_s": 297654.3967538}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-129", "position": {"x": 1616.003403461762, "y": -933.0000000000008}, "channel": 20}, "monotonic_s": 297654.4011048}
+{"kind": "attempt", "request_id": "research-129", "attempt": 0, "monotonic_s": 297654.4011056}
+{"kind": "response", "path": "/measure", "request_id": "research-129", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227581, "virtual_time_s": 2115.018943, "measure_result": "no_signal"}, "monotonic_s": 297654.4011987}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-130", "position": {"x": 1616.003403461762, "y": -933.0000000000008}, "channel": 3}, "monotonic_s": 297654.4012312}
+{"kind": "attempt", "request_id": "research-130", "attempt": 0, "monotonic_s": 297654.4012318}
+{"kind": "response", "path": "/measure", "request_id": "research-130", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227581, "virtual_time_s": 2121.018943, "measure_result": "no_signal"}, "monotonic_s": 297654.4012913}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-131", "position": {"x": 1616.003403461762, "y": -933.0000000000008}, "channel": 4}, "monotonic_s": 297654.4013107}
+{"kind": "attempt", "request_id": "research-131", "attempt": 0, "monotonic_s": 297654.4013113}
+{"kind": "response", "path": "/measure", "request_id": "research-131", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227581, "virtual_time_s": 2127.018943, "measure_result": "no_signal"}, "monotonic_s": 297654.401364}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-132", "position": {"x": 1616.003403461762, "y": -933.0000000000008}, "channel": 5}, "monotonic_s": 297654.4013862}
+{"kind": "attempt", "request_id": "research-132", "attempt": 0, "monotonic_s": 297654.4013867}
+{"kind": "response", "path": "/measure", "request_id": "research-132", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227581, "virtual_time_s": 2133.018943, "measure_result": "no_signal"}, "monotonic_s": 297654.4014369}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-133", "position": {"x": 1616.003403461762, "y": -933.0000000000008}, "channel": 8}, "monotonic_s": 297654.4014533}
+{"kind": "attempt", "request_id": "research-133", "attempt": 0, "monotonic_s": 297654.4014538}
+{"kind": "response", "path": "/measure", "request_id": "research-133", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227581, "virtual_time_s": 2139.018943, "measure_result": "no_signal"}, "monotonic_s": 297654.4015023}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-134", "position": {"x": 1616.003403461762, "y": -933.0000000000008}, "channel": 9}, "monotonic_s": 297654.4015177}
+{"kind": "attempt", "request_id": "research-134", "attempt": 0, "monotonic_s": 297654.4015181}
+{"kind": "response", "path": "/measure", "request_id": "research-134", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227581, "virtual_time_s": 2145.018943, "measure_result": "no_signal"}, "monotonic_s": 297654.4015633}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-135", "position": {"x": 1616.003403461762, "y": -933.0000000000008}, "channel": 10}, "monotonic_s": 297654.4015787}
+{"kind": "attempt", "request_id": "research-135", "attempt": 0, "monotonic_s": 297654.4015792}
+{"kind": "response", "path": "/measure", "request_id": "research-135", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227581, "virtual_time_s": 2151.018943, "measure_result": "no_signal"}, "monotonic_s": 297654.4016232}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-136", "position": {"x": 1616.003403461762, "y": -933.0000000000008}, "channel": 11}, "monotonic_s": 297654.4016382}
+{"kind": "attempt", "request_id": "research-136", "attempt": 0, "monotonic_s": 297654.4016387}
+{"kind": "response", "path": "/measure", "request_id": "research-136", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227581, "virtual_time_s": 2157.018943, "measure_result": "no_signal"}, "monotonic_s": 297654.4018148}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-137", "position": {"x": 1616.003403461762, "y": -933.0000000000008}, "channel": 15}, "monotonic_s": 297654.401831}
+{"kind": "attempt", "request_id": "research-137", "attempt": 0, "monotonic_s": 297654.4018314}
+{"kind": "response", "path": "/measure", "request_id": "research-137", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227581, "virtual_time_s": 2163.018943, "measure_result": "no_signal"}, "monotonic_s": 297654.4018773}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-138", "position": {"x": 1616.003403461762, "y": -933.0000000000008}, "channel": 16}, "monotonic_s": 297654.4018938}
+{"kind": "attempt", "request_id": "research-138", "attempt": 0, "monotonic_s": 297654.4018943}
+{"kind": "response", "path": "/measure", "request_id": "research-138", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227581, "virtual_time_s": 2169.018943, "measure_result": "no_signal"}, "monotonic_s": 297654.4019377}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-139", "position": {"x": 1616.003403461762, "y": -933.0000000000008}, "channel": 18}, "monotonic_s": 297654.4019536}
+{"kind": "attempt", "request_id": "research-139", "attempt": 0, "monotonic_s": 297654.4019542}
+{"kind": "response", "path": "/measure", "request_id": "research-139", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227582, "virtual_time_s": 2175.018943, "measure_result": "no_signal"}, "monotonic_s": 297654.4019993}
+{"kind": "request", "path": "/clear", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-140", "position": {"x": 1408.6659663242344, "y": -486.85141105140104}, "channel": 19}, "monotonic_s": 297654.4080099}
+{"kind": "attempt", "request_id": "research-140", "attempt": 0, "monotonic_s": 297654.408011}
+{"kind": "response", "path": "/clear", "request_id": "research-140", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227588, "virtual_time_s": 2278.413532, "clear_result": "success"}, "monotonic_s": 297654.4081021}
+{"kind": "request", "path": "/clear", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-141", "position": {"x": 1281.0440095400131, "y": -373.20467699011044}, "channel": 13}, "monotonic_s": 297654.4128803}
+{"kind": "attempt", "request_id": "research-141", "attempt": 0, "monotonic_s": 297654.4128813}
+{"kind": "response", "path": "/clear", "request_id": "research-141", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227592, "virtual_time_s": 2317.59127, "clear_result": "success"}, "monotonic_s": 297654.4129915}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-142", "position": {"x": 1866.0, "y": 0.0}, "channel": 18}, "monotonic_s": 297654.416222}
+{"kind": "attempt", "request_id": "research-142", "attempt": 0, "monotonic_s": 297654.4162229}
+{"kind": "response", "path": "/measure", "request_id": "research-142", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227596, "virtual_time_s": 2461.365222, "measure_result": "no_signal"}, "monotonic_s": 297654.4162992}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-143", "position": {"x": 1866.0, "y": 0.0}, "channel": 3}, "monotonic_s": 297654.4163235}
+{"kind": "attempt", "request_id": "research-143", "attempt": 0, "monotonic_s": 297654.4163241}
+{"kind": "response", "path": "/measure", "request_id": "research-143", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227596, "virtual_time_s": 2467.365222, "measure_result": "no_signal"}, "monotonic_s": 297654.4163756}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-144", "position": {"x": 1866.0, "y": 0.0}, "channel": 4}, "monotonic_s": 297654.4163931}
+{"kind": "attempt", "request_id": "research-144", "attempt": 0, "monotonic_s": 297654.4163936}
+{"kind": "response", "path": "/measure", "request_id": "research-144", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227596, "virtual_time_s": 2473.365222, "measure_result": "no_signal"}, "monotonic_s": 297654.4164404}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-145", "position": {"x": 1866.0, "y": 0.0}, "channel": 5}, "monotonic_s": 297654.4164563}
+{"kind": "attempt", "request_id": "research-145", "attempt": 0, "monotonic_s": 297654.4164568}
+{"kind": "response", "path": "/measure", "request_id": "research-145", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227596, "virtual_time_s": 2479.365222, "measure_result": "no_signal"}, "monotonic_s": 297654.4165069}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-146", "position": {"x": 1866.0, "y": 0.0}, "channel": 8}, "monotonic_s": 297654.4165229}
+{"kind": "attempt", "request_id": "research-146", "attempt": 0, "monotonic_s": 297654.4165234}
+{"kind": "response", "path": "/measure", "request_id": "research-146", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227596, "virtual_time_s": 2485.365222, "measure_result": "no_signal"}, "monotonic_s": 297654.4165648}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-147", "position": {"x": 1866.0, "y": 0.0}, "channel": 9}, "monotonic_s": 297654.4165799}
+{"kind": "attempt", "request_id": "research-147", "attempt": 0, "monotonic_s": 297654.4165804}
+{"kind": "response", "path": "/measure", "request_id": "research-147", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227596, "virtual_time_s": 2491.365222, "measure_result": "no_signal"}, "monotonic_s": 297654.416621}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-148", "position": {"x": 1866.0, "y": 0.0}, "channel": 10}, "monotonic_s": 297654.4166354}
+{"kind": "attempt", "request_id": "research-148", "attempt": 0, "monotonic_s": 297654.4166359}
+{"kind": "response", "path": "/measure", "request_id": "research-148", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227596, "virtual_time_s": 2497.365222, "measure_result": "no_signal"}, "monotonic_s": 297654.4166757}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-149", "position": {"x": 1866.0, "y": 0.0}, "channel": 11}, "monotonic_s": 297654.4166902}
+{"kind": "attempt", "request_id": "research-149", "attempt": 0, "monotonic_s": 297654.4166906}
+{"kind": "response", "path": "/measure", "request_id": "research-149", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227596, "virtual_time_s": 2503.365222, "measure_result": "no_signal"}, "monotonic_s": 297654.4167297}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-150", "position": {"x": 1866.0, "y": 0.0}, "channel": 15}, "monotonic_s": 297654.4167438}
+{"kind": "attempt", "request_id": "research-150", "attempt": 0, "monotonic_s": 297654.4167443}
+{"kind": "response", "path": "/measure", "request_id": "research-150", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227596, "virtual_time_s": 2509.365222, "measure_result": "no_signal"}, "monotonic_s": 297654.4167827}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-151", "position": {"x": 1866.0, "y": 0.0}, "channel": 16}, "monotonic_s": 297654.4167965}
+{"kind": "attempt", "request_id": "research-151", "attempt": 0, "monotonic_s": 297654.4167969}
+{"kind": "response", "path": "/measure", "request_id": "research-151", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227596, "virtual_time_s": 2515.365222, "measure_result": "no_signal"}, "monotonic_s": 297654.4168373}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-152", "position": {"x": 1866.0, "y": 0.0}, "channel": 20}, "monotonic_s": 297654.4168515}
+{"kind": "attempt", "request_id": "research-152", "attempt": 0, "monotonic_s": 297654.4168519}
+{"kind": "response", "path": "/measure", "request_id": "research-152", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227596, "virtual_time_s": 2521.365222, "measure_result": "no_signal"}, "monotonic_s": 297654.4168908}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-153", "position": {"x": 1616.0034034617627, "y": 932.9999999999999}, "channel": 20}, "monotonic_s": 297654.4214323}
+{"kind": "attempt", "request_id": "research-153", "attempt": 0, "monotonic_s": 297654.4214347}
+{"kind": "response", "path": "/measure", "request_id": "research-153", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227601, "virtual_time_s": 2719.547757, "measure_result": "no_signal"}, "monotonic_s": 297654.4215169}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-154", "position": {"x": 1616.0034034617627, "y": 932.9999999999999}, "channel": 3}, "monotonic_s": 297654.4215422}
+{"kind": "attempt", "request_id": "research-154", "attempt": 0, "monotonic_s": 297654.4215428}
+{"kind": "response", "path": "/measure", "request_id": "research-154", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227601, "virtual_time_s": 2725.547757, "measure_result": "no_signal"}, "monotonic_s": 297654.4215987}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-155", "position": {"x": 1616.0034034617627, "y": 932.9999999999999}, "channel": 4}, "monotonic_s": 297654.4216182}
+{"kind": "attempt", "request_id": "research-155", "attempt": 0, "monotonic_s": 297654.4216188}
+{"kind": "response", "path": "/measure", "request_id": "research-155", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227601, "virtual_time_s": 2731.547757, "measure_result": "no_signal"}, "monotonic_s": 297654.4216698}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-156", "position": {"x": 1616.0034034617627, "y": 932.9999999999999}, "channel": 5}, "monotonic_s": 297654.4216869}
+{"kind": "attempt", "request_id": "research-156", "attempt": 0, "monotonic_s": 297654.4216874}
+{"kind": "response", "path": "/measure", "request_id": "research-156", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227601, "virtual_time_s": 2737.547757, "measure_result": "no_signal"}, "monotonic_s": 297654.4217385}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-157", "position": {"x": 1616.0034034617627, "y": 932.9999999999999}, "channel": 8}, "monotonic_s": 297654.4217552}
+{"kind": "attempt", "request_id": "research-157", "attempt": 0, "monotonic_s": 297654.4217557}
+{"kind": "response", "path": "/measure", "request_id": "research-157", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227601, "virtual_time_s": 2743.547757, "measure_result": "no_signal"}, "monotonic_s": 297654.4218031}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-158", "position": {"x": 1616.0034034617627, "y": 932.9999999999999}, "channel": 9}, "monotonic_s": 297654.4218183}
+{"kind": "attempt", "request_id": "research-158", "attempt": 0, "monotonic_s": 297654.4218188}
+{"kind": "response", "path": "/measure", "request_id": "research-158", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227601, "virtual_time_s": 2749.547757, "measure_result": "no_signal"}, "monotonic_s": 297654.4218628}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-159", "position": {"x": 1616.0034034617627, "y": 932.9999999999999}, "channel": 10}, "monotonic_s": 297654.4218775}
+{"kind": "attempt", "request_id": "research-159", "attempt": 0, "monotonic_s": 297654.421878}
+{"kind": "response", "path": "/measure", "request_id": "research-159", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227601, "virtual_time_s": 2755.547757, "measure_result": "no_signal"}, "monotonic_s": 297654.4219218}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-160", "position": {"x": 1616.0034034617627, "y": 932.9999999999999}, "channel": 11}, "monotonic_s": 297654.4219383}
+{"kind": "attempt", "request_id": "research-160", "attempt": 0, "monotonic_s": 297654.4219388}
+{"kind": "response", "path": "/measure", "request_id": "research-160", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227601, "virtual_time_s": 2761.547757, "measure_result": "no_signal"}, "monotonic_s": 297654.4219847}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-161", "position": {"x": 1616.0034034617627, "y": 932.9999999999999}, "channel": 15}, "monotonic_s": 297654.4219995}
+{"kind": "attempt", "request_id": "research-161", "attempt": 0, "monotonic_s": 297654.4219999}
+{"kind": "response", "path": "/measure", "request_id": "research-161", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227602, "virtual_time_s": 2767.547757, "measure_result": "no_signal"}, "monotonic_s": 297654.422044}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-162", "position": {"x": 1616.0034034617627, "y": 932.9999999999999}, "channel": 16}, "monotonic_s": 297654.4220585}
+{"kind": "attempt", "request_id": "research-162", "attempt": 0, "monotonic_s": 297654.422059}
+{"kind": "response", "path": "/measure", "request_id": "research-162", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227602, "virtual_time_s": 2773.547757, "measure_result": "no_signal"}, "monotonic_s": 297654.4221136}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-163", "position": {"x": 1616.0034034617627, "y": 932.9999999999999}, "channel": 18}, "monotonic_s": 297654.422128}
+{"kind": "attempt", "request_id": "research-163", "attempt": 0, "monotonic_s": 297654.4221284}
+{"kind": "response", "path": "/measure", "request_id": "research-163", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227602, "virtual_time_s": 2779.547757, "measure_result": "no_signal"}, "monotonic_s": 297654.4221706}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-164", "position": {"x": 933.0000000000002, "y": 1616.0034034617624}, "channel": 18}, "monotonic_s": 297654.4287585}
+{"kind": "attempt", "request_id": "research-164", "attempt": 0, "monotonic_s": 297654.4287593}
+{"kind": "response", "path": "/measure", "request_id": "research-164", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227608, "virtual_time_s": 2977.730292, "measure_result": "no_signal"}, "monotonic_s": 297654.4288508}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-165", "position": {"x": 933.0000000000002, "y": 1616.0034034617624}, "channel": 3}, "monotonic_s": 297654.4288821}
+{"kind": "attempt", "request_id": "research-165", "attempt": 0, "monotonic_s": 297654.4288827}
+{"kind": "response", "path": "/measure", "request_id": "research-165", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227608, "virtual_time_s": 2983.730292, "measure_result": "no_signal"}, "monotonic_s": 297654.4289408}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-166", "position": {"x": 933.0000000000002, "y": 1616.0034034617624}, "channel": 4}, "monotonic_s": 297654.4289656}
+{"kind": "attempt", "request_id": "research-166", "attempt": 0, "monotonic_s": 297654.4289663}
+{"kind": "response", "path": "/measure", "request_id": "research-166", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227609, "virtual_time_s": 2989.730292, "measure_result": "no_signal"}, "monotonic_s": 297654.4290182}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-167", "position": {"x": 933.0000000000002, "y": 1616.0034034617624}, "channel": 5}, "monotonic_s": 297654.4290364}
+{"kind": "attempt", "request_id": "research-167", "attempt": 0, "monotonic_s": 297654.4290369}
+{"kind": "response", "path": "/measure", "request_id": "research-167", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227609, "virtual_time_s": 2995.730292, "measure_result": "no_signal"}, "monotonic_s": 297654.4290904}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-168", "position": {"x": 933.0000000000002, "y": 1616.0034034617624}, "channel": 8}, "monotonic_s": 297654.4291085}
+{"kind": "attempt", "request_id": "research-168", "attempt": 0, "monotonic_s": 297654.429109}
+{"kind": "response", "path": "/measure", "request_id": "research-168", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227609, "virtual_time_s": 3001.730292, "measure_result": "no_signal"}, "monotonic_s": 297654.4291564}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-169", "position": {"x": 933.0000000000002, "y": 1616.0034034617624}, "channel": 9}, "monotonic_s": 297654.4291731}
+{"kind": "attempt", "request_id": "research-169", "attempt": 0, "monotonic_s": 297654.4291736}
+{"kind": "response", "path": "/measure", "request_id": "research-169", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227609, "virtual_time_s": 3007.730292, "measure_result": "no_signal"}, "monotonic_s": 297654.4292199}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-170", "position": {"x": 933.0000000000002, "y": 1616.0034034617624}, "channel": 10}, "monotonic_s": 297654.429236}
+{"kind": "attempt", "request_id": "research-170", "attempt": 0, "monotonic_s": 297654.4292365}
+{"kind": "response", "path": "/measure", "request_id": "research-170", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227609, "virtual_time_s": 3013.730292, "measure_result": "no_signal"}, "monotonic_s": 297654.4292825}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-171", "position": {"x": 933.0000000000002, "y": 1616.0034034617624}, "channel": 11}, "monotonic_s": 297654.4292983}
+{"kind": "attempt", "request_id": "research-171", "attempt": 0, "monotonic_s": 297654.4292988}
+{"kind": "response", "path": "/measure", "request_id": "research-171", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227609, "virtual_time_s": 3019.730292, "measure_result": "no_signal"}, "monotonic_s": 297654.4293586}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-172", "position": {"x": 933.0000000000002, "y": 1616.0034034617624}, "channel": 15}, "monotonic_s": 297654.4293743}
+{"kind": "attempt", "request_id": "research-172", "attempt": 0, "monotonic_s": 297654.4293748}
+{"kind": "response", "path": "/measure", "request_id": "research-172", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227609, "virtual_time_s": 3025.730292, "measure_result": "no_signal"}, "monotonic_s": 297654.4294235}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-173", "position": {"x": 933.0000000000002, "y": 1616.0034034617624}, "channel": 16}, "monotonic_s": 297654.4294387}
+{"kind": "attempt", "request_id": "research-173", "attempt": 0, "monotonic_s": 297654.4294392}
+{"kind": "response", "path": "/measure", "request_id": "research-173", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227609, "virtual_time_s": 3031.730292, "measure_result": "no_signal"}, "monotonic_s": 297654.429484}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-174", "position": {"x": 933.0000000000002, "y": 1616.0034034617624}, "channel": 20}, "monotonic_s": 297654.4294988}
+{"kind": "attempt", "request_id": "research-174", "attempt": 0, "monotonic_s": 297654.4294993}
+{"kind": "response", "path": "/measure", "request_id": "research-174", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227609, "virtual_time_s": 3037.730292, "measure_result": "no_signal"}, "monotonic_s": 297654.4295445}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-175", "position": {"x": 1.1425954636044804e-13, "y": 1866.0}, "channel": 20}, "monotonic_s": 297654.4349374}
+{"kind": "attempt", "request_id": "research-175", "attempt": 0, "monotonic_s": 297654.4349382}
+{"kind": "response", "path": "/measure", "request_id": "research-175", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227615, "virtual_time_s": 3235.912827, "measure_result": "no_signal"}, "monotonic_s": 297654.4350339}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-176", "position": {"x": 1.1425954636044804e-13, "y": 1866.0}, "channel": 3}, "monotonic_s": 297654.4350621}
+{"kind": "attempt", "request_id": "research-176", "attempt": 0, "monotonic_s": 297654.4350629}
+{"kind": "response", "path": "/measure", "request_id": "research-176", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227615, "virtual_time_s": 3241.912827, "measure_result": "no_signal"}, "monotonic_s": 297654.4351229}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-177", "position": {"x": 1.1425954636044804e-13, "y": 1866.0}, "channel": 4}, "monotonic_s": 297654.435143}
+{"kind": "attempt", "request_id": "research-177", "attempt": 0, "monotonic_s": 297654.4351436}
+{"kind": "response", "path": "/measure", "request_id": "research-177", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227615, "virtual_time_s": 3247.912827, "measure_result": "no_signal"}, "monotonic_s": 297654.4351966}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-178", "position": {"x": 1.1425954636044804e-13, "y": 1866.0}, "channel": 5}, "monotonic_s": 297654.4352139}
+{"kind": "attempt", "request_id": "research-178", "attempt": 0, "monotonic_s": 297654.4352145}
+{"kind": "response", "path": "/measure", "request_id": "research-178", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227615, "virtual_time_s": 3253.912827, "measure_result": "no_signal"}, "monotonic_s": 297654.4352692}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-179", "position": {"x": 1.1425954636044804e-13, "y": 1866.0}, "channel": 8}, "monotonic_s": 297654.4352868}
+{"kind": "attempt", "request_id": "research-179", "attempt": 0, "monotonic_s": 297654.4352873}
+{"kind": "response", "path": "/measure", "request_id": "research-179", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227615, "virtual_time_s": 3259.912827, "measure_result": "no_signal"}, "monotonic_s": 297654.4353375}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-180", "position": {"x": 1.1425954636044804e-13, "y": 1866.0}, "channel": 9}, "monotonic_s": 297654.4353542}
+{"kind": "attempt", "request_id": "research-180", "attempt": 0, "monotonic_s": 297654.4353547}
+{"kind": "response", "path": "/measure", "request_id": "research-180", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227615, "virtual_time_s": 3265.912827, "measure_result": "no_signal"}, "monotonic_s": 297654.4354027}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-181", "position": {"x": 1.1425954636044804e-13, "y": 1866.0}, "channel": 10}, "monotonic_s": 297654.4354266}
+{"kind": "attempt", "request_id": "research-181", "attempt": 0, "monotonic_s": 297654.4354271}
+{"kind": "response", "path": "/measure", "request_id": "research-181", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227615, "virtual_time_s": 3271.912827, "measure_result": "no_signal"}, "monotonic_s": 297654.4354759}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-182", "position": {"x": 1.1425954636044804e-13, "y": 1866.0}, "channel": 11}, "monotonic_s": 297654.4354929}
+{"kind": "attempt", "request_id": "research-182", "attempt": 0, "monotonic_s": 297654.4354935}
+{"kind": "response", "path": "/measure", "request_id": "research-182", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227615, "virtual_time_s": 3277.912827, "measure_result": "no_signal"}, "monotonic_s": 297654.4355433}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-183", "position": {"x": 1.1425954636044804e-13, "y": 1866.0}, "channel": 15}, "monotonic_s": 297654.4355598}
+{"kind": "attempt", "request_id": "research-183", "attempt": 0, "monotonic_s": 297654.4355603}
+{"kind": "response", "path": "/measure", "request_id": "research-183", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227615, "virtual_time_s": 3283.912827, "measure_result": "no_signal"}, "monotonic_s": 297654.4356089}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-184", "position": {"x": 1.1425954636044804e-13, "y": 1866.0}, "channel": 16}, "monotonic_s": 297654.4356248}
+{"kind": "attempt", "request_id": "research-184", "attempt": 0, "monotonic_s": 297654.4356253}
+{"kind": "response", "path": "/measure", "request_id": "research-184", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227615, "virtual_time_s": 3289.912827, "measure_result": "no_signal"}, "monotonic_s": 297654.4356752}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-185", "position": {"x": 1.1425954636044804e-13, "y": 1866.0}, "channel": 18}, "monotonic_s": 297654.4356901}
+{"kind": "attempt", "request_id": "research-185", "attempt": 0, "monotonic_s": 297654.4356906}
+{"kind": "response", "path": "/measure", "request_id": "research-185", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227615, "virtual_time_s": 3295.912827, "measure_result": "no_signal"}, "monotonic_s": 297654.4357345}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-186", "position": {"x": -932.9999999999995, "y": 1616.0034034617627}, "channel": 18}, "monotonic_s": 297654.440345}
+{"kind": "attempt", "request_id": "research-186", "attempt": 0, "monotonic_s": 297654.4403457}
+{"kind": "response", "path": "/measure", "request_id": "research-186", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227620, "virtual_time_s": 3494.095362, "measure_result": "no_signal"}, "monotonic_s": 297654.440461}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-187", "position": {"x": -932.9999999999995, "y": 1616.0034034617627}, "channel": 3}, "monotonic_s": 297654.4404956}
+{"kind": "attempt", "request_id": "research-187", "attempt": 0, "monotonic_s": 297654.4404965}
+{"kind": "response", "path": "/measure", "request_id": "research-187", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227620, "virtual_time_s": 3500.095362, "measure_result": "no_signal"}, "monotonic_s": 297654.4405596}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-188", "position": {"x": -932.9999999999995, "y": 1616.0034034617627}, "channel": 4}, "monotonic_s": 297654.4405798}
+{"kind": "attempt", "request_id": "research-188", "attempt": 0, "monotonic_s": 297654.4405804}
+{"kind": "response", "path": "/measure", "request_id": "research-188", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227620, "virtual_time_s": 3506.095362, "measure_result": "no_signal"}, "monotonic_s": 297654.4406381}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-189", "position": {"x": -932.9999999999995, "y": 1616.0034034617627}, "channel": 5}, "monotonic_s": 297654.4406611}
+{"kind": "attempt", "request_id": "research-189", "attempt": 0, "monotonic_s": 297654.4406618}
+{"kind": "response", "path": "/measure", "request_id": "research-189", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227620, "virtual_time_s": 3512.095362, "measure_result": "no_signal"}, "monotonic_s": 297654.4407209}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-190", "position": {"x": -932.9999999999995, "y": 1616.0034034617627}, "channel": 8}, "monotonic_s": 297654.4407394}
+{"kind": "attempt", "request_id": "research-190", "attempt": 0, "monotonic_s": 297654.44074}
+{"kind": "response", "path": "/measure", "request_id": "research-190", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227620, "virtual_time_s": 3518.095362, "measure_result": "no_signal"}, "monotonic_s": 297654.4407975}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-191", "position": {"x": -932.9999999999995, "y": 1616.0034034617627}, "channel": 9}, "monotonic_s": 297654.4408179}
+{"kind": "attempt", "request_id": "research-191", "attempt": 0, "monotonic_s": 297654.4408185}
+{"kind": "response", "path": "/measure", "request_id": "research-191", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227620, "virtual_time_s": 3524.095362, "measure_result": "no_signal"}, "monotonic_s": 297654.4408787}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-192", "position": {"x": -932.9999999999995, "y": 1616.0034034617627}, "channel": 10}, "monotonic_s": 297654.4408996}
+{"kind": "attempt", "request_id": "research-192", "attempt": 0, "monotonic_s": 297654.4409002}
+{"kind": "response", "path": "/measure", "request_id": "research-192", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227620, "virtual_time_s": 3530.095362, "measure_result": "no_signal"}, "monotonic_s": 297654.4409628}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-193", "position": {"x": -932.9999999999995, "y": 1616.0034034617627}, "channel": 11}, "monotonic_s": 297654.4409825}
+{"kind": "attempt", "request_id": "research-193", "attempt": 0, "monotonic_s": 297654.4409831}
+{"kind": "response", "path": "/measure", "request_id": "research-193", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227621, "virtual_time_s": 3536.095362, "measure_result": "no_signal"}, "monotonic_s": 297654.441042}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-194", "position": {"x": -932.9999999999995, "y": 1616.0034034617627}, "channel": 15}, "monotonic_s": 297654.4410607}
+{"kind": "attempt", "request_id": "research-194", "attempt": 0, "monotonic_s": 297654.4410613}
+{"kind": "response", "path": "/measure", "request_id": "research-194", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227621, "virtual_time_s": 3542.095362, "measure_result": "no_signal"}, "monotonic_s": 297654.4411181}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-195", "position": {"x": -932.9999999999995, "y": 1616.0034034617627}, "channel": 16}, "monotonic_s": 297654.4411361}
+{"kind": "attempt", "request_id": "research-195", "attempt": 0, "monotonic_s": 297654.4411366}
+{"kind": "response", "path": "/measure", "request_id": "research-195", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227621, "virtual_time_s": 3548.095362, "measure_result": "no_signal"}, "monotonic_s": 297654.4411832}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-196", "position": {"x": -932.9999999999995, "y": 1616.0034034617627}, "channel": 20}, "monotonic_s": 297654.4411979}
+{"kind": "attempt", "request_id": "research-196", "attempt": 0, "monotonic_s": 297654.4411984}
+{"kind": "response", "path": "/measure", "request_id": "research-196", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227621, "virtual_time_s": 3554.095362, "measure_result": "no_signal"}, "monotonic_s": 297654.4412446}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-197", "position": {"x": -1616.0034034617627, "y": 932.9999999999999}, "channel": 20}, "monotonic_s": 297654.4461552}
+{"kind": "attempt", "request_id": "research-197", "attempt": 0, "monotonic_s": 297654.446156}
+{"kind": "response", "path": "/measure", "request_id": "research-197", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227626, "virtual_time_s": 3752.277897, "measure_result": "no_signal"}, "monotonic_s": 297654.4462382}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-198", "position": {"x": -1616.0034034617627, "y": 932.9999999999999}, "channel": 3}, "monotonic_s": 297654.4462624}
+{"kind": "attempt", "request_id": "research-198", "attempt": 0, "monotonic_s": 297654.446263}
+{"kind": "response", "path": "/measure", "request_id": "research-198", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227626, "virtual_time_s": 3758.277897, "measure_result": "no_signal"}, "monotonic_s": 297654.4463932}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-199", "position": {"x": -1616.0034034617627, "y": 932.9999999999999}, "channel": 4}, "monotonic_s": 297654.4464407}
+{"kind": "attempt", "request_id": "research-199", "attempt": 0, "monotonic_s": 297654.4464419}
+{"kind": "response", "path": "/measure", "request_id": "research-199", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227626, "virtual_time_s": 3764.277897, "measure_result": "no_signal"}, "monotonic_s": 297654.4465215}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-200", "position": {"x": -1616.0034034617627, "y": 932.9999999999999}, "channel": 5}, "monotonic_s": 297654.4465481}
+{"kind": "attempt", "request_id": "research-200", "attempt": 0, "monotonic_s": 297654.4465489}
+{"kind": "response", "path": "/measure", "request_id": "research-200", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227626, "virtual_time_s": 3770.277897, "measure_result": "no_signal"}, "monotonic_s": 297654.4466226}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-201", "position": {"x": -1616.0034034617627, "y": 932.9999999999999}, "channel": 8}, "monotonic_s": 297654.4466472}
+{"kind": "attempt", "request_id": "research-201", "attempt": 0, "monotonic_s": 297654.4466479}
+{"kind": "response", "path": "/measure", "request_id": "research-201", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227626, "virtual_time_s": 3776.277897, "measure_result": "no_signal"}, "monotonic_s": 297654.4467131}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-202", "position": {"x": -1616.0034034617627, "y": 932.9999999999999}, "channel": 9}, "monotonic_s": 297654.446736}
+{"kind": "attempt", "request_id": "research-202", "attempt": 0, "monotonic_s": 297654.4467367}
+{"kind": "response", "path": "/measure", "request_id": "research-202", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227626, "virtual_time_s": 3782.277897, "measure_result": "no_signal"}, "monotonic_s": 297654.4468007}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-203", "position": {"x": -1616.0034034617627, "y": 932.9999999999999}, "channel": 10}, "monotonic_s": 297654.4468264}
+{"kind": "attempt", "request_id": "research-203", "attempt": 0, "monotonic_s": 297654.4468271}
+{"kind": "response", "path": "/measure", "request_id": "research-203", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227626, "virtual_time_s": 3788.277897, "measure_result": "no_signal"}, "monotonic_s": 297654.446889}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-204", "position": {"x": -1616.0034034617627, "y": 932.9999999999999}, "channel": 11}, "monotonic_s": 297654.4469114}
+{"kind": "attempt", "request_id": "research-204", "attempt": 0, "monotonic_s": 297654.4469121}
+{"kind": "response", "path": "/measure", "request_id": "research-204", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227626, "virtual_time_s": 3794.277897, "measure_result": "no_signal"}, "monotonic_s": 297654.4469721}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-205", "position": {"x": -1616.0034034617627, "y": 932.9999999999999}, "channel": 15}, "monotonic_s": 297654.4469938}
+{"kind": "attempt", "request_id": "research-205", "attempt": 0, "monotonic_s": 297654.4469944}
+{"kind": "response", "path": "/measure", "request_id": "research-205", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227627, "virtual_time_s": 3800.277897, "measure_result": "no_signal"}, "monotonic_s": 297654.447055}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-206", "position": {"x": -1616.0034034617627, "y": 932.9999999999999}, "channel": 16}, "monotonic_s": 297654.4470763}
+{"kind": "attempt", "request_id": "research-206", "attempt": 0, "monotonic_s": 297654.447077}
+{"kind": "response", "path": "/measure", "request_id": "research-206", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227627, "virtual_time_s": 3806.277897, "measure_result": "no_signal"}, "monotonic_s": 297654.4471384}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-207", "position": {"x": -1616.0034034617627, "y": 932.9999999999999}, "channel": 18}, "monotonic_s": 297654.4471599}
+{"kind": "attempt", "request_id": "research-207", "attempt": 0, "monotonic_s": 297654.4471606}
+{"kind": "response", "path": "/measure", "request_id": "research-207", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227627, "virtual_time_s": 3812.277897, "measure_result": "no_signal"}, "monotonic_s": 297654.4472185}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-208", "position": {"x": -1866.0, "y": 2.285190927208961e-13}, "channel": 18}, "monotonic_s": 297654.452071}
+{"kind": "attempt", "request_id": "research-208", "attempt": 0, "monotonic_s": 297654.4520717}
+{"kind": "response", "path": "/measure", "request_id": "research-208", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227632, "virtual_time_s": 4010.460432, "measure_result": "no_signal"}, "monotonic_s": 297654.45216}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-209", "position": {"x": -1866.0, "y": 2.285190927208961e-13}, "channel": 3}, "monotonic_s": 297654.4521858}
+{"kind": "attempt", "request_id": "research-209", "attempt": 0, "monotonic_s": 297654.4521866}
+{"kind": "response", "path": "/measure", "request_id": "research-209", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227632, "virtual_time_s": 4016.460432, "measure_result": "no_signal"}, "monotonic_s": 297654.4522465}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-210", "position": {"x": -1866.0, "y": 2.285190927208961e-13}, "channel": 4}, "monotonic_s": 297654.4522655}
+{"kind": "attempt", "request_id": "research-210", "attempt": 0, "monotonic_s": 297654.452266}
+{"kind": "response", "path": "/measure", "request_id": "research-210", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227632, "virtual_time_s": 4022.460432, "measure_result": "no_signal"}, "monotonic_s": 297654.4523184}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-211", "position": {"x": -1866.0, "y": 2.285190927208961e-13}, "channel": 5}, "monotonic_s": 297654.4523356}
+{"kind": "attempt", "request_id": "research-211", "attempt": 0, "monotonic_s": 297654.4523361}
+{"kind": "response", "path": "/measure", "request_id": "research-211", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227632, "virtual_time_s": 4028.460432, "measure_result": "no_signal"}, "monotonic_s": 297654.4523941}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-212", "position": {"x": -1866.0, "y": 2.285190927208961e-13}, "channel": 8}, "monotonic_s": 297654.4524131}
+{"kind": "attempt", "request_id": "research-212", "attempt": 0, "monotonic_s": 297654.4524136}
+{"kind": "response", "path": "/measure", "request_id": "research-212", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227632, "virtual_time_s": 4034.460432, "measure_result": "no_signal"}, "monotonic_s": 297654.4524621}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-213", "position": {"x": -1866.0, "y": 2.285190927208961e-13}, "channel": 9}, "monotonic_s": 297654.4524783}
+{"kind": "attempt", "request_id": "research-213", "attempt": 0, "monotonic_s": 297654.4524789}
+{"kind": "response", "path": "/measure", "request_id": "research-213", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227632, "virtual_time_s": 4040.460432, "measure_result": "no_signal"}, "monotonic_s": 297654.4525253}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-214", "position": {"x": -1866.0, "y": 2.285190927208961e-13}, "channel": 10}, "monotonic_s": 297654.4525405}
+{"kind": "attempt", "request_id": "research-214", "attempt": 0, "monotonic_s": 297654.452541}
+{"kind": "response", "path": "/measure", "request_id": "research-214", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227632, "virtual_time_s": 4046.460432, "measure_result": "no_signal"}, "monotonic_s": 297654.4525856}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-215", "position": {"x": -1866.0, "y": 2.285190927208961e-13}, "channel": 11}, "monotonic_s": 297654.4526009}
+{"kind": "attempt", "request_id": "research-215", "attempt": 0, "monotonic_s": 297654.4526014}
+{"kind": "response", "path": "/measure", "request_id": "research-215", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227632, "virtual_time_s": 4052.460432, "measure_result": "no_signal"}, "monotonic_s": 297654.4526484}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-216", "position": {"x": -1866.0, "y": 2.285190927208961e-13}, "channel": 15}, "monotonic_s": 297654.4526633}
+{"kind": "attempt", "request_id": "research-216", "attempt": 0, "monotonic_s": 297654.4526638}
+{"kind": "response", "path": "/measure", "request_id": "research-216", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227632, "virtual_time_s": 4058.460432, "measure_result": "no_signal"}, "monotonic_s": 297654.4527069}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-217", "position": {"x": -1866.0, "y": 2.285190927208961e-13}, "channel": 16}, "monotonic_s": 297654.4527216}
+{"kind": "attempt", "request_id": "research-217", "attempt": 0, "monotonic_s": 297654.4527221}
+{"kind": "response", "path": "/measure", "request_id": "research-217", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227632, "virtual_time_s": 4064.460432, "measure_result": "no_signal"}, "monotonic_s": 297654.4527666}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-218", "position": {"x": -1866.0, "y": 2.285190927208961e-13}, "channel": 20}, "monotonic_s": 297654.4527809}
+{"kind": "attempt", "request_id": "research-218", "attempt": 0, "monotonic_s": 297654.4527814}
+{"kind": "response", "path": "/measure", "request_id": "research-218", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227632, "virtual_time_s": 4070.460432, "measure_result": "no_signal"}, "monotonic_s": 297654.4528234}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-219", "position": {"x": -1616.003403461763, "y": -932.9999999999994}, "channel": 20}, "monotonic_s": 297654.4563742}
+{"kind": "attempt", "request_id": "research-219", "attempt": 0, "monotonic_s": 297654.456375}
+{"kind": "response", "path": "/measure", "request_id": "research-219", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227636, "virtual_time_s": 4268.642967, "measure_result": "no_signal"}, "monotonic_s": 297654.4564881}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-220", "position": {"x": -1616.003403461763, "y": -932.9999999999994}, "channel": 3}, "monotonic_s": 297654.4565275}
+{"kind": "attempt", "request_id": "research-220", "attempt": 0, "monotonic_s": 297654.4565284}
+{"kind": "response", "path": "/measure", "request_id": "research-220", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227636, "virtual_time_s": 4274.642967, "measure_result": "no_signal"}, "monotonic_s": 297654.45659}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-221", "position": {"x": -1616.003403461763, "y": -932.9999999999994}, "channel": 4}, "monotonic_s": 297654.4566095}
+{"kind": "attempt", "request_id": "research-221", "attempt": 0, "monotonic_s": 297654.4566101}
+{"kind": "response", "path": "/measure", "request_id": "research-221", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227636, "virtual_time_s": 4280.642967, "measure_result": "no_signal"}, "monotonic_s": 297654.4566626}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-222", "position": {"x": -1616.003403461763, "y": -932.9999999999994}, "channel": 5}, "monotonic_s": 297654.4566791}
+{"kind": "attempt", "request_id": "research-222", "attempt": 0, "monotonic_s": 297654.4566797}
+{"kind": "response", "path": "/measure", "request_id": "research-222", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227636, "virtual_time_s": 4286.642967, "measure_result": "direction", "svd_deg": 346.24}, "monotonic_s": 297654.4567438}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-223", "position": {"x": -1616.003403461763, "y": -932.9999999999994}, "channel": 8}, "monotonic_s": 297654.4955537}
+{"kind": "attempt", "request_id": "research-223", "attempt": 0, "monotonic_s": 297654.4955553}
+{"kind": "response", "path": "/measure", "request_id": "research-223", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227675, "virtual_time_s": 4292.642967, "measure_result": "no_signal"}, "monotonic_s": 297654.495672}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-224", "position": {"x": -1616.003403461763, "y": -932.9999999999994}, "channel": 9}, "monotonic_s": 297654.4957139}
+{"kind": "attempt", "request_id": "research-224", "attempt": 0, "monotonic_s": 297654.4957148}
+{"kind": "response", "path": "/measure", "request_id": "research-224", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227675, "virtual_time_s": 4298.642967, "measure_result": "no_signal"}, "monotonic_s": 297654.495785}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-225", "position": {"x": -1616.003403461763, "y": -932.9999999999994}, "channel": 10}, "monotonic_s": 297654.4958101}
+{"kind": "attempt", "request_id": "research-225", "attempt": 0, "monotonic_s": 297654.495813}
+{"kind": "response", "path": "/measure", "request_id": "research-225", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227675, "virtual_time_s": 4304.642967, "measure_result": "no_signal"}, "monotonic_s": 297654.4958766}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-226", "position": {"x": -1616.003403461763, "y": -932.9999999999994}, "channel": 11}, "monotonic_s": 297654.4958988}
+{"kind": "attempt", "request_id": "research-226", "attempt": 0, "monotonic_s": 297654.4958995}
+{"kind": "response", "path": "/measure", "request_id": "research-226", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227675, "virtual_time_s": 4310.642967, "measure_result": "no_signal"}, "monotonic_s": 297654.4959626}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-227", "position": {"x": -1616.003403461763, "y": -932.9999999999994}, "channel": 15}, "monotonic_s": 297654.495985}
+{"kind": "attempt", "request_id": "research-227", "attempt": 0, "monotonic_s": 297654.4959856}
+{"kind": "response", "path": "/measure", "request_id": "research-227", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227676, "virtual_time_s": 4316.642967, "measure_result": "no_signal"}, "monotonic_s": 297654.4960448}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-228", "position": {"x": -1616.003403461763, "y": -932.9999999999994}, "channel": 16}, "monotonic_s": 297654.4960665}
+{"kind": "attempt", "request_id": "research-228", "attempt": 0, "monotonic_s": 297654.4960672}
+{"kind": "response", "path": "/measure", "request_id": "research-228", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227676, "virtual_time_s": 4322.642967, "measure_result": "no_signal"}, "monotonic_s": 297654.4961264}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-229", "position": {"x": -1616.003403461763, "y": -932.9999999999994}, "channel": 18}, "monotonic_s": 297654.4961476}
+{"kind": "attempt", "request_id": "research-229", "attempt": 0, "monotonic_s": 297654.4961482}
+{"kind": "response", "path": "/measure", "request_id": "research-229", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227676, "virtual_time_s": 4328.642967, "measure_result": "no_signal"}, "monotonic_s": 297654.4962053}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-230", "position": {"x": -933.0000000000008, "y": -1616.0034034617622}, "channel": 18}, "monotonic_s": 297654.5008886}
+{"kind": "attempt", "request_id": "research-230", "attempt": 0, "monotonic_s": 297654.5008895}
+{"kind": "response", "path": "/measure", "request_id": "research-230", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227680, "virtual_time_s": 4526.825502, "measure_result": "no_signal"}, "monotonic_s": 297654.500992}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-231", "position": {"x": -933.0000000000008, "y": -1616.0034034617622}, "channel": 3}, "monotonic_s": 297654.5010218}
+{"kind": "attempt", "request_id": "research-231", "attempt": 0, "monotonic_s": 297654.5010224}
+{"kind": "response", "path": "/measure", "request_id": "research-231", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227681, "virtual_time_s": 4532.825502, "measure_result": "no_signal"}, "monotonic_s": 297654.5010794}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-232", "position": {"x": -933.0000000000008, "y": -1616.0034034617622}, "channel": 4}, "monotonic_s": 297654.5010985}
+{"kind": "attempt", "request_id": "research-232", "attempt": 0, "monotonic_s": 297654.501099}
+{"kind": "response", "path": "/measure", "request_id": "research-232", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227681, "virtual_time_s": 4538.825502, "measure_result": "no_signal"}, "monotonic_s": 297654.5011521}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-233", "position": {"x": -933.0000000000008, "y": -1616.0034034617622}, "channel": 8}, "monotonic_s": 297654.5011695}
+{"kind": "attempt", "request_id": "research-233", "attempt": 0, "monotonic_s": 297654.5011701}
+{"kind": "response", "path": "/measure", "request_id": "research-233", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227681, "virtual_time_s": 4544.825502, "measure_result": "no_signal"}, "monotonic_s": 297654.5012206}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-234", "position": {"x": -933.0000000000008, "y": -1616.0034034617622}, "channel": 9}, "monotonic_s": 297654.5012373}
+{"kind": "attempt", "request_id": "research-234", "attempt": 0, "monotonic_s": 297654.5012378}
+{"kind": "response", "path": "/measure", "request_id": "research-234", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227681, "virtual_time_s": 4550.825502, "measure_result": "no_signal"}, "monotonic_s": 297654.5014151}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-235", "position": {"x": -933.0000000000008, "y": -1616.0034034617622}, "channel": 10}, "monotonic_s": 297654.501435}
+{"kind": "attempt", "request_id": "research-235", "attempt": 0, "monotonic_s": 297654.5014356}
+{"kind": "response", "path": "/measure", "request_id": "research-235", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227681, "virtual_time_s": 4556.825502, "measure_result": "no_signal"}, "monotonic_s": 297654.5014882}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-236", "position": {"x": -933.0000000000008, "y": -1616.0034034617622}, "channel": 11}, "monotonic_s": 297654.5015052}
+{"kind": "attempt", "request_id": "research-236", "attempt": 0, "monotonic_s": 297654.5015057}
+{"kind": "response", "path": "/measure", "request_id": "research-236", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227681, "virtual_time_s": 4562.825502, "measure_result": "no_signal"}, "monotonic_s": 297654.5015551}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-237", "position": {"x": -933.0000000000008, "y": -1616.0034034617622}, "channel": 15}, "monotonic_s": 297654.5015729}
+{"kind": "attempt", "request_id": "research-237", "attempt": 0, "monotonic_s": 297654.5015734}
+{"kind": "response", "path": "/measure", "request_id": "research-237", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227681, "virtual_time_s": 4568.825502, "measure_result": "no_signal"}, "monotonic_s": 297654.5016255}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-238", "position": {"x": -933.0000000000008, "y": -1616.0034034617622}, "channel": 16}, "monotonic_s": 297654.5016428}
+{"kind": "attempt", "request_id": "research-238", "attempt": 0, "monotonic_s": 297654.5016434}
+{"kind": "response", "path": "/measure", "request_id": "research-238", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227681, "virtual_time_s": 4574.825502, "measure_result": "no_signal"}, "monotonic_s": 297654.5016923}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-239", "position": {"x": -933.0000000000008, "y": -1616.0034034617622}, "channel": 20}, "monotonic_s": 297654.5017098}
+{"kind": "attempt", "request_id": "research-239", "attempt": 0, "monotonic_s": 297654.5017102}
+{"kind": "response", "path": "/measure", "request_id": "research-239", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227681, "virtual_time_s": 4580.825502, "measure_result": "no_signal"}, "monotonic_s": 297654.5017591}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-240", "position": {"x": -933.0000000000008, "y": -1616.0034034617622}, "channel": 5}, "monotonic_s": 297654.5044589}
+{"kind": "attempt", "request_id": "research-240", "attempt": 0, "monotonic_s": 297654.5044595}
+{"kind": "response", "path": "/measure", "request_id": "research-240", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227684, "virtual_time_s": 4586.825502, "measure_result": "direction", "svd_deg": 81.9}, "monotonic_s": 297654.5047162}
+{"kind": "request", "path": "/clear", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-241", "position": {"x": -864.0404549862874, "y": -1121.2485522280494}, "channel": 5}, "monotonic_s": 297654.5071815}
+{"kind": "attempt", "request_id": "research-241", "attempt": 0, "monotonic_s": 297654.5071822}
+{"kind": "response", "path": "/clear", "request_id": "research-241", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227687, "virtual_time_s": 4691.733016, "clear_result": "success"}, "monotonic_s": 297654.5072628}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-242", "position": {"x": -1.8277853477274245e-13, "y": -995.0}, "channel": 3}, "monotonic_s": 297654.5084787}
+{"kind": "attempt", "request_id": "research-242", "attempt": 0, "monotonic_s": 297654.5084793}
+{"kind": "response", "path": "/measure", "request_id": "research-242", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227688, "virtual_time_s": 4872.376035, "measure_result": "no_signal"}, "monotonic_s": 297654.5085524}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-243", "position": {"x": -1.8277853477274245e-13, "y": -995.0}, "channel": 4}, "monotonic_s": 297654.5085757}
+{"kind": "attempt", "request_id": "research-243", "attempt": 0, "monotonic_s": 297654.5085763}
+{"kind": "response", "path": "/measure", "request_id": "research-243", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227688, "virtual_time_s": 4878.376035, "measure_result": "no_signal"}, "monotonic_s": 297654.5086329}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-244", "position": {"x": -1.8277853477274245e-13, "y": -995.0}, "channel": 8}, "monotonic_s": 297654.5086524}
+{"kind": "attempt", "request_id": "research-244", "attempt": 0, "monotonic_s": 297654.5086529}
+{"kind": "response", "path": "/measure", "request_id": "research-244", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227688, "virtual_time_s": 4884.376035, "measure_result": "no_signal"}, "monotonic_s": 297654.5087048}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-245", "position": {"x": -1.8277853477274245e-13, "y": -995.0}, "channel": 9}, "monotonic_s": 297654.5087217}
+{"kind": "attempt", "request_id": "research-245", "attempt": 0, "monotonic_s": 297654.5087222}
+{"kind": "response", "path": "/measure", "request_id": "research-245", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227688, "virtual_time_s": 4890.376035, "measure_result": "no_signal"}, "monotonic_s": 297654.5087708}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-246", "position": {"x": -1.8277853477274245e-13, "y": -995.0}, "channel": 10}, "monotonic_s": 297654.508787}
+{"kind": "attempt", "request_id": "research-246", "attempt": 0, "monotonic_s": 297654.5087875}
+{"kind": "response", "path": "/measure", "request_id": "research-246", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227688, "virtual_time_s": 4896.376035, "measure_result": "no_signal"}, "monotonic_s": 297654.5088331}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-247", "position": {"x": -1.8277853477274245e-13, "y": -995.0}, "channel": 11}, "monotonic_s": 297654.5088488}
+{"kind": "attempt", "request_id": "research-247", "attempt": 0, "monotonic_s": 297654.5088492}
+{"kind": "response", "path": "/measure", "request_id": "research-247", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227688, "virtual_time_s": 4902.376035, "measure_result": "no_signal"}, "monotonic_s": 297654.5088942}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-248", "position": {"x": -1.8277853477274245e-13, "y": -995.0}, "channel": 15}, "monotonic_s": 297654.50891}
+{"kind": "attempt", "request_id": "research-248", "attempt": 0, "monotonic_s": 297654.5089105}
+{"kind": "response", "path": "/measure", "request_id": "research-248", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227688, "virtual_time_s": 4908.376035, "measure_result": "no_signal"}, "monotonic_s": 297654.508963}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-249", "position": {"x": -1.8277853477274245e-13, "y": -995.0}, "channel": 16}, "monotonic_s": 297654.5089802}
+{"kind": "attempt", "request_id": "research-249", "attempt": 0, "monotonic_s": 297654.5089808}
+{"kind": "response", "path": "/measure", "request_id": "research-249", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227689, "virtual_time_s": 4914.376035, "measure_result": "no_signal"}, "monotonic_s": 297654.5090282}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-250", "position": {"x": -1.8277853477274245e-13, "y": -995.0}, "channel": 18}, "monotonic_s": 297654.5090451}
+{"kind": "attempt", "request_id": "research-250", "attempt": 0, "monotonic_s": 297654.5090456}
+{"kind": "response", "path": "/measure", "request_id": "research-250", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227689, "virtual_time_s": 4920.376035, "measure_result": "no_signal"}, "monotonic_s": 297654.509094}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-251", "position": {"x": -1.8277853477274245e-13, "y": -995.0}, "channel": 20}, "monotonic_s": 297654.5091108}
+{"kind": "attempt", "request_id": "research-251", "attempt": 0, "monotonic_s": 297654.5091113}
+{"kind": "response", "path": "/measure", "request_id": "research-251", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227689, "virtual_time_s": 4926.376035, "measure_result": "no_signal"}, "monotonic_s": 297654.5091579}
+{"kind": "request", "path": "/clear", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-252", "position": {"x": -119.67844802726603, "y": -1680.3622223497562}, "channel": 17}, "monotonic_s": 297654.517747}
+{"kind": "attempt", "request_id": "research-252", "attempt": 0, "monotonic_s": 297654.5177482}
+{"kind": "response", "path": "/clear", "request_id": "research-252", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227697, "virtual_time_s": 5070.522621, "clear_result": "success"}, "monotonic_s": 297654.5178543}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-253", "position": {"x": -3.4277863908134416e-13, "y": -1866.0}, "channel": 20}, "monotonic_s": 297654.5187663}
+{"kind": "attempt", "request_id": "research-253", "attempt": 0, "monotonic_s": 297654.5187674}
+{"kind": "response", "path": "/measure", "request_id": "research-253", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227698, "virtual_time_s": 5119.696964, "measure_result": "no_signal"}, "monotonic_s": 297654.5188743}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-254", "position": {"x": -3.4277863908134416e-13, "y": -1866.0}, "channel": 3}, "monotonic_s": 297654.5189074}
+{"kind": "attempt", "request_id": "research-254", "attempt": 0, "monotonic_s": 297654.5189082}
+{"kind": "response", "path": "/measure", "request_id": "research-254", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227698, "virtual_time_s": 5125.696964, "measure_result": "no_signal"}, "monotonic_s": 297654.5189923}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-255", "position": {"x": -3.4277863908134416e-13, "y": -1866.0}, "channel": 4}, "monotonic_s": 297654.5190173}
+{"kind": "attempt", "request_id": "research-255", "attempt": 0, "monotonic_s": 297654.5190179}
+{"kind": "response", "path": "/measure", "request_id": "research-255", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227699, "virtual_time_s": 5131.696964, "measure_result": "no_signal"}, "monotonic_s": 297654.5190891}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-256", "position": {"x": -3.4277863908134416e-13, "y": -1866.0}, "channel": 8}, "monotonic_s": 297654.5191135}
+{"kind": "attempt", "request_id": "research-256", "attempt": 0, "monotonic_s": 297654.5191142}
+{"kind": "response", "path": "/measure", "request_id": "research-256", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227699, "virtual_time_s": 5137.696964, "measure_result": "no_signal"}, "monotonic_s": 297654.5191746}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-257", "position": {"x": -3.4277863908134416e-13, "y": -1866.0}, "channel": 9}, "monotonic_s": 297654.5191961}
+{"kind": "attempt", "request_id": "research-257", "attempt": 0, "monotonic_s": 297654.5191967}
+{"kind": "response", "path": "/measure", "request_id": "research-257", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227699, "virtual_time_s": 5143.696964, "measure_result": "no_signal"}, "monotonic_s": 297654.5192549}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-258", "position": {"x": -3.4277863908134416e-13, "y": -1866.0}, "channel": 10}, "monotonic_s": 297654.5192759}
+{"kind": "attempt", "request_id": "research-258", "attempt": 0, "monotonic_s": 297654.5192765}
+{"kind": "response", "path": "/measure", "request_id": "research-258", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227699, "virtual_time_s": 5149.696964, "measure_result": "no_signal"}, "monotonic_s": 297654.5193341}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-259", "position": {"x": -3.4277863908134416e-13, "y": -1866.0}, "channel": 11}, "monotonic_s": 297654.5193547}
+{"kind": "attempt", "request_id": "research-259", "attempt": 0, "monotonic_s": 297654.5193554}
+{"kind": "response", "path": "/measure", "request_id": "research-259", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227699, "virtual_time_s": 5155.696964, "measure_result": "no_signal"}, "monotonic_s": 297654.5194159}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-260", "position": {"x": -3.4277863908134416e-13, "y": -1866.0}, "channel": 15}, "monotonic_s": 297654.5194389}
+{"kind": "attempt", "request_id": "research-260", "attempt": 0, "monotonic_s": 297654.5194397}
+{"kind": "response", "path": "/measure", "request_id": "research-260", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227699, "virtual_time_s": 5161.696964, "measure_result": "no_signal"}, "monotonic_s": 297654.5194994}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-261", "position": {"x": -3.4277863908134416e-13, "y": -1866.0}, "channel": 16}, "monotonic_s": 297654.5195206}
+{"kind": "attempt", "request_id": "research-261", "attempt": 0, "monotonic_s": 297654.5195212}
+{"kind": "response", "path": "/measure", "request_id": "research-261", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227699, "virtual_time_s": 5167.696964, "measure_result": "no_signal"}, "monotonic_s": 297654.5195794}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-262", "position": {"x": -3.4277863908134416e-13, "y": -1866.0}, "channel": 18}, "monotonic_s": 297654.5196006}
+{"kind": "attempt", "request_id": "research-262", "attempt": 0, "monotonic_s": 297654.5196013}
+{"kind": "response", "path": "/measure", "request_id": "research-262", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227699, "virtual_time_s": 5173.696964, "measure_result": "no_signal"}, "monotonic_s": 297654.5196579}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-263", "position": {"x": 933.0000000000002, "y": -1616.0034034617624}, "channel": 18}, "monotonic_s": 297654.5233882}
+{"kind": "attempt", "request_id": "research-263", "attempt": 0, "monotonic_s": 297654.5233891}
+{"kind": "response", "path": "/measure", "request_id": "research-263", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227703, "virtual_time_s": 5371.879499, "measure_result": "no_signal"}, "monotonic_s": 297654.5234822}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-264", "position": {"x": 933.0000000000002, "y": -1616.0034034617624}, "channel": 3}, "monotonic_s": 297654.5235081}
+{"kind": "attempt", "request_id": "research-264", "attempt": 0, "monotonic_s": 297654.5235087}
+{"kind": "response", "path": "/measure", "request_id": "research-264", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227703, "virtual_time_s": 5377.879499, "measure_result": "no_signal"}, "monotonic_s": 297654.5235666}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-265", "position": {"x": 933.0000000000002, "y": -1616.0034034617624}, "channel": 4}, "monotonic_s": 297654.5235855}
+{"kind": "attempt", "request_id": "research-265", "attempt": 0, "monotonic_s": 297654.5235861}
+{"kind": "response", "path": "/measure", "request_id": "research-265", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227703, "virtual_time_s": 5383.879499, "measure_result": "no_signal"}, "monotonic_s": 297654.5236397}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-266", "position": {"x": 933.0000000000002, "y": -1616.0034034617624}, "channel": 8}, "monotonic_s": 297654.5236575}
+{"kind": "attempt", "request_id": "research-266", "attempt": 0, "monotonic_s": 297654.523658}
+{"kind": "response", "path": "/measure", "request_id": "research-266", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227703, "virtual_time_s": 5389.879499, "measure_result": "no_signal"}, "monotonic_s": 297654.5237067}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-267", "position": {"x": 933.0000000000002, "y": -1616.0034034617624}, "channel": 9}, "monotonic_s": 297654.5237231}
+{"kind": "attempt", "request_id": "research-267", "attempt": 0, "monotonic_s": 297654.5237237}
+{"kind": "response", "path": "/measure", "request_id": "research-267", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227703, "virtual_time_s": 5395.879499, "measure_result": "no_signal"}, "monotonic_s": 297654.523771}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-268", "position": {"x": 933.0000000000002, "y": -1616.0034034617624}, "channel": 10}, "monotonic_s": 297654.5237872}
+{"kind": "attempt", "request_id": "research-268", "attempt": 0, "monotonic_s": 297654.5237877}
+{"kind": "response", "path": "/measure", "request_id": "research-268", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227703, "virtual_time_s": 5401.879499, "measure_result": "no_signal"}, "monotonic_s": 297654.5238337}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-269", "position": {"x": 933.0000000000002, "y": -1616.0034034617624}, "channel": 11}, "monotonic_s": 297654.523849}
+{"kind": "attempt", "request_id": "research-269", "attempt": 0, "monotonic_s": 297654.5238495}
+{"kind": "response", "path": "/measure", "request_id": "research-269", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227703, "virtual_time_s": 5407.879499, "measure_result": "no_signal"}, "monotonic_s": 297654.5238945}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-270", "position": {"x": 933.0000000000002, "y": -1616.0034034617624}, "channel": 15}, "monotonic_s": 297654.5239097}
+{"kind": "attempt", "request_id": "research-270", "attempt": 0, "monotonic_s": 297654.5239103}
+{"kind": "response", "path": "/measure", "request_id": "research-270", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227703, "virtual_time_s": 5413.879499, "measure_result": "no_signal"}, "monotonic_s": 297654.523957}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-271", "position": {"x": 933.0000000000002, "y": -1616.0034034617624}, "channel": 16}, "monotonic_s": 297654.5239719}
+{"kind": "attempt", "request_id": "research-271", "attempt": 0, "monotonic_s": 297654.5239723}
+{"kind": "response", "path": "/measure", "request_id": "research-271", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227704, "virtual_time_s": 5419.879499, "measure_result": "no_signal"}, "monotonic_s": 297654.5240168}
+{"kind": "request", "path": "/measure", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-272", "position": {"x": 933.0000000000002, "y": -1616.0034034617624}, "channel": 20}, "monotonic_s": 297654.5240317}
+{"kind": "attempt", "request_id": "research-272", "attempt": 0, "monotonic_s": 297654.5240322}
+{"kind": "response", "path": "/measure", "request_id": "research-272", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227704, "virtual_time_s": 5425.879499, "measure_result": "no_signal"}, "monotonic_s": 297654.5240766}
+{"kind": "request", "path": "/exit", "request": {"arena_id": "default", "robot_id": "local-robot", "request_id": "research-273"}, "monotonic_s": 297654.5299035}
+{"kind": "attempt", "request_id": "research-273", "attempt": 0, "monotonic_s": 297654.5299057}
+{"kind": "response", "path": "/exit", "request_id": "research-273", "attempt": 0, "http_status": 200, "response": {"accepted": true, "real_timestamp_ms": 1789225227709, "virtual_time_s": 5425.879499, "exit_reason": "user_exit"}, "monotonic_s": 297654.5299926}

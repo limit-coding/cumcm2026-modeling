@@ -1,0 +1,23 @@
+{
+  "protocol_runs": 3655,
+  "identity_runs": 14,
+  "worst_replays": 3,
+  "cli_runs": 3,
+  "total_policy_runs": 3675,
+  "all_valid": true,
+  "inclusion_checks": 270709,
+  "max_inclusion_violation_m": 0.0,
+  "full_log_files": 109,
+  "kernel": {
+    "valid": true,
+    "path_comparisons": 1440,
+    "brute_optimal_checks": 360,
+    "max_path_error_m": 3.637978807091713e-12,
+    "commitment_checks": 972,
+    "candidate_fixtures": 36,
+    "continuous_true_state_checks": 1800,
+    "inputs_unmutated": true,
+    "note": "Route heuristic independently checked; no optimality or full-task no-regression theorem claimed."
+  },
+  "note": "Replays are not additional independent cases; geometry/route tests are not policy runs."
+}

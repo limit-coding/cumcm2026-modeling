@@ -113,3 +113,18 @@
 /verify_probe_identity.py -text
 /verify_probe_kernel.py -text
 /verify_probe_delivery.py -text
+
+"output/全程续行探针实验/**" -text
+/analyze_context.py -text
+/audit_context.py -text
+/archive_context.py -text
+/diagnose_context.py -text
+/finalize_context_docs.py -text
+/prepare_context_experiment.py -text
+/prepare_context_delivery.py -text
+/review_context_mechanism.py -text
+/run_context_model.py -text
+/verify_context_identity.py -text
+/verify_context_kernel.py -text
+/verify_context_delivery.py -text
+/verify_context_submodularity.py -text

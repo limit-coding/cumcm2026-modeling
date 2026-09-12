@@ -1,0 +1,117 @@
+{
+  "valid": true,
+  "additional_runs": 3,
+  "cases": [
+    {
+      "variant": "base",
+      "seed": 230206011,
+      "n": 16,
+      "layout": "clustered",
+      "error": "constant_positive",
+      "profile": 0,
+      "virtual_time_s": 1196.590516,
+      "move_m": 3287.952580674871,
+      "measure_count": 76,
+      "switch_count": 70,
+      "failed_clears": 3,
+      "directional_silences": 8,
+      "action_trace_sha256": "ee389fea6ff26833f110672eda33401a3a5dc1c7898a110e888153ffb2fda164",
+      "valid": true,
+      "mechanisms": {
+        "skipped_absent": 0,
+        "reordered_batches": 0,
+        "optical_memory_updates": 0,
+        "optical_removed_area_m2": 0.0,
+        "ready_completions": 0,
+        "extra_scans": 0,
+        "coverage_evaluations": 0
+      },
+      "probe_stats": {
+        "choices": 0,
+        "fallbacks": 0,
+        "reordered": 0,
+        "fraction_changed": 0
+      },
+      "context_stats": {
+        "route_captures": 0,
+        "committed_choices": 0,
+        "context_choices": 0,
+        "context_fallbacks": 0
+      }
+    },
+    {
+      "variant": "prior",
+      "seed": 230206011,
+      "n": 16,
+      "layout": "clustered",
+      "error": "constant_positive",
+      "profile": 0,
+      "virtual_time_s": 2679.750222,
+      "move_m": 9728.751113524055,
+      "measure_count": 112,
+      "switch_count": 94,
+      "failed_clears": 0,
+      "directional_silences": 10,
+      "action_trace_sha256": "c28efdf2d5549a6a9a8d90ce8195b46a9287e01acbd0a1d7e0b7040d1aa25a2a",
+      "valid": true,
+      "mechanisms": {
+        "skipped_absent": 0,
+        "reordered_batches": 0,
+        "optical_memory_updates": 0,
+        "optical_removed_area_m2": 0.0,
+        "ready_completions": 0,
+        "extra_scans": 0,
+        "coverage_evaluations": 0
+      },
+      "probe_stats": {
+        "choices": 3,
+        "fallbacks": 0,
+        "reordered": 0,
+        "fraction_changed": 0
+      },
+      "context_stats": {
+        "route_captures": 0,
+        "committed_choices": 0,
+        "context_choices": 0,
+        "context_fallbacks": 0
+      }
+    },
+    {
+      "variant": "c0_w25",
+      "seed": 230206011,
+      "n": 16,
+      "layout": "clustered",
+      "error": "constant_positive",
+      "profile": 0,
+      "virtual_time_s": 2682.692161,
+      "move_m": 9743.460812660205,
+      "measure_count": 112,
+      "switch_count": 94,
+      "failed_clears": 0,
+      "directional_silences": 10,
+      "action_trace_sha256": "96c5ad776ef9275fd2e0e4faf6292af94a735c41bf988dbac654d1b98f9e85bf",
+      "valid": true,
+      "mechanisms": {
+        "skipped_absent": 0,
+        "reordered_batches": 0,
+        "optical_memory_updates": 0,
+        "optical_removed_area_m2": 0.0,
+        "ready_completions": 0,
+        "extra_scans": 0,
+        "coverage_evaluations": 0
+      },
+      "probe_stats": {
+        "choices": 3,
+        "fallbacks": 0,
+        "reordered": 0,
+        "fraction_changed": 0
+      },
+      "context_stats": {
+        "route_captures": 29,
+        "committed_choices": 0,
+        "context_choices": 3,
+        "context_fallbacks": 0
+      }
+    }
+  ]
+}
