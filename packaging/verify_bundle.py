@@ -25,7 +25,7 @@ def main():
     manifest = json.loads((root/'MANIFEST.json').read_text(encoding='utf-8'))
     for name, expected in manifest['files'].items():
         assert hashlib.sha256((root/name).read_bytes()).hexdigest() == expected, name
-    for directory in ('路线边际价值实验', '局部续策价值实验'):
+    for directory in ('路线边际价值实验', '局部续策价值实验', '续策计算复用实验'):
         folder = root/'output'/directory
         if not folder.exists():
             continue
@@ -39,6 +39,12 @@ def main():
     ]
     if (root/'run_continuation_model.py').exists():
         commands.append(['run_continuation_model.py', '--strategy', 'd2_50', '--seed', '42', '--count', '13'])
+    if (root/'run_reuse_model.py').exists():
+        commands.extend([
+            ['run_reuse_model.py', '--check'],
+            ['run_reuse_model.py', '--strategy', 'original', '--seed', '42', '--count', '13'],
+            ['run_reuse_model.py', '--strategy', 'recommended', '--seed', '42', '--count', '13'],
+        ])
     checks = []
     for command in commands:
         result = subprocess.run([sys.executable, '-X', 'utf8', *command], cwd=root,
@@ -49,6 +55,11 @@ def main():
         print('CHECK', command, 'exit', result.returncode, flush=True)
         if result.returncode:
             raise RuntimeError(result.stdout+'\n'+result.stderr)
+    if (root/'run_reuse_model.py').exists():
+        original, optimized = [json.JSONDecoder().raw_decode(c['stdout'])[0] for c in checks[-2:]]
+        for field in ('action_trace_sha256', 'virtual_time_s', 'cleared_count', 'valid'):
+            assert original[field] == optimized[field], field
+        assert original['valid'] and optimized['variant'] == 'both'
     report = dict(package=package.name, sha256=hashlib.sha256(package.read_bytes()).hexdigest(),
                   source_commit=manifest['source_commit'], files=len(manifest['files']),
                   python=sys.version, platform=platform.system(), macos_tested=False, checks=checks)

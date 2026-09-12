@@ -6,6 +6,8 @@ ROOT = Path(__file__).resolve().parents[1]
 GIT = shutil.which('git') or str(Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/git.exe')
 OUT = ROOT/'releases'
 NAME = 'B3-B4-Verified-20260912'
+RESEARCH_DIRS = ('output/路线边际价值实验', 'output/局部续策价值实验',
+                 'output/续策计算复用实验')
 
 def git(*args):
     return subprocess.check_output([GIT, *args], cwd=ROOT)
@@ -37,7 +39,7 @@ def main():
         if any(p.startswith(d+'/') for d in dirs) and Path(p).suffix in {'.md', '.csv', '.png', '.bib'}:
             paths.add(p)
     if args.include_research:
-        for d in ('output/路线边际价值实验', 'output/局部续策价值实验'):
+        for d in RESEARCH_DIRS:
             manifest = json.loads(read(d+'/delivery_manifest.json'))
             paths.update(manifest)
             paths.add(d+'/delivery_manifest.json')
@@ -47,7 +49,7 @@ def main():
         # Experimental replay checks exact bytes, including historical CRLF.
         # Recover these from the committed audited snapshots, not checkout filters.
         restored = {}
-        for d in ('output/路线边际价值实验', 'output/局部续策价值实验'):
+        for d in RESEARCH_DIRS:
             frozen = json.loads(read(d+'/results/frozen.json'))
             with zipfile.ZipFile(io.BytesIO(read(d+'/source_snapshot.zip'))) as snapshot:
                 for p, expected in frozen.items():
@@ -159,6 +161,12 @@ python launch.py --check
 本包另附路线边际价值与局部续策价值两轮实验的候选代码、原始统计、图表和重放入口。
 后者独立700场确认名义平均快0.096065%，但未达到预设收益与CPU门槛；仅供研究，
 默认仍为已经验证的 bounded / exact。详见 `output/局部续策价值实验/README.md`。
+新增续策计算复用实验：组合版 both 相对原 d2_50 的独立串行程序耗时降低32.81%，
+700对新场景与84对压力场景动作和模拟费用一致。这个收益是程序计算加速，
+不能解释为机器狗任务时间降低32.81%；相对bounded的任务时间收益尚未确认稳定。
+研究入口：`python run_reuse_model.py --strategy recommended --seed 42 --count 13`；
+原实现对照：`python run_reuse_model.py --strategy original --seed 42 --count 13`。
+详见 `output/续策计算复用实验/README.md`，附原始数据、方案、图表与审计记录。
 旧版运行包仍保留在仓库 releases 目录。此次未新建完整论文、Word或PDF。
 '''
     files.update({p:s.encode('utf-8') for p,s in extras.items()})
