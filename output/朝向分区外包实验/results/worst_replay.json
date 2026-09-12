@@ -1,0 +1,72 @@
+{
+  "valid": true,
+  "additional_runs": 2,
+  "cases": [
+    {
+      "variant": "base",
+      "seed": 200202056,
+      "n": 12,
+      "layout": "minimum_radius",
+      "error": "constant_positive",
+      "profile": 2,
+      "virtual_time_s": 6463.339795,
+      "move_m": 22711.698988505694,
+      "measure_count": 313,
+      "switch_count": 287,
+      "failed_clears": 3,
+      "directional_silences": 23,
+      "action_trace_sha256": "cf9445d671ceba30d74ea9ce36ed056fa8575dede11179de4d41e83b4adf30c7",
+      "valid": true,
+      "mechanisms": {
+        "skipped_absent": 0,
+        "reordered_batches": 0,
+        "optical_memory_updates": 0,
+        "optical_removed_area_m2": 0.0,
+        "ready_completions": 0,
+        "extra_scans": 0,
+        "coverage_evaluations": 0
+      },
+      "orientation_stats": {
+        "projection_calls": 0,
+        "eligible_calls": 0,
+        "contractions": 0,
+        "removed_area_m2": 0.0,
+        "sectors_examined": 0,
+        "nonempty_sectors": 0
+      }
+    },
+    {
+      "variant": "eager_128",
+      "seed": 200202056,
+      "n": 12,
+      "layout": "minimum_radius",
+      "error": "constant_positive",
+      "profile": 2,
+      "virtual_time_s": 6549.749947,
+      "move_m": 23163.749754511355,
+      "measure_count": 313,
+      "switch_count": 286,
+      "failed_clears": 2,
+      "directional_silences": 22,
+      "action_trace_sha256": "0c5280414a73ecd002a6b83cae24ead073c6de5c6c87677501f95bd0eb8fdb7a",
+      "valid": true,
+      "mechanisms": {
+        "skipped_absent": 0,
+        "reordered_batches": 0,
+        "optical_memory_updates": 0,
+        "optical_removed_area_m2": 0.0,
+        "ready_completions": 0,
+        "extra_scans": 0,
+        "coverage_evaluations": 0
+      },
+      "orientation_stats": {
+        "projection_calls": 47,
+        "eligible_calls": 26,
+        "contractions": 8,
+        "removed_area_m2": 43009.126410792385,
+        "sectors_examined": 3328,
+        "nonempty_sectors": 1077
+      }
+    }
+  ]
+}
