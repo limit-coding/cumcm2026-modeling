@@ -7,7 +7,10 @@ GIT = shutil.which('git') or str(Path.home()/'.cache/codex-runtimes/codex-primar
 OUT = ROOT/'releases'
 NAME = 'B3-B4-Verified-20260912'
 RESEARCH_DIRS = ('output/路线边际价值实验', 'output/局部续策价值实验',
-                 'output/续策计算复用实验', 'output/测向残差预测实验')
+                 'output/续策计算复用实验', 'output/测向残差预测实验',
+                 'output/朝向分区外包实验', 'output/朝向联合记忆实验',
+                 'output/分支预测探针实验', 'output/全程续行探针实验',
+                 'output/跨频道探针实验')
 
 def git(*args):
     return subprocess.check_output([GIT, *args], cwd=ROOT)
@@ -72,7 +75,10 @@ def main():
     ap.add_argument('--count', type=int, choices=range(10,17), default=13)
     ap.add_argument('--check', action='store_true')
     ap.add_argument('--compare', action='store_true')
+    ap.add_argument('--candidate', action='store_true', help='Run the latest Q4 cross-channel research candidate')
     a=ap.parse_args()
+    if a.candidate and (a.mode!=4 or a.compare or a.check):
+        ap.error('--candidate requires --mode 4 and cannot be combined with --compare or --check')
     manifest=json.loads((ROOT/'MANIFEST.json').read_text(encoding='utf-8'))
     for name, expected in manifest['files'].items():
         if hashlib.sha256((ROOT/name).read_bytes()).hexdigest()!=expected:
@@ -84,7 +90,9 @@ def main():
         print('Package integrity and both policy gates: OK')
         return
     args=['--seed',str(a.seed),'--count',str(a.count)]
-    if a.compare:
+    if a.candidate:
+        subprocess.run([sys.executable,'-X','utf8',str(ROOT/'run_cross_model.py'),'--strategy','j1_w100',*args],cwd=ROOT,check=True)
+    elif a.compare:
         script='run_transfer_model.py' if a.mode==3 else 'run_q4_redesign_model.py'
         for strategy in ('local','recommended'):
             subprocess.run([sys.executable,'-X','utf8',str(ROOT/script),'--strategy',strategy,*args],cwd=ROOT,check=True)
@@ -172,9 +180,21 @@ python launch.py --check
 研究回放：`python run_history_model.py --strategy local_50 --seed 42 --count 13`；
 `--strategy recommended`仍运行bounded。完整来源甄别、可观测性反例、原始数据、
 分源数图表和日志审计见 `output/测向残差预测实验/README.md`。
-尚未完成验证的朝向分区实验不包含在本包中。
+本包继续补入已完成的朝向分区、联合记忆、分支探针、全程续行和跨频道探针五轮研究。
+最新跨频道候选j1_w100：10—16源各100场配对确认，平均比exact快1.127535%，
+501/700场更快，最坏单场慢14.30%；原历史及压力门槛通过。
+它比未发布的prior研究版平均慢0.400%，未通过当轮全部预设条件，独立复核尚未进行。
+因此默认bounded/exact不变；可单独运行最新候选（这不是官方成绩或全局最优保证）：
+`python launch.py --mode 4 --candidate --seed 42 --count 13`。
+Windows另有 `Run-Q4-Cross-Candidate-Windows.cmd`，macOS另有
+`Run-Q4-Cross-Candidate-macOS.command`，分别使用同一候选。
+方法、原始数据、分源数统计及四张图见 `output/跨频道探针实验/README.md`。
+各研究文件中的“仅本地保存”描述其归档时状态；用户随后明确授权本次v5打包上传，
+这不表示启动后续自动发布。未完成的固定候选复核没有伪造数据或纳入已验证成绩。
 旧版运行包仍保留在仓库 releases 目录。此次未新建完整论文、Word或PDF。
 '''
+        extras['Run-Q4-Cross-Candidate-Windows.cmd'] = extras['Run-Q4-Windows.cmd'].replace('launch.py --mode 4','launch.py --mode 4 --candidate')
+        extras['Run-Q4-Cross-Candidate-macOS.command'] = extras['Run-Q4-macOS.command'].replace('launch.py --mode 4','launch.py --mode 4 --candidate')
     files.update({p:s.encode('utf-8') for p,s in extras.items()})
     manifest = dict(source_commit=ref, files={p:hashlib.sha256(b).hexdigest() for p,b in sorted(files.items())})
     files['MANIFEST.json'] = json.dumps(manifest,ensure_ascii=False,indent=2).encode('utf-8')
