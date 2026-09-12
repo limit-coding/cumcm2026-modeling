@@ -1,0 +1,138 @@
+{
+  "source_count": 187,
+  "source_matches_original": true,
+  "mac_launcher_syntax_passed": 11,
+  "windows_native_tested": false,
+  "embedded_simulator_matches": {
+    "b3_fusion_standalone.py": {
+      "jammer_sim/engine.py": true,
+      "jammer_sim/scenario.py": true
+    },
+    "b3_fusion_compact.py": {
+      "jammer_sim/engine.py": true,
+      "jammer_sim/scenario.py": true
+    }
+  },
+  "smoke_results": [
+    {
+      "policy": "q3_01",
+      "title": "01 Baseline",
+      "question": 3,
+      "exit_code": 0,
+      "passed": true,
+      "average_time_s": 244.46165492307694,
+      "scenario_sha256": "560142779a18351deb5556a315e45b121f025c79eccaa7da8ec83b0e445b9949",
+      "cleared_count": 13,
+      "total_targets": 13,
+      "virtual_time_s": 3178.001514,
+      "failed_clear_count": 0,
+      "summary": "q3_01/summary.json",
+      "same_scenario": true
+    },
+    {
+      "policy": "q3_41",
+      "title": "41 Policy B",
+      "question": 3,
+      "exit_code": 0,
+      "passed": true,
+      "average_time_s": 212.89047015384617,
+      "scenario_sha256": "560142779a18351deb5556a315e45b121f025c79eccaa7da8ec83b0e445b9949",
+      "cleared_count": 13,
+      "total_targets": 13,
+      "virtual_time_s": 2767.576112,
+      "failed_clear_count": 0,
+      "summary": "q3_41/summary.json",
+      "same_scenario": true
+    },
+    {
+      "policy": "q3_fusion",
+      "title": "学长融合 guarded_all",
+      "question": 3,
+      "exit_code": 0,
+      "passed": true,
+      "average_time_s": 255.70020815384618,
+      "scenario_sha256": "560142779a18351deb5556a315e45b121f025c79eccaa7da8ec83b0e445b9949",
+      "cleared_count": 13,
+      "total_targets": 13,
+      "virtual_time_s": 3324.102706,
+      "failed_clear_count": 0,
+      "summary": "q3_fusion/local/20260912_104408_569468/summary.json",
+      "same_scenario": true
+    },
+    {
+      "policy": "q3_fusion_new",
+      "title": "新融合 compact_near",
+      "question": 3,
+      "exit_code": 0,
+      "passed": true,
+      "average_time_s": 255.74111353846155,
+      "scenario_sha256": "560142779a18351deb5556a315e45b121f025c79eccaa7da8ec83b0e445b9949",
+      "cleared_count": 13,
+      "total_targets": 13,
+      "virtual_time_s": 3324.634476,
+      "failed_clear_count": 0,
+      "summary": "q3_fusion_new/local/20260912_104410_513967/summary.json",
+      "same_scenario": true
+    },
+    {
+      "policy": "q4_01",
+      "title": "01 Baseline",
+      "question": 4,
+      "exit_code": 0,
+      "passed": true,
+      "average_time_s": 464.99030823076924,
+      "scenario_sha256": "de471477e003c2721a186f4280b41a0d5f9b6147bcc0ba7eac8d33e0e4367036",
+      "cleared_count": 13,
+      "total_targets": 13,
+      "virtual_time_s": 6044.874007,
+      "failed_clear_count": 4,
+      "summary": "q4_01/summary.json",
+      "same_scenario": true
+    },
+    {
+      "policy": "q4_07ab",
+      "title": "07A（实际为07 AB）",
+      "question": 4,
+      "exit_code": 0,
+      "passed": true,
+      "average_time_s": 467.778258923077,
+      "scenario_sha256": "de471477e003c2721a186f4280b41a0d5f9b6147bcc0ba7eac8d33e0e4367036",
+      "cleared_count": 13,
+      "total_targets": 13,
+      "virtual_time_s": 6081.117366,
+      "failed_clear_count": 3,
+      "summary": "q4_07ab/summary.json",
+      "same_scenario": true
+    },
+    {
+      "policy": "q4_combo",
+      "title": "学长 Combo",
+      "question": 4,
+      "exit_code": 0,
+      "passed": true,
+      "average_time_s": 460.0369264615384,
+      "scenario_sha256": "de471477e003c2721a186f4280b41a0d5f9b6147bcc0ba7eac8d33e0e4367036",
+      "cleared_count": 13,
+      "total_targets": 13,
+      "virtual_time_s": 5980.480044,
+      "failed_clear_count": 4,
+      "summary": "q4_combo/summary.json",
+      "same_scenario": true
+    },
+    {
+      "policy": "q4_combo_plus",
+      "title": "Combo+（Combo35）",
+      "question": 4,
+      "exit_code": 0,
+      "passed": true,
+      "average_time_s": 466.69728961538465,
+      "scenario_sha256": "de471477e003c2721a186f4280b41a0d5f9b6147bcc0ba7eac8d33e0e4367036",
+      "cleared_count": 13,
+      "total_targets": 13,
+      "virtual_time_s": 6067.064765,
+      "failed_clear_count": 4,
+      "summary": "q4_combo_plus/summary.json",
+      "same_scenario": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "active_policy_b/policy.py",
+  "sha256": "2f275bdde4e6e6699841658873f19f38336602cecac84e4facd25616bccec333",
+  "snapshot_date": "2026-09-11",
+  "version": "locked_b_v2",
+  "recommended_policy": "active_b_cost",
+  "selected_options": {
+    "lambda_info": 0.0,
+    "future_weight": 1.0,
+    "information_waypoints": true,
+    "dynamic_placement": true,
+    "voi": true,
+    "max_detour_m": 120.0,
+    "min_saving_s": 2.0,
+    "max_insertions": 2,
+    "risk_weight": 0.25,
+    "shortlist": 12
+  },
+  "training_cases": 48,
+  "paired_test": {
+    "simulator": "original simulator (not experience simulator_v2)",
+    "cases": 400,
+    "A_mean_s": 254.7244350933,
+    "B_mean_s": 245.0956248235,
+    "wins": 357,
+    "losses": 43,
+    "A_cleared": 5040,
+    "B_cleared": 5040,
+    "total_targets": 5040
+  },
+  "previous_snapshot_sha256": "8fb4db89627bb74f69e0c15d6760a1d754c3a318010978de420e669637058d36",
+  "note": "41 is the locked paired-test B. 42/43 share its source but use lambda=2/5 training variants. Benchmark1000 results belong to the archived previous snapshot; they are not new-version measurements."
+}

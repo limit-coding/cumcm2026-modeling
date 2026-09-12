@@ -1,0 +1,349 @@
+{
+  "policy": "guarded_all",
+  "title": "最终融合版（独立测试）",
+  "source": "synthetic_not_official",
+  "case_code": "",
+  "complete": true,
+  "stop_reason": "continuous_coverage_and_all_found_cleared",
+  "policy_result": {
+    "source": "local synthetic grouped partial-coverage strategy",
+    "config": {
+      "policy": "adaptive",
+      "local": "lookahead",
+      "lateral": 30.0,
+      "opportunistic_area": 2400000.0,
+      "improve_route": true,
+      "rho": 1125.0,
+      "rotation": 0.0,
+      "sector_pruning": true,
+      "flexible_stations": true,
+      "auto_rotation": true,
+      "share_measurements": true,
+      "use_negative_information": true
+    },
+    "complete": true,
+    "stop_reason": "continuous_coverage_and_all_found_cleared",
+    "cleared_count": 13,
+    "cleared_channels": [
+      1,
+      2,
+      5,
+      7,
+      8,
+      9,
+      11,
+      12,
+      14,
+      15,
+      18,
+      19,
+      20
+    ],
+    "virtual_time_s": 3324.102706,
+    "average_time_s": 255.70020815384618,
+    "program_time_s": 0.8098829169757664,
+    "move_m": 13110.513535226524,
+    "measure_count": 109,
+    "switch_count": 92,
+    "clear_count": 13,
+    "failed_clears": 0,
+    "remaining_area_m2": 0.0,
+    "actions": 124,
+    "scan_count": 7,
+    "group_mode": "pool",
+    "points_per_group": 3,
+    "rho_m": 1125.907293273231,
+    "group_scans": [
+      0,
+      0
+    ],
+    "group_measures": [
+      0,
+      0
+    ],
+    "group_switches": 0,
+    "phase_move_m": {
+      "scan": 3475.7335179277443,
+      "localize": 9634.780017298779,
+      "share": 0.0
+    },
+    "a_discovered_count": 0,
+    "discovery_group": {
+      "1": null,
+      "2": null,
+      "5": null,
+      "7": null,
+      "8": null,
+      "9": null,
+      "14": null,
+      "15": null,
+      "19": null,
+      "20": null,
+      "11": null,
+      "12": null,
+      "18": null
+    },
+    "empty_channels": [
+      3,
+      4,
+      6,
+      10,
+      13,
+      16,
+      17
+    ],
+    "negative_overlay_fallbacks": 0,
+    "visits": [
+      {
+        "index": null,
+        "group": null,
+        "channels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "point": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "index": null,
+        "group": null,
+        "channels": [
+          3,
+          4,
+          6,
+          10,
+          11,
+          12,
+          13,
+          16,
+          17,
+          18
+        ],
+        "point": [
+          -97.8329476679509,
+          1119.9286960815073
+        ]
+      },
+      {
+        "index": null,
+        "group": null,
+        "channels": [
+          3,
+          4,
+          6,
+          10,
+          11,
+          12,
+          13,
+          16,
+          17,
+          18
+        ],
+        "point": [
+          920.8676331392797,
+          644.7789989823457
+        ]
+      },
+      {
+        "index": null,
+        "group": null,
+        "channels": [
+          3,
+          4,
+          6,
+          10,
+          12,
+          13,
+          16,
+          17,
+          18
+        ],
+        "point": [
+          1018.5590443186563,
+          -474.9761312398724
+        ]
+      },
+      {
+        "index": null,
+        "group": null,
+        "channels": [
+          3,
+          4,
+          6,
+          10,
+          13,
+          16,
+          17,
+          18
+        ],
+        "point": [
+          161.0272127078336,
+          -1245.20799583721
+        ]
+      },
+      {
+        "index": null,
+        "group": null,
+        "channels": [
+          3,
+          4,
+          6,
+          10,
+          13,
+          16,
+          17,
+          18
+        ],
+        "point": [
+          -920.8891282525921,
+          -644.8174351517761
+        ]
+      },
+      {
+        "index": null,
+        "group": null,
+        "channels": [
+          3,
+          4,
+          6,
+          10,
+          13,
+          16,
+          17
+        ],
+        "point": [
+          -1018.4394499840859,
+          474.8298931979886
+        ]
+      }
+    ],
+    "rr_history": {},
+    "fusion_variant": "all",
+    "fusion_options": {
+      "region": true,
+      "route": true,
+      "step": true
+    },
+    "planning": {
+      "region_accepts": 156,
+      "region_rejects": 156,
+      "static_saving_m": 288.8351579350817,
+      "plans": 49
+    },
+    "certified_scans": 6,
+    "max_local_steps": 5,
+    "count_bound_eliminated": [],
+    "count_bound_enabled": true,
+    "latency_weight": 0.25,
+    "latency_guard_used": 0,
+    "release_variant": "guarded_all"
+  },
+  "cleared_count": 13,
+  "virtual_time_s": 3324.102706,
+  "average_time_s": 255.70020815384618,
+  "program_time_s": 1.7095260829664767,
+  "public_metrics": {
+    "cleared_count": 13,
+    "cleared_channels": [
+      1,
+      2,
+      5,
+      7,
+      8,
+      9,
+      11,
+      12,
+      14,
+      15,
+      18,
+      19,
+      20
+    ],
+    "virtual_time_s": 3324.102706,
+    "average_clear_time_s": 255.70020815384618,
+    "movement_distance_m": 13110.513535226522,
+    "cost_seconds": {
+      "move": 2622.102706,
+      "switch": 92.0,
+      "measure": 545.0,
+      "optical": 39.0,
+      "laser": 26.0
+    },
+    "measurement_count": 109,
+    "failed_clear_count": 0,
+    "accepted_actions": 124,
+    "retry_count": 0,
+    "rejected_requests": [],
+    "unknown_requests": [],
+    "integrity_issues": [],
+    "clean_exit": true,
+    "local_observed_runtime_s": 0.8088187919929624,
+    "integrity_ok": true
+  },
+  "error": null,
+  "official_total": null,
+  "clearance_rate": 1.0,
+  "verification_status": "local_truth",
+  "evaluation": {
+    "source": "synthetic_not_official",
+    "state": "ended",
+    "end_reason": "user_exit",
+    "total_targets": 13,
+    "cleared_count": 13,
+    "cleared_channels": [
+      1,
+      2,
+      5,
+      7,
+      8,
+      9,
+      11,
+      12,
+      14,
+      15,
+      18,
+      19,
+      20
+    ],
+    "remaining_channels": [],
+    "cleared_fraction": 1.0,
+    "virtual_time_s": 3324.102706,
+    "average_clear_time_s": 255.70020815384618,
+    "program_runtime_s": 0.808909917017445,
+    "movement_distance_m": 13110.513535226522,
+    "cost_seconds": {
+      "move": 2622.102706,
+      "switch": 92.0,
+      "measure": 545.0,
+      "optical": 39.0,
+      "laser": 26.0
+    },
+    "accepted_actions": 124
+  },
+  "verification": {
+    "matches_truth_accounting": true,
+    "mismatched_fields": []
+  },
+  "passed": true,
+  "zero_failed_clear": true
+}

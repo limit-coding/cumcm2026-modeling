@@ -1,0 +1,50 @@
+[
+  {
+    "key": "q3_01",
+    "question": 3,
+    "label": "01 Baseline",
+    "implementation": "frozen"
+  },
+  {
+    "key": "q3_41",
+    "question": 3,
+    "label": "41 Policy B",
+    "implementation": "active_b_cost"
+  },
+  {
+    "key": "q3_fusion",
+    "question": 3,
+    "label": "学长融合 guarded_all",
+    "implementation": "b3_fusion_standalone.py"
+  },
+  {
+    "key": "q3_fusion_new",
+    "question": 3,
+    "label": "新融合 compact_near",
+    "implementation": "b3_fusion_compact.py"
+  },
+  {
+    "key": "q4_01",
+    "question": 4,
+    "label": "01 Baseline",
+    "implementation": "baseline"
+  },
+  {
+    "key": "q4_07ab",
+    "question": 4,
+    "label": "07A（实际为07 AB）",
+    "implementation": "ab"
+  },
+  {
+    "key": "q4_combo",
+    "question": 4,
+    "label": "学长 Combo",
+    "implementation": "github"
+  },
+  {
+    "key": "q4_combo_plus",
+    "question": 4,
+    "label": "Combo+（Combo35）",
+    "implementation": "github_plus"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "count": 13,
+  "layout": "uniform",
+  "error": "hashed",
+  "beam": "mixed",
+  "candidates": [
+    "q3_01",
+    "q3_41",
+    "q3_fusion",
+    "q3_fusion_new",
+    "q4_01",
+    "q4_07ab",
+    "q4_combo",
+    "q4_combo_plus"
+  ],
+  "python": "3.12.5 (v3.12.5:ff3bc82f7c9, Aug  7 2024, 05:32:06) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "source_manifest_sha256": "ad60b641b52564537155b22dc6ee9f869f8a0f0acdc40b523f63cdf7017cb08d",
+  "entry_sha256": {
+    "run.py": "026b3ebb767050e68d0af3dbb8e43af025103abdcafb3acbd114ba76bb73174a",
+    "adapters/cases_q4.py": "30aed97bda47a48b0b676c7fb23ea853e50e8cfac3a9e2ee7af80870db3b57c3",
+    "adapters/run_q4.py": "19e7667e3b8be1f01678bfbf2be52c023d556548826711beb0007c16c505baf5"
+  },
+  "scenario_sha256": {
+    "3": "560142779a18351deb5556a315e45b121f025c79eccaa7da8ec83b0e445b9949",
+    "4": "de471477e003c2721a186f4280b41a0d5f9b6147bcc0ba7eac8d33e0e4367036"
+  }
+}
