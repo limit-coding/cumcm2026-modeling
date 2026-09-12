@@ -1,0 +1,39 @@
+{
+  "version": "v5",
+  "mode": 4,
+  "strategy": "j1_w100",
+  "archive": "B3-B4-Verified-20260912-v5.zip",
+  "archive_sha256": "3765eaff083c9b242bb6f633e1812f21f58c90ca31fae2a86045b24e1d028120",
+  "source_hashes": {
+    "output/B题第四问/code/controller4.py": "401f1e5c9c2098451608a96cf374ca7c7a20e0b03bf1a2af1b40438b094be129",
+    "output/B题第三问/code/controller.py": "b76330176460c71fd8356eb748f83558ae8fa11e81f7a8e03e3bce5aacfd6275",
+    "output/B题第三问/code/geometry3.py": "e5795738fa4906a7e296a85bcc2e4fcdfdc76ad608fefb3a56ba793aaeeccb8d",
+    "output/B题第一问/code/geometry.py": "0034fbb64e469971f55970ca66380e6a425b16b886e4fa82efdf70f1f7bd1cc1",
+    "output/B题第四问/code/geometry4.py": "5130e72da285f356a3bb44d71cce82a3f573c24d6317e5273ce349f2adad493f",
+    "output/跨频道探针实验/cross_policy.py": "36c7ee31aff2b5908c89d72073c850dfae7877dcc61ede58744bb6540ff67079",
+    "output/跨频道探针实验/cross_prediction.py": "10bd54f1febe02b38fc6c660e2e32954659a6e4a8aa32e06ddcd6827be58d62e",
+    "output/分支预测探针实验/probe_prediction.py": "0d56939b853e4952174e77afced0c0e2f283407050ed71022527e760c4d23546",
+    "output/分支预测探针实验/probe_policy.py": "bc588c6e430f1cc87b11088c9c8c8ac18650d2a8a13b796759dc049f6858f85a",
+    "output/持续优化/improvements.py": "b83d993e2d8486cf0046bd35afd8d1e0dfa09599211e5f1cc4a79198c26d33a5",
+    "output/朝向联合记忆实验/joint_policy.py": "b0acbc63ca38061e3ca9b8475fd79fe045ded63aa8967c07bbd6ce4742e5db2b",
+    "output/朝向联合记忆实验/joint_geometry.py": "1bfe97d8779196f846c1fd89399ac7d0fe60013d6bfdb3c4b98c0845493b44e4",
+    "output/朝向分区外包实验/orientation_geometry.py": "dc12b58bb9208c0548042a018113eebd1933f78b2dc2b09272b7846a165ce2f3",
+    "output/朝向分区外包实验/orientation_policy.py": "12b479da12a1b1753e81bec15657328af03e3048fd0ef3ce4ed47101791b25a4",
+    "output/第四问结构优化实验/q4_redesign.py": "53174504acba0eaadebc9cce6460ee98d3ab1052d5a5b59c6332e979bb3f25da",
+    "output/科研迁移稳定性实验/research_policy4.py": "5b78f7c974f149b1c99f0174bb60961bb017ebc3a6380a6775658b2212312b8b",
+    "output/B题第三问/simulator/jammer_sim/__init__.py": "9d71dec2b42f7a9021928b8a45c8504001e467314024ba74fdf9e9861abf7c59",
+    "output/B题第三问/simulator/jammer_sim/scenario.py": "343202aa3ce5c5a4e5b6b16dee5c374572909f87286ef3dd6c1eca0ee32de9b2",
+    "output/B题第三问/simulator/jammer_sim/engine.py": "522fe20a5f57d9f2b97a1cab512dc3c2fb60dd2650995b5ac390748b17797de9",
+    "output/B题第三问/simulator/jammer_sim/protocol.py": "76f0304d8ddc82704e56171a682e72e479c4d9e15f8c83125ad9f57b60198d7a",
+    "output/B题第三问/simulator/jammer_sim/client.py": "bac3f1cfae278c89ff556821b8ae63dc1500eace9b2f1b9bcb2a087846f7dcb6",
+    "output/B题第四问/code/experiments4.py": "c3d1711c68a1fb4d248fe650e4dadb7317fd5368a8ed7976640144ba96bf7428",
+    "output/科研迁移稳定性实验/run_stability.py": "93f4d50fa00109d2a73200e2c07ea8cdb1381ed305132f38a7498d023b059439",
+    "output/B题第四问/results/selected_config.json": "d516bc20d217a5723e4ca70732f212771887eb024e964474141e969ff626e747"
+  },
+  "transformations": [
+    "Remove workspace bootstrap imports and sys.path insertion",
+    "Remove offline main functions and unused Ref01/Ref41/BoundOriginal/policy_class",
+    "Extract only safe_bounds from density and closest_clear from improvements",
+    "Extract existing local case/valid/execute and DirectionalSession; lock parent/config/output paths"
+  ]
+}

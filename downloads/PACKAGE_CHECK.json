@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "platform": "Windows",
+  "paired_cases": 33,
+  "paired_runs": 66,
+  "packages": [
+    {
+      "version": "v4",
+      "mode": 3,
+      "strategy": "local_50",
+      "files": 34,
+      "bytes": 54825,
+      "sha256": "2b5d63a06446ca8fb78d6c83b8f87b8fb9af6f2301341fd55e4e95559edf5ae9",
+      "package": "B3-v4-NewAlgorithm-20260913.zip",
+      "passed": true,
+      "checks": [
+        {
+          "command": [
+            "run.py",
+            "--check"
+          ],
+          "expected_exit": 0,
+          "actual_exit": 0
+        },
+        {
+          "command": [
+            "run.py",
+            "--seed",
+            "42",
+            "--count",
+            "13"
+          ],
+          "expected_exit": 0,
+          "actual_exit": 0
+        },
+        {
+          "command": [
+            "run.py",
+            "--strategy",
+            "baseline"
+          ],
+          "expected_exit": 2,
+          "actual_exit": 2
+        },
+        {
+          "command": [
+            "setup_env.py",
+            "--run",
+            "--check"
+          ],
+          "actual_exit": 0,
+          "scope": "Fresh QA venv with inherited installed dependencies; no fresh network pip install"
+        }
+      ],
+      "macos_tested": false
+    },
+    {
+      "version": "v5",
+      "mode": 4,
+      "strategy": "j1_w100",
+      "files": 37,
+      "bytes": 55208,
+      "sha256": "0b0f1695dbf115b4246363ed20e8b392035e14003c0671bad0e230999ff299d5",
+      "package": "B4-v5-NewAlgorithm-20260913.zip",
+      "passed": true,
+      "checks": [
+        {
+          "command": [
+            "run.py",
+            "--check"
+          ],
+          "expected_exit": 0,
+          "actual_exit": 0
+        },
+        {
+          "command": [
+            "run.py",
+            "--seed",
+            "42",
+            "--count",
+            "13"
+          ],
+          "expected_exit": 0,
+          "actual_exit": 0
+        },
+        {
+          "command": [
+            "run.py",
+            "--strategy",
+            "baseline"
+          ],
+          "expected_exit": 2,
+          "actual_exit": 2
+        },
+        {
+          "command": [
+            "setup_env.py",
+            "--run",
+            "--check"
+          ],
+          "actual_exit": 0,
+          "scope": "Fresh QA venv with inherited installed dependencies; no fresh network pip install"
+        }
+      ],
+      "macos_tested": false
+    }
+  ],
+  "note": "Only runtime package checks are published. Detailed original research and QA raw logs remain local."
+}
