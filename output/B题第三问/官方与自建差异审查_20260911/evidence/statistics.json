@@ -1,0 +1,328 @@
+{
+  "layout": {
+    "boundary": {
+      "frozen": 277.1621185806612,
+      "active_b_cost": 273.0254309924267,
+      "github_guarded_all": 277.9321515552051
+    },
+    "clustered": {
+      "frozen": 166.54011295664284,
+      "active_b_cost": 160.9486255468718,
+      "github_guarded_all": 165.31177961182325
+    },
+    "minimum_radius": {
+      "frozen": 262.12093237827474,
+      "active_b_cost": 252.42615629899268,
+      "github_guarded_all": 257.18790081282236
+    },
+    "uniform": {
+      "frozen": 255.87819802039286,
+      "active_b_cost": 242.46047927442766,
+      "github_guarded_all": 250.73418044561905
+    }
+  },
+  "error_model": {
+    "constant_negative": {
+      "frozen": 238.96933655181203,
+      "active_b_cost": 233.15782573888166,
+      "github_guarded_all": 235.09554564727335
+    },
+    "constant_positive": {
+      "frozen": 239.2613987282326,
+      "active_b_cost": 231.08236786331503,
+      "github_guarded_all": 238.31459455709935
+    },
+    "hashed": {
+      "frozen": 240.76497706911059,
+      "active_b_cost": 233.05549449519688,
+      "github_guarded_all": 235.60151980519115
+    },
+    "smooth": {
+      "frozen": 239.08680124686583,
+      "active_b_cost": 231.07362855309867,
+      "github_guarded_all": 239.33613595517284
+    },
+    "zero": {
+      "frozen": 244.04418882394344,
+      "active_b_cost": 232.70654849040636,
+      "github_guarded_all": 240.6097195671005
+    }
+  },
+  "total_targets": {
+    "10": {
+      "frozen": 292.4254383675,
+      "active_b_cost": 282.5140771325,
+      "github_guarded_all": 286.171455615
+    },
+    "12": {
+      "frozen": 257.3673268770833,
+      "active_b_cost": 247.18004683958333,
+      "github_guarded_all": 258.66628767916666
+    },
+    "13": {
+      "frozen": 242.97268482692309,
+      "active_b_cost": 238.55556837307694,
+      "github_guarded_all": 238.6210674576923
+    },
+    "14": {
+      "frozen": 229.3119035357143,
+      "active_b_cost": 221.30166604642858,
+      "github_guarded_all": 225.90263071785714
+    },
+    "15": {
+      "frozen": 220.84792906,
+      "active_b_cost": 212.35096424,
+      "github_guarded_all": 218.73818294666665
+    },
+    "16": {
+      "frozen": 203.84511897604168,
+      "active_b_cost": 196.85176122604167,
+      "github_guarded_all": 201.65922111770834
+    }
+  },
+  "recent_official": {
+    "frozen": {
+      "n": 4,
+      "counts": [
+        12,
+        10,
+        16,
+        11
+      ],
+      "mean": 267.44237032395836,
+      "total_time_mean": 3186.20669725,
+      "move_time_mean": 2469.45669725
+    },
+    "active_b_cost": {
+      "n": 2,
+      "counts": [
+        12,
+        14
+      ],
+      "mean": 251.58446252976188,
+      "total_time_mean": 3257.6862665,
+      "move_time_mean": 2560.6862665
+    },
+    "github_guarded_all": {
+      "n": 6,
+      "counts": [
+        15,
+        16,
+        16,
+        14,
+        16,
+        14
+      ],
+      "mean": 213.65428827152778,
+      "total_time_mean": 3232.636092333333,
+      "move_time_mean": 2556.9694256666667
+    }
+  },
+  "diameters": [
+    {
+      "path": "official_batch\\results\\20260911_195612_383273\\001_frozen",
+      "clear_position_diameter_m": 3461.8925234959506,
+      "target_diameter_lower_bound_m": 3421.8925234959506
+    },
+    {
+      "path": "official_batch\\results\\20260911_195612_383273\\002_active_b_cost",
+      "clear_position_diameter_m": 3166.2993001173054,
+      "target_diameter_lower_bound_m": 3126.2993001173054
+    },
+    {
+      "path": "official_batch\\results\\20260911_195612_383273\\003_active_b_cost",
+      "clear_position_diameter_m": 3232.6336012209026,
+      "target_diameter_lower_bound_m": 3192.6336012209026
+    },
+    {
+      "path": "official_batch\\results\\20260911_195612_383273\\004_frozen",
+      "clear_position_diameter_m": 3119.6296566575757,
+      "target_diameter_lower_bound_m": 3079.6296566575757
+    },
+    {
+      "path": "output\\B题第三问\\official_runs\\practice_20260911_001",
+      "clear_position_diameter_m": 3207.570781494777,
+      "target_diameter_lower_bound_m": 3167.570781494777
+    },
+    {
+      "path": "output\\B题第三问\\official_runs\\practice_20260911_143425_488391",
+      "clear_position_diameter_m": 3131.656755113125,
+      "target_diameter_lower_bound_m": 3091.656755113125
+    },
+    {
+      "path": "output\\B题第三问\\official_runs\\practice_20260911_143841_955597",
+      "clear_position_diameter_m": 3029.266555939651,
+      "target_diameter_lower_bound_m": 2989.266555939651
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\active_b_balanced\\20260911_220830_362583",
+      "clear_position_diameter_m": 3172.351333759776,
+      "target_diameter_lower_bound_m": 3132.351333759776
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\active_b_cost\\20260911_191847_812874",
+      "clear_position_diameter_m": 3051.9997178756857,
+      "target_diameter_lower_bound_m": 3011.9997178756857
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\active_b_cost\\20260911_191922_679402",
+      "clear_position_diameter_m": 3423.8065237909636,
+      "target_diameter_lower_bound_m": 3383.8065237909636
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\active_b_cost\\20260911_191948_274732",
+      "clear_position_diameter_m": 3307.9302118149885,
+      "target_diameter_lower_bound_m": 3267.9302118149885
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\active_b_cost\\20260911_192018_529214",
+      "clear_position_diameter_m": 3298.044749219121,
+      "target_diameter_lower_bound_m": 3258.044749219121
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\active_b_cost\\20260911_192044_456489",
+      "clear_position_diameter_m": 2384.678224062697,
+      "target_diameter_lower_bound_m": 2344.678224062697
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\active_b_cost\\20260911_192610_917246",
+      "clear_position_diameter_m": 3323.905699018307,
+      "target_diameter_lower_bound_m": 3283.905699018307
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\active_b_cost\\20260911_192725_390943",
+      "clear_position_diameter_m": 3161.103716941412,
+      "target_diameter_lower_bound_m": 3121.103716941412
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\active_b_cost\\20260911_192816_441577",
+      "clear_position_diameter_m": 3054.7985270263357,
+      "target_diameter_lower_bound_m": 3014.7985270263357
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\active_b_cost\\20260911_220022_710305",
+      "clear_position_diameter_m": 3076.508244048859,
+      "target_diameter_lower_bound_m": 3036.508244048859
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\active_b_cost\\20260911_220652_014947",
+      "clear_position_diameter_m": 3179.003344497229,
+      "target_diameter_lower_bound_m": 3139.003344497229
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\frozen\\20260911_172943_483555",
+      "clear_position_diameter_m": 3160.184181452104,
+      "target_diameter_lower_bound_m": 3120.184181452104
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\frozen\\20260911_173139_335828",
+      "clear_position_diameter_m": 2809.649978072957,
+      "target_diameter_lower_bound_m": 2769.649978072957
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\frozen\\20260911_192107_629351",
+      "clear_position_diameter_m": 3129.095058055386,
+      "target_diameter_lower_bound_m": 3089.095058055386
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\frozen\\20260911_194532_952066",
+      "clear_position_diameter_m": 2770.9156764339614,
+      "target_diameter_lower_bound_m": 2730.9156764339614
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\frozen\\20260911_215826_349062",
+      "clear_position_diameter_m": 3166.6025174407305,
+      "target_diameter_lower_bound_m": 3126.6025174407305
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\frozen\\20260911_215855_876128",
+      "clear_position_diameter_m": 3354.049873682928,
+      "target_diameter_lower_bound_m": 3314.049873682928
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\frozen\\20260911_215920_746251",
+      "clear_position_diameter_m": 2898.0055618575225,
+      "target_diameter_lower_bound_m": 2858.0055618575225
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\frozen\\20260911_215951_292333",
+      "clear_position_diameter_m": 2632.2081877656383,
+      "target_diameter_lower_bound_m": 2592.2081877656383
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\frozen_schedule_gain\\20260911_173120_581723",
+      "clear_position_diameter_m": 3227.727871693383,
+      "target_diameter_lower_bound_m": 3187.727871693383
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\frozen_schedule_gain\\20260911_220942_879605",
+      "clear_position_diameter_m": 3340.5008427028247,
+      "target_diameter_lower_bound_m": 3300.5008427028247
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\frozen_schedule_rollout\\20260911_173055_454980",
+      "clear_position_diameter_m": 3274.628318120252,
+      "target_diameter_lower_bound_m": 3234.628318120252
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\frozen_schedule_rollout\\20260911_173157_234377",
+      "clear_position_diameter_m": 3163.564168512469,
+      "target_diameter_lower_bound_m": 3123.564168512469
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\frozen_schedule_rollout\\20260911_173217_078025",
+      "clear_position_diameter_m": 3276.2617686530148,
+      "target_diameter_lower_bound_m": 3236.2617686530148
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\frozen_schedule_rollout\\20260911_220918_171845",
+      "clear_position_diameter_m": 3491.6757098722755,
+      "target_diameter_lower_bound_m": 3451.6757098722755
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\github_guarded_all\\20260911_215425_094224",
+      "clear_position_diameter_m": 3188.961357544121,
+      "target_diameter_lower_bound_m": 3148.961357544121
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\github_guarded_all\\20260911_215518_747395",
+      "clear_position_diameter_m": 3114.994262398845,
+      "target_diameter_lower_bound_m": 3074.994262398845
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\github_guarded_all\\20260911_215547_715580",
+      "clear_position_diameter_m": 3240.5951426755837,
+      "target_diameter_lower_bound_m": 3200.5951426755837
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\github_guarded_all\\20260911_215612_637293",
+      "clear_position_diameter_m": 3284.13973787477,
+      "target_diameter_lower_bound_m": 3244.13973787477
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\github_guarded_all\\20260911_215642_815991",
+      "clear_position_diameter_m": 3032.7611497027046,
+      "target_diameter_lower_bound_m": 2992.7611497027046
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\github_guarded_all\\20260911_215716_515508",
+      "clear_position_diameter_m": 3078.366252192277,
+      "target_diameter_lower_bound_m": 3038.366252192277
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\pdf_deferred_frozen\\20260911_173008_250847",
+      "clear_position_diameter_m": 3264.814823803926,
+      "target_diameter_lower_bound_m": 3224.814823803926
+    },
+    {
+      "path": "第三问Policy体验\\运行结果\\official\\pdf_immediate_gain\\20260911_173031_700868",
+      "clear_position_diameter_m": 3354.350167180782,
+      "target_diameter_lower_bound_m": 3314.350167180782
+    }
+  ],
+  "accounting": {
+    "runs": 40,
+    "passed": 40,
+    "exact_final_times": 40
+  }
+}

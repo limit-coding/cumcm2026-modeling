@@ -69,7 +69,17 @@ def ui(action='inspect', problem=3, screenshot=None):
 def dismiss_completion(state):
     for problem in (3, 4):
         if f'问题{problem}演练测试完成' in names(state, 'Window'):
-            ui('confirm', problem)
+            try:
+                ui('confirm', problem)
+            except RuntimeError:
+                # The completion dialog can disappear between inspection and
+                # invocation. Accept that only on the same completed case.
+                current = ui()
+                if f'问题{problem}演练测试完成' in names(current, 'Window'):
+                    raise
+                if session_case(current, problem, '测试已结束') != session_case(state, problem, '测试已结束'):
+                    raise RuntimeError('关闭完成提示期间案例发生变化，停止核验。')
+                return current
             return ui()
     return state
 
