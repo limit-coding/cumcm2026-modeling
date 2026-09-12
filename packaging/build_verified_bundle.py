@@ -1,6 +1,6 @@
 """Build the portable verified Q3/Q4 bundle from committed source bytes."""
 from pathlib import Path
-import argparse, hashlib, json, os, re, shutil, subprocess, zipfile
+import argparse, hashlib, io, json, os, re, shutil, subprocess, zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 GIT = shutil.which('git') or str(Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/git.exe')
@@ -43,6 +43,21 @@ def main():
             paths.add(d+'/delivery_manifest.json')
             paths.update(json.loads(read(d+'/results/frozen.json')))
     files = {p: read(p) for p in sorted(paths)}
+    if args.include_research:
+        # Experimental replay checks exact bytes, including historical CRLF.
+        # Recover these from the committed audited snapshots, not checkout filters.
+        restored = {}
+        for d in ('output/路线边际价值实验', 'output/局部续策价值实验'):
+            frozen = json.loads(read(d+'/results/frozen.json'))
+            with zipfile.ZipFile(io.BytesIO(read(d+'/source_snapshot.zip'))) as snapshot:
+                for p, expected in frozen.items():
+                    data = snapshot.read(p)
+                    if hashlib.sha256(data).hexdigest() != expected:
+                        raise RuntimeError('Invalid frozen source: '+p)
+                    if p in restored and restored[p] != data:
+                        raise RuntimeError('Conflicting frozen sources: '+p)
+                    restored[p] = data
+        files.update(restored)
     extras = {
         'requirements.txt': 'numpy>=2.2,<3\nscipy>=1.15,<2\nshapely>=2.1,<3\nmatplotlib>=3.10,<4\n',
         'launch.py': '''from pathlib import Path
