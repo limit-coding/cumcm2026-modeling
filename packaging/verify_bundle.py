@@ -1,0 +1,61 @@
+"""Verify a locally built bundle and replay both released comparisons."""
+from pathlib import Path
+import argparse
+import hashlib
+import json
+import platform
+import subprocess
+import sys
+import tempfile
+import zipfile
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('bundle', type=Path)
+    args = ap.parse_args()
+    package = args.bundle.resolve()
+    target = Path(tempfile.mkdtemp(prefix='b3-b4-package-qa-')).resolve()
+    with zipfile.ZipFile(package) as archive:
+        assert archive.testzip() is None
+        for member in archive.namelist():
+            assert (target/member).resolve().is_relative_to(target)
+        archive.extractall(target)
+    root = target/package.stem
+    manifest = json.loads((root/'MANIFEST.json').read_text(encoding='utf-8'))
+    for name, expected in manifest['files'].items():
+        assert hashlib.sha256((root/name).read_bytes()).hexdigest() == expected, name
+    for directory in ('路线边际价值实验', '局部续策价值实验'):
+        folder = root/'output'/directory
+        if not folder.exists():
+            continue
+        for name in ('delivery_manifest.json', 'results/frozen.json'):
+            for path, expected in json.loads((folder/name).read_text(encoding='utf-8')).items():
+                assert hashlib.sha256((root/path).read_bytes()).hexdigest() == expected, path
+    commands = [
+        ['launch.py', '--check'],
+        ['launch.py', '--mode', '3', '--compare'],
+        ['launch.py', '--mode', '4', '--compare'],
+    ]
+    if (root/'run_continuation_model.py').exists():
+        commands.append(['run_continuation_model.py', '--strategy', 'd2_50', '--seed', '42', '--count', '13'])
+    checks = []
+    for command in commands:
+        result = subprocess.run([sys.executable, '-X', 'utf8', *command], cwd=root,
+                                capture_output=True, text=True, encoding='utf-8')
+        checks.append(dict(args=command, exit_code=result.returncode,
+                           stdout=result.stdout.replace(str(root), '<extracted_bundle>'),
+                           stderr=result.stderr.replace(str(root), '<extracted_bundle>')))
+        print('CHECK', command, 'exit', result.returncode, flush=True)
+        if result.returncode:
+            raise RuntimeError(result.stdout+'\n'+result.stderr)
+    report = dict(package=package.name, sha256=hashlib.sha256(package.read_bytes()).hexdigest(),
+                  source_commit=manifest['source_commit'], files=len(manifest['files']),
+                  python=sys.version, platform=platform.system(), macos_tested=False, checks=checks)
+    destination = package.with_suffix('.validation.json')
+    destination.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
+    print('Validation saved:', destination)
+
+
+if __name__ == '__main__':
+    main()

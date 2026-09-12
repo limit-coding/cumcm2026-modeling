@@ -1,4 +1,30 @@
-# 已验证优化版独立运行包（2026-09-12）
+# 已验证优化版独立运行包 v2（2026-09-12）
+
+**最新下载：[Windows / macOS 通用 v2 ZIP](B3-B4-Verified-20260912-v2.zip?raw=true)**（约 7.40 MB）。
+[SHA-256](B3-B4-Verified-20260912-v2.sha256) · [解压试跑记录](B3-B4-Verified-20260912-v2.validation.json)
+
+第三问默认 `bounded`，第四问默认 `exact`。本次另外打包，不覆盖旧版。
+新增两轮研究候选的代码、原始统计、方案说明和图表，保留未采用方案及其原因。
+局部续策候选虽在独立 700 场确认中平均快 0.096065%，但未达到预设收益与 CPU 门槛，因此默认策略不变。
+
+完整解压后，Windows 先运行 `Install-Windows.cmd`，再运行 `Run-Q3-Windows.cmd` 或 `Run-Q4-Windows.cmd`。
+macOS 在终端执行 `bash Install-macOS.command`，再执行 `bash Run-Q3-macOS.command` 或 `bash Run-Q4-macOS.command`。
+两平台均需安装 Python（推荐 3.12），首次安装依赖需要联网。
+
+本包基于源码提交 `c4244a087e77385d5191525fb0c4f85685225277`，包含 808 个文件（含清单）。
+已核验 ZIP、全部文件与两轮原始源码快照；在 Windows 解压后完成推荐策略校验、两问同种子旧版/新版对比和研究候选回放。
+macOS 尚未实机验证。本次只发布模型、证据与启动入口，未生成新论文。
+
+重新构建须使用新名称，以免覆盖历史版本：
+
+```sh
+python packaging/build_verified_bundle.py --name B3-B4-Verified-new-version --include-research
+python packaging/verify_bundle.py releases/B3-B4-Verified-new-version.zip
+```
+
+研究入口直接比较说明见包内 `output/局部续策价值实验/README.md`；日常试跑使用 `launch.py`。
+
+## 旧版及其交付记录（保留）
 
 [下载 Windows / macOS 通用 ZIP](B3-B4-Verified-20260912.zip?raw=true) · [SHA-256 校验值](B3-B4-Verified-20260912.sha256)
 
