@@ -1,0 +1,26 @@
+{
+  "source": "submission packaging validation; no official sessions started",
+  "python": "3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]",
+  "offline_cases": [
+    {
+      "question": 3,
+      "policy": "learned",
+      "synthetic_seed": 42,
+      "count": 13,
+      "local_valid": true,
+      "virtual_time_s": 3042.754957
+    },
+    {
+      "question": 4,
+      "policy": "rl6",
+      "synthetic_seed": 42,
+      "count": 13,
+      "local_valid": true,
+      "virtual_time_s": 5902.356266
+    }
+  ],
+  "frozen_hashes": "verified against original formal runtime manifest",
+  "official_logs": "six original names and SHA-256 hashes verified",
+  "privacy": "source and submission observations contain no actual team ID or workstation path",
+  "extracted_checks": "both policy constructors and complete file manifest must pass before publication"
+}

@@ -1,0 +1,125 @@
+{"event": "scan", "point": [0.0, 0.0], "remaining_area_m2": 10180804.572325569}
+{"event": "expanded_decision", "phase": "plan", "action": 0, "label": "rotation:0.000000000", "candidates": ["rotation:0.000000000", "rotation:0.261799388", "rotation:-0.261799388", "rotation:0.523598776", "rotation:-0.523598776", "rotation:0.785398163", "rotation:1.570796327"], "virtual_time_s": 119}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:13", "candidates": ["target:13", "target:15", "search:3", "search:2", "target:14", "target:8", "search:4", "search:1"], "virtual_time_s": 119}
+{"event": "expanded_decision", "phase": "local", "action": 0, "label": "baseline:0.35:reverse0", "candidates": ["baseline:0.35:reverse0", "pair:0.35:reverse1", "single:0.35:reverse0", "pair:0.45:reverse0", "pair:0.55:reverse0", "pair:0.55:reverse1", "center:0:reverse0"], "virtual_time_s": 119}
+{"event": "local", "channel": 13, "step": 0, "paired_cut": false, "radius_before_m": 750.2545367528784, "probe_radius_bound_m": 976.4887247357564, "results": ["direction"]}
+{"event": "expanded_decision", "phase": "share", "action": 0, "label": "original", "candidates": ["original", "skip", "current", "best1", "best2", "expanded"], "virtual_time_s": 230.151476}
+{"event": "expanded_decision", "phase": "commit", "action": 0, "label": "yield", "candidates": ["yield", "extra1", "extra3", "finish"], "virtual_time_s": 248.151476}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 248.151476}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:13", "candidates": ["target:13", "target:15", "search:3", "search:2", "target:8", "search:4"], "virtual_time_s": 248.151476}
+{"event": "expanded_decision", "phase": "local", "action": 0, "label": "baseline:0.35:reverse0", "candidates": ["baseline:0.35:reverse0", "pair:0.15:reverse0", "pair:0.25:reverse0", "pair:0.35:reverse1", "single:0.35:reverse0", "pair:0.45:reverse0", "pair:0.55:reverse0", "pair:0.55:reverse1", "pair:0.7:reverse0", "center:0:reverse0", "optical:0:reverse0"], "virtual_time_s": 248.151476}
+{"event": "local", "channel": 13, "step": 1, "paired_cut": false, "radius_before_m": 61.24103323788916, "probe_radius_bound_m": 79.95531748427749, "results": ["direction"]}
+{"event": "expanded_decision", "phase": "share", "action": 0, "label": "original", "candidates": ["original", "skip", "current", "best1", "best2", "expanded"], "virtual_time_s": 285.574059}
+{"event": "expanded_decision", "phase": "commit", "action": 0, "label": "yield", "candidates": ["yield", "extra1", "extra3", "finish"], "virtual_time_s": 291.574059}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 291.574059}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:13", "candidates": ["target:13", "target:15", "search:3", "search:2", "target:8", "search:4"], "virtual_time_s": 291.574059}
+{"event": "expanded_decision", "phase": "local", "action": 0, "label": "baseline:0.35:reverse0", "candidates": ["baseline:0.35:reverse0", "pair:0.15:reverse0", "pair:0.25:reverse0", "pair:0.35:reverse0", "pair:0.35:reverse1", "single:0.35:reverse0", "pair:0.45:reverse0", "pair:0.55:reverse0", "pair:0.55:reverse1", "pair:0.7:reverse0", "center:0:reverse0", "optical:0:reverse0"], "virtual_time_s": 291.574059}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 303.074156}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:15", "candidates": ["target:15", "search:3", "search:2", "search:1", "target:8", "target:14", "search:4"], "virtual_time_s": 303.074156}
+{"event": "expanded_decision", "phase": "local", "action": 0, "label": "baseline:0.35:reverse0", "candidates": ["baseline:0.35:reverse0", "pair:0.15:reverse0", "pair:0.25:reverse0", "pair:0.35:reverse1", "single:0.35:reverse0", "pair:0.45:reverse0", "pair:0.55:reverse0", "pair:0.55:reverse1", "pair:0.7:reverse0", "center:0:reverse0", "optical:0:reverse0"], "virtual_time_s": 303.074156}
+{"event": "local", "channel": 15, "step": 0, "paired_cut": true, "radius_before_m": 125.65332026718032, "probe_radius_bound_m": 164.08671516384535, "results": ["no_signal", "no_signal"]}
+{"event": "expanded_decision", "phase": "commit", "action": 0, "label": "yield", "candidates": ["yield", "extra1", "extra3", "finish"], "virtual_time_s": 390.390074}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 390.390074}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:15", "candidates": ["target:15", "search:3", "search:2", "search:1", "search:4", "target:14"], "virtual_time_s": 390.390074}
+{"event": "expanded_decision", "phase": "local", "action": 0, "label": "baseline:0.35:reverse0", "candidates": ["baseline:0.35:reverse0", "pair:0.15:reverse0", "pair:0.25:reverse0", "pair:0.35:reverse0", "pair:0.35:reverse1", "single:0.35:reverse0", "pair:0.45:reverse0", "pair:0.55:reverse0", "pair:0.55:reverse1", "pair:0.7:reverse0", "center:0:reverse0", "optical:0:reverse0"], "virtual_time_s": 390.390074}
+{"event": "expanded_decision", "phase": "commit", "action": 0, "label": "yield", "candidates": ["yield", "extra1", "extra3", "finish"], "virtual_time_s": 402.335624}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 402.335624}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:15", "candidates": ["target:15", "search:3", "search:2", "search:1", "search:4", "target:14"], "virtual_time_s": 402.335624}
+{"event": "expanded_decision", "phase": "local", "action": 0, "label": "baseline:0.35:reverse0", "candidates": ["baseline:0.35:reverse0", "pair:0.15:reverse0", "pair:0.25:reverse0", "pair:0.35:reverse0", "pair:0.35:reverse1", "single:0.35:reverse0", "pair:0.45:reverse0", "pair:0.55:reverse0", "pair:0.55:reverse1", "pair:0.7:reverse0", "center:0:reverse0"], "virtual_time_s": 402.335624}
+{"event": "local", "channel": 15, "step": 2, "paired_cut": false, "radius_before_m": 44.231329925326044, "probe_radius_bound_m": 58.34993874197378, "results": ["no_signal", "direction"]}
+{"event": "expanded_decision", "phase": "commit", "action": 0, "label": "yield", "candidates": ["yield", "extra1", "extra3", "finish"], "virtual_time_s": 417.68346}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 417.68346}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:15", "candidates": ["target:15", "search:3", "search:2", "search:1", "search:4", "target:14"], "virtual_time_s": 417.68346}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 422.68346}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:3", "candidates": ["search:3", "search:2", "search:1", "search:8", "search:4", "target:14", "target:8"], "virtual_time_s": 422.68346}
+{"event": "scan", "point": [6.092617825758082e-14, 995.0], "remaining_area_m2": 10180804.572325569}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:3", "candidates": ["target:3", "search:12", "search:13", "search:4", "search:2", "target:14"], "virtual_time_s": 588.874163}
+{"event": "expanded_decision", "phase": "local", "action": 0, "label": "baseline:0.35:reverse0", "candidates": ["baseline:0.35:reverse0", "pair:0.15:reverse0", "pair:0.25:reverse0", "pair:0.35:reverse1", "single:0.35:reverse0", "pair:0.45:reverse0", "pair:0.55:reverse0", "pair:0.55:reverse1", "pair:0.7:reverse0", "center:0:reverse0"], "virtual_time_s": 588.874163}
+{"event": "local", "channel": 3, "step": 0, "paired_cut": false, "radius_before_m": 460.0773516335967, "probe_radius_bound_m": 598.8846062376234, "results": ["direction"]}
+{"event": "expanded_decision", "phase": "commit", "action": 0, "label": "yield", "candidates": ["yield", "extra1", "extra3", "finish"], "virtual_time_s": 659.356942}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 659.356942}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:12", "candidates": ["search:12", "target:3", "search:13", "search:4", "target:14"], "virtual_time_s": 659.356942}
+{"event": "expanded_decision", "phase": "share", "action": 0, "label": "original", "candidates": ["original", "skip", "current", "best1", "best2", "expanded"], "virtual_time_s": 882.625433}
+{"event": "scan", "point": [1.1425954636044804e-13, 1866.0], "remaining_area_m2": 10180804.572325569}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:3", "candidates": ["target:3", "search:13", "search:4", "target:14", "search:11", "search:2"], "virtual_time_s": 888.625433}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 1002.028148}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:13", "candidates": ["search:13", "search:4", "target:14", "target:8", "search:11"], "virtual_time_s": 1002.028148}
+{"event": "scan", "point": [-932.9999999999995, 1616.0034034617627], "remaining_area_m2": 9777791.073887907}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:14", "candidates": ["search:14", "target:19", "search:4", "target:14"], "virtual_time_s": 1205.230113}
+{"event": "expanded_decision", "phase": "share", "action": 0, "label": "original", "candidates": ["original", "skip", "current", "best1", "best2", "expanded"], "virtual_time_s": 1481.412648}
+{"event": "scan", "point": [-1616.0034034617627, 932.9999999999999], "remaining_area_m2": 9584516.180308757}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:19", "candidates": ["target:19", "target:4", "search:4", "target:14", "search:15"], "virtual_time_s": 1487.412648}
+{"event": "expanded_decision", "phase": "local", "action": 0, "label": "baseline:0.35:reverse0", "candidates": ["baseline:0.35:reverse0", "pair:0.15:reverse0", "pair:0.25:reverse0", "pair:0.35:reverse0", "pair:0.35:reverse1", "single:0.35:reverse0", "pair:0.45:reverse0", "pair:0.55:reverse0", "pair:0.55:reverse1", "pair:0.7:reverse0", "center:0:reverse0", "optical:0:reverse0"], "virtual_time_s": 1487.412648}
+{"event": "expanded_decision", "phase": "share", "action": 0, "label": "original", "candidates": ["original", "skip", "current", "best1", "best2", "expanded"], "virtual_time_s": 1576.718386}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 1582.718386}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:4", "candidates": ["target:4", "search:4", "target:14", "target:8", "search:5"], "virtual_time_s": 1582.718386}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 1668.028174}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:4", "candidates": ["search:4", "target:14", "target:8", "search:5", "search:15"], "virtual_time_s": 1668.028174}
+{"event": "expanded_decision", "phase": "share", "action": 0, "label": "original", "candidates": ["original", "skip", "current", "best1", "best2", "expanded"], "virtual_time_s": 1884.542135}
+{"event": "scan", "point": [-703.5712472806147, 703.5712472806148], "remaining_area_m2": 8695569.528962474}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:14", "candidates": ["target:14", "target:8", "search:5", "search:6", "search:15"], "virtual_time_s": 1884.542135}
+{"event": "expanded_decision", "phase": "local", "action": 0, "label": "baseline:0.35:reverse0", "candidates": ["baseline:0.35:reverse0", "pair:0.15:reverse0", "pair:0.25:reverse0", "pair:0.35:reverse0", "pair:0.35:reverse1", "single:0.35:reverse0", "pair:0.45:reverse0", "pair:0.55:reverse0", "pair:0.55:reverse1", "pair:0.7:reverse0", "center:0:reverse0", "optical:0:reverse0"], "virtual_time_s": 1884.542135}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 1942.269403}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:8", "candidates": ["target:8", "search:5", "search:6", "search:7", "search:15"], "virtual_time_s": 1942.269403}
+{"event": "expanded_decision", "phase": "local", "action": 0, "label": "baseline:0.35:reverse0", "candidates": ["baseline:0.35:reverse0", "pair:0.15:reverse0", "pair:0.25:reverse0", "pair:0.35:reverse0", "pair:0.35:reverse1", "single:0.35:reverse0", "pair:0.45:reverse0", "pair:0.55:reverse0", "pair:0.55:reverse1", "pair:0.7:reverse0", "center:0:reverse0", "optical:0:reverse0"], "virtual_time_s": 1942.269403}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 2027.540453}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:5", "candidates": ["search:5", "search:6", "search:7", "search:8", "search:15"], "virtual_time_s": 2027.540453}
+{"event": "scan", "point": [-995.0, 1.2185235651516165e-13], "remaining_area_m2": 8038292.078490816}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:6", "candidates": ["search:6", "search:7", "search:8", "search:1", "search:15", "search:16"], "virtual_time_s": 2202.816291}
+{"event": "scan", "point": [-703.5712472806149, -703.5712472806147], "remaining_area_m2": 7679114.513329503}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:12", "candidates": ["target:12", "search:7", "search:8", "search:1", "target:6", "search:17"], "virtual_time_s": 2432.124297}
+{"event": "expanded_decision", "phase": "local", "action": 0, "label": "baseline:0.35:reverse0", "candidates": ["baseline:0.35:reverse0", "pair:0.35:reverse1", "single:0.35:reverse0", "pair:0.45:reverse0", "pair:0.55:reverse0", "pair:0.55:reverse1", "center:0:reverse0"], "virtual_time_s": 2432.124297}
+{"event": "local", "channel": 12, "step": 0, "paired_cut": false, "radius_before_m": 750.247096029126, "probe_radius_bound_m": 976.4384734013595, "results": ["direction"]}
+{"event": "expanded_decision", "phase": "commit", "action": 0, "label": "yield", "candidates": ["yield", "extra1", "extra3", "finish"], "virtual_time_s": 2543.277704}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 2543.277704}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:12", "candidates": ["target:12", "search:7", "search:8", "search:1", "target:6"], "virtual_time_s": 2543.277704}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 2552.548321}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:7", "candidates": ["search:7", "search:8", "search:1", "search:2", "target:6"], "virtual_time_s": 2552.548321}
+{"event": "expanded_decision", "phase": "share", "action": 0, "label": "original", "candidates": ["original", "skip", "current", "best1", "best2", "expanded"], "virtual_time_s": 2779.688645}
+{"event": "scan", "point": [-1.8277853477274245e-13, -995.0], "remaining_area_m2": 7329087.817807407}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:10", "candidates": ["target:10", "search:8", "search:1", "search:2", "target:6", "search:18"], "virtual_time_s": 2785.688645}
+{"event": "expanded_decision", "phase": "local", "action": 1, "label": "pair:0.25:reverse0", "candidates": ["baseline:0.35:reverse0", "pair:0.25:reverse0", "pair:0.35:reverse1", "single:0.35:reverse0", "pair:0.45:reverse0", "pair:0.55:reverse0", "pair:0.55:reverse1", "pair:0.7:reverse0", "center:0:reverse0"], "virtual_time_s": 2785.688645}
+{"event": "local", "channel": 10, "expanded_option": "pair", "step": 0}
+{"event": "expanded_decision", "phase": "share", "action": 0, "label": "original", "candidates": ["original", "skip", "current", "best1", "best2", "expanded"], "virtual_time_s": 2851.483456}
+{"event": "expanded_decision", "phase": "commit", "action": 0, "label": "yield", "candidates": ["yield", "extra1", "extra3", "finish"], "virtual_time_s": 2857.483456}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 2857.483456}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:8", "candidates": ["search:8", "search:1", "search:2", "search:11", "target:10", "target:6", "search:18"], "virtual_time_s": 2857.483456}
+{"event": "expanded_decision", "phase": "share", "action": 0, "label": "original", "candidates": ["original", "skip", "current", "best1", "best2", "expanded"], "virtual_time_s": 3030.570939}
+{"event": "scan", "point": [703.5712472806147, -703.5712472806149], "remaining_area_m2": 6936607.9702674905}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:1", "candidates": ["search:1", "search:2", "search:11", "search:10", "target:10", "search:20", "search:19", "target:6"], "virtual_time_s": 3042.570939}
+{"event": "scan", "point": [995.0, 0.0], "remaining_area_m2": 6339658.4131844565}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:2", "candidates": ["search:2", "search:11", "search:10", "search:9", "search:20", "target:10", "target:6"], "virtual_time_s": 3254.878945}
+{"event": "scan", "point": [703.5712472806148, 703.5712472806148], "remaining_area_m2": 5714554.877009678}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:11", "candidates": ["search:11", "search:10", "search:9", "search:20", "target:10", "target:6"], "virtual_time_s": 3466.186951}
+{"event": "scan", "point": [933.0000000000002, 1616.0034034617624], "remaining_area_m2": 5106771.069384706}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:10", "candidates": ["search:10", "search:9", "search:20", "target:10", "target:6"], "virtual_time_s": 3713.353897}
+{"event": "scan", "point": [1616.0034034617627, 932.9999999999999], "remaining_area_m2": 4477371.063289239}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:9", "candidates": ["search:9", "search:20", "target:10", "search:19", "target:6"], "virtual_time_s": 3965.536432}
+{"event": "scan", "point": [1866.0, 0.0], "remaining_area_m2": 3869407.124972502}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:20", "candidates": ["search:20", "target:10", "search:19", "search:18", "target:6"], "virtual_time_s": 4217.718967}
+{"event": "scan", "point": [1616.003403461762, -933.0000000000008], "remaining_area_m2": 3261623.317347524}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:10", "candidates": ["target:10", "search:19", "search:18", "target:6"], "virtual_time_s": 4469.901502}
+{"event": "expanded_decision", "phase": "local", "action": 0, "label": "baseline:0.35:reverse0", "candidates": ["baseline:0.35:reverse0", "pair:0.15:reverse0", "pair:0.25:reverse0", "pair:0.35:reverse0", "pair:0.35:reverse1", "single:0.35:reverse0", "pair:0.45:reverse0", "pair:0.55:reverse0", "pair:0.55:reverse1", "pair:0.7:reverse0", "center:0:reverse0", "optical:0:reverse0"], "virtual_time_s": 4469.901502}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 4638.483522}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:19", "candidates": ["search:19", "search:18", "target:6", "search:17"], "virtual_time_s": 4638.483522}
+{"event": "scan", "point": [933.0000000000002, -1616.0034034617624], "remaining_area_m2": 2632223.3112520576}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:18", "candidates": ["search:18", "target:6", "search:17", "search:16"], "virtual_time_s": 4750.008164}
+{"event": "expanded_decision", "phase": "share", "action": 0, "label": "original", "candidates": ["original", "skip", "current", "best1", "best2", "expanded"], "virtual_time_s": 5002.190699}
+{"event": "scan", "point": [-3.4277863908134416e-13, -1866.0], "remaining_area_m2": 2024259.372935321}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:6", "candidates": ["target:6", "search:17", "search:16", "search:15"], "virtual_time_s": 5008.190699}
+{"event": "expanded_decision", "phase": "local", "action": 0, "label": "baseline:0.35:reverse0", "candidates": ["baseline:0.35:reverse0", "pair:0.15:reverse0", "pair:0.25:reverse0", "pair:0.35:reverse1", "single:0.35:reverse0", "pair:0.45:reverse0", "pair:0.55:reverse0", "pair:0.55:reverse1", "pair:0.7:reverse0", "center:0:reverse0"], "virtual_time_s": 5008.190699}
+{"event": "local", "channel": 6, "step": 0, "paired_cut": false, "radius_before_m": 581.4974960559848, "probe_radius_bound_m": 756.9362881461238, "results": ["direction"]}
+{"event": "expanded_decision", "phase": "commit", "action": 0, "label": "yield", "candidates": ["yield", "extra1", "extra3", "finish"], "virtual_time_s": 5204.35263}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 5204.35263}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:6", "candidates": ["target:6", "search:17", "search:16", "search:15"], "virtual_time_s": 5204.35263}
+{"event": "expanded_decision", "phase": "local", "action": 0, "label": "baseline:0.35:reverse0", "candidates": ["baseline:0.35:reverse0", "pair:0.15:reverse0", "pair:0.25:reverse0", "pair:0.35:reverse1", "single:0.35:reverse0", "pair:0.45:reverse0", "pair:0.55:reverse0", "pair:0.55:reverse1", "pair:0.7:reverse0", "center:0:reverse0"], "virtual_time_s": 5204.35263}
+{"event": "local", "channel": 6, "step": 1, "paired_cut": false, "radius_before_m": 287.07000744064345, "probe_radius_bound_m": 373.9656569614894, "results": ["no_signal", "direction"]}
+{"event": "expanded_decision", "phase": "commit", "action": 0, "label": "yield", "candidates": ["yield", "extra1", "extra3", "finish"], "virtual_time_s": 5293.958672}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 5293.958672}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "target:6", "candidates": ["target:6", "search:17", "search:16", "search:15"], "virtual_time_s": 5293.958672}
+{"event": "expanded_decision", "phase": "scan", "action": 0, "label": "skip", "candidates": ["skip", "scan_here"], "virtual_time_s": 5305.268975}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:17", "candidates": ["search:17", "search:16", "search:15"], "virtual_time_s": 5305.268975}
+{"event": "scan", "point": [-933.0000000000008, -1616.0034034617622], "remaining_area_m2": 1416475.5653103443}
+{"event": "expanded_decision", "phase": "route", "action": 0, "label": "search:16", "candidates": ["search:16", "search:15"], "virtual_time_s": 5474.648617}
+{"event": "scan", "point": [-1616.003403461763, -932.9999999999994], "remaining_area_m2": 754888.9092586123}
+{"event": "scan", "point": [-1866.0, 2.285190927208961e-13], "remaining_area_m2": 7.174648137343063e-42}
