@@ -1,0 +1,36 @@
+{
+  "formal_tests_started": 0,
+  "practice_tests": [
+    {
+      "policy": "q3_v4_local_50_538f4a19",
+      "version": "538f4a1934a89348",
+      "mode": "practice",
+      "program_completed": true,
+      "official_total": 13,
+      "official_full_clear_verified": true,
+      "cleared_count": 13,
+      "program_time_s": 4.923534199995629
+    },
+    {
+      "policy": "q4_rl4_b447ed93",
+      "version": "b447ed93614e9151",
+      "mode": "practice",
+      "program_completed": true,
+      "official_total": 15,
+      "official_full_clear_verified": true,
+      "cleared_count": 15,
+      "program_time_s": 3.4970629999952507
+    }
+  ],
+  "unit_tests": 41,
+  "frozen_candidate_checks": 8,
+  "selected_candidate_checks": 2,
+  "selected_policies": [
+    "q3_learned_b447ed93",
+    "q4_rl6_b447ed93"
+  ],
+  "selected_preflight_at": "2026-09-13T14:43:27+08:00",
+  "selected_entry_live_practice_verified": false,
+  "formal_tests_started_during_current_preparation": 0,
+  "selected_entry_validation_note": "Final learned/rl6 launchers passed offline source, dependency and constructor checks. Existing live single-entry practice records below are v4 and rl4; user will start the selected-entry rehearsal and formal runs."
+}

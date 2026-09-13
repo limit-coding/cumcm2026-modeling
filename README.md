@@ -4,6 +4,8 @@
 
 **官方演练成绩对比（2026-09-13）**：[策略决策整合报告](live_dashboard/DECISION_REPORT_2026-09-13.md) · [下载可离线打开的 HTML 榜单](live_dashboard/comparison.html?raw=true) · [逐局成绩 JSON](live_dashboard/comparison.json) · [实时更新与使用说明](live_dashboard/README.md)。保留原十项策略历史成绩，当前轮流采样 learned、value、rl4、rl6、v4、v5 六项新候选；HTML 包含同数量逐局折线、实测范围、方差、极差、程序执行时间和单局总榜。GitHub 文件为上传时快照，本机看板持续读取 Excel。
 
+**正式测评已选入口**：[操作说明](正式单局测试说明.md) · [第三问 learned](正式第三问_learned.cmd) · [第四问 rl6](正式第四问_rl6.cmd)。先运行离线检查并停止后台连续演练；由操作人员手动开局、等待 5 秒，再执行对应入口并输入 RUN。固定入口完成离线检查，仍建议先用同入口演练核验。
+
 ## Windows 新策略验证包（2026-09-13）
 
 另一台电脑更新后，先双击根目录 **`检查新版策略验证.cmd`**，通过后双击 **`启动新版策略验证.cmd`**。支持第三问 bounded / 固定参数学习版 / 价值树，第四问 Combo+ / 局部RL / 扩展RL。

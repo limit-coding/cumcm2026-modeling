@@ -11,6 +11,12 @@ import traceback
 
 def run_release(spec,check=False):
     import importlib
+    mode = spec.get('test_mode', 'practice')
+    if mode not in ('practice', 'formal'):
+        raise ValueError('Unknown test mode')
+    if mode == 'formal' and not spec.get('single_run'):
+        raise ValueError('Formal mode requires the guarded single-run launcher')
+    source = 'official_windows_' + mode
     runtime=Path(spec['runtime'])
     if spec.get('adapter') in ('windows_validation', 'runtime_v4_v5'):
         if spec['adapter'] == 'runtime_v4_v5':
@@ -51,9 +57,14 @@ def run_release(spec,check=False):
     result,error={},None
     try:
         robot=Robot(HttpTransport('http://127.0.0.1:2026',timeout=5),robot_id=spec['team'],log=events)
-        controller=create_controller(lambda path,fields:robot.action(path,**fields),decisions)
+        send = lambda path,fields:robot.action(path,**fields)
+        if spec.get('single_run'):
+            from single_support import guarded_send
+            send = guarded_send(spec, robot)
+        controller=create_controller(send,decisions)
         save('run.json',dict(policy=spec['key'],implementation=actual,config=asdict(controller.config),
-             factory=spec.get('factory',spec.get('adapter')),version=spec['version'],official_case_code=spec['case'],source='official_windows_practice'))
+             factory=spec.get('factory',spec.get('adapter')),version=spec['version'],official_case_code=spec['case'],source=source,
+             operator_declared_mode=mode))
         result=controller.run()
     except Exception:
         error=traceback.format_exc()
@@ -66,7 +77,7 @@ def run_release(spec,check=False):
     save('summary.json',dict(policy=spec['key'],complete=complete,policy_result=result,error=error,
          cleared_count=public['cleared_count'],virtual_time_s=public['virtual_time_s'],
          average_time_s=public['virtual_time_s']/public['cleared_count'] if public['cleared_count'] else None,
-         program_time_s=time.monotonic()-started,public_metrics=public,source='official_windows_practice'))
+         program_time_s=time.monotonic()-started,public_metrics=public,source=source))
     return 0 if complete else 1
 
 
