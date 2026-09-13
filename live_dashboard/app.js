@@ -93,9 +93,54 @@ function spreadGroups(runs){
   });
 }
 function spreadBoard(){
-  const groups=spreadGroups(selectedRuns());
-  $("spreadNote").textContent=`${question===3?'第三问':'第四问'} · 同一策略、同一目标数量分别统计 · ${groups.length} 组`;
-  $("spreadRows").innerHTML=groups.map(g=>`<tr><td>${g.count} 个</td><td class="spread-name">${esc(short(g.name))}</td><td>${g.n}${g.n<2?'<small class="sample-note">样本不足</small>':''}</td><td>${num(g.mean)}</td><td>${num(g.sd)}</td><td>${num(g.variance)}</td><td>${num(g.min)}</td><td>${num(g.max)}</td><td class="program-time">${num(g.range)}</td></tr>`).join('')||'<tr><td colspan="9" class="empty">暂无符合条件的全清成绩</td></tr>';
+  const runs=data.runs.filter(r=>r.question===question);
+  const counts=[...new Set(runs.filter(r=>Number.isFinite(r.count)&&r.count>0).map(r=>r.count))].sort((a,b)=>a-b);
+  const old=Number($("spreadCount").value);
+  $("spreadCount").innerHTML=counts.map(n=>`<option value="${n}">${n} 个</option>`).join('');
+  const count=counts.includes(old)?old:counts.includes(10)?10:counts[0];
+  $("spreadCount").value=String(count??'');
+  const selected=runs.filter(r=>r.count===count), groups=spreadGroups(selected);
+  const names=groups.map(g=>g.name), previous=$("spreadStrategy").value;
+  $("spreadStrategy").innerHTML='<option value="all">全部策略</option>'+names.map(n=>`<option value="${esc(n)}">${esc(short(n))}</option>`).join('');
+  $("spreadStrategy").value=names.includes(previous)?previous:'all';
+  const field=$("spreadSort").value;
+  if(['sd','range','mean'].includes(field))groups.sort((a,b)=>(a[field]??Infinity)-(b[field]??Infinity)||a.name.localeCompare(b.name));
+  $("spreadNote").textContent=`${question===3?'第三问':'第四问'} · ${count??'—'} 个干扰源 · ${groups.length} 种策略 · ${groups.reduce((n,g)=>n+g.n,0)} 局有效成绩`;
+  $("spreadRows").innerHTML=groups.map(g=>`<tr><td>${g.count} 个</td><td class="spread-name">${esc(short(g.name))}</td><td>${g.n}${g.n<2?'<small class="sample-note">样本不足</small>':''}</td><td class="observed-range">${num(g.min)} – ${num(g.max)}</td><td class="spread-emphasis">${num(g.range)}</td><td>${num(g.mean)}</td><td class="spread-emphasis">${num(g.sd)}</td><td>${num(g.variance)}</td></tr>`).join('')||'<tr><td colspan="8" class="empty">暂无符合条件的全清成绩</td></tr>';
+  const strategy=$("spreadStrategy").value;
+  const series=scoreSeries(selected).map((s,i)=>({...s,color:colors[i%colors.length]})).filter(s=>strategy==='all'||s.name===strategy);
+  $("spreadLegend").innerHTML=series.map(s=>`<span><i style="background:${s.color}"></i>${esc(short(s.name))}（${s.runs.length} 局）</span>`).join('');
+  $("spreadChart").innerHTML=scoreChart(series);
+}
+function scoreSeries(runs){
+  const groups=new Map();
+  for(const r of runs){
+    if(!r.passed || !Number.isFinite(r.mean) || r.mean<0)continue;
+    if(!groups.has(r.name))groups.set(r.name,[]);
+    groups.get(r.name).push(r);
+  }
+  return [...groups].sort((a,b)=>a[0].localeCompare(b[0])).map(([name,items])=>({name,runs:[...items].sort((a,b)=>a.index-b.index)}));
+}
+function scoreChart(series){
+  const values=series.flatMap(s=>s.runs.map(r=>r.mean));
+  if(!values.length)return '<p class="empty">暂无有效成绩可绘图</p>';
+  const width=1000,height=310,left=74,right=970,top=30,bottom=260;
+  const min=Math.min(...values),max=Math.max(...values),pad=Math.max(5,(max-min)*.08);
+  const lo=Math.max(0,Math.floor((min-pad)/10)*10),hi=Math.ceil((max+pad)/10)*10;
+  const n=Math.max(...series.map(s=>s.runs.length));
+  const x=i=>left+(right-left)*i/Math.max(1,n-1), y=v=>bottom-(v-lo)/(hi-lo)*(bottom-top);
+  let svg=`<svg viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="scoreChartTitle scoreChartDesc"><title id="scoreChartTitle">同一干扰源数量下，各策略逐局虚拟耗时</title><desc id="scoreChartDesc">横轴为各策略自己的有效样本顺序，纵轴为虚拟秒每源。同序号不是同一随机场景。各策略成绩范围见下方表格。</desc>`;
+  for(let i=0;i<=4;i++){
+    const value=lo+(hi-lo)*i/4,yy=y(value);
+    svg+=`<line class="score-grid" x1="${left}" x2="${right}" y1="${yy}" y2="${yy}"/><text x="${left-12}" y="${yy+4}" text-anchor="end">${num(value,0)}</text>`;
+  }
+  for(const sample of [...new Set([1,Math.ceil(n/4),Math.ceil(n/2),Math.ceil(n*3/4),n])])svg+=`<text x="${x(sample-1)}" y="${bottom+22}" text-anchor="middle">${sample}</text>`;
+  svg+='<text x="74" y="16">虚拟秒 / 源 · 越低越快</text><text x="520" y="302" text-anchor="middle">各策略在该数量下的有效样本顺序（按原始局号）</text>';
+  for(const s of series){
+    svg+=`<polyline fill="none" stroke="${s.color}" stroke-width="2" stroke-opacity=".8" points="${s.runs.map((r,i)=>`${x(i)},${y(r.mean)}`).join('')}"/>`;
+    s.runs.forEach((r,i)=>{svg+=`<circle cx="${x(i)}" cy="${y(r.mean)}" r="3.5" fill="${s.color}"><title>${esc(short(s.name))} · 第 ${i+1} 个有效样本 · 原始局号 #${r.index} · ${num(r.mean)} 虚拟秒/源</title></circle>`;});
+  }
+  return svg+'</svg>';
 }
 function singleGroups(runs, mode){
   const groups=new Map();
@@ -182,7 +227,8 @@ async function refresh(){
   finally{busy=false;$("refresh").disabled=false;}
 }
 document.querySelectorAll('[data-question]').forEach(b=>b.addEventListener('click',()=>{question=Number(b.dataset.question);document.querySelectorAll('[data-question]').forEach(x=>x.setAttribute('aria-selected',String(x===b)));$("count").value='all';options();render();}));
-$("count").addEventListener('change',render);$("metric").addEventListener('change',render);$("refresh").addEventListener('click',refresh);window.addEventListener('resize',draw);
+$("count").addEventListener('change',()=>{$("spreadCount").value=$("count").value==='all'?'10':$("count").value;render();});$("metric").addEventListener('change',render);$("refresh").addEventListener('click',refresh);window.addEventListener('resize',draw);
+$("spreadCount").addEventListener('change',spreadBoard);$("spreadSort").addEventListener('change',spreadBoard);$("spreadStrategy").addEventListener('change',spreadBoard);
 $("rawStrategy").addEventListener('change',rawValues);$("rawUnit").addEventListener('change',rawValues);
 $("singleMode").addEventListener('change',singleBoard);$("singleLimit").addEventListener('change',singleBoard);
 refresh();if(!frozenSnapshot)setInterval(refresh,5000);
