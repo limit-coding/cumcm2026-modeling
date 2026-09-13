@@ -37,7 +37,7 @@ while not (OUT/'STOP').exists():
     except Exception as exc:
         with (OUT/'后台运行.log').open('a',encoding='utf-8') as log:
             log.write(f'{datetime.now().isoformat()} watchdog error {type(exc).__name__}: {exc}\n')
-    for _ in range(20):
+    for _ in range(5):
         if (OUT/'STOP').exists():
             break
         time.sleep(1)

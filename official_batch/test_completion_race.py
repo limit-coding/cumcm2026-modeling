@@ -16,6 +16,14 @@ def state(case='AAAA-BBBB-CCCC-DDDD', dialog=True, problem=3, status='测试已�
 
 
 class CompletionRaceTests(unittest.TestCase):
+    def test_confirmation_captures_same_followup_inspection(self):
+        end = state(dialog=False)
+        image = Path('result.png')
+        with patch.object(batch, 'ui', side_effect=[{'ok': True}, end]) as ui:
+            self.assertEqual(batch.dismiss_completion(state(), screenshot=image), end)
+            self.assertEqual(ui.call_count, 2)
+            self.assertEqual(ui.call_args_list[1].kwargs, {'screenshot': image})
+
     def test_normal_confirmation(self):
         end = state(dialog=False)
         with patch.object(batch, 'ui', side_effect=[{'ok': True}, end]) as ui:

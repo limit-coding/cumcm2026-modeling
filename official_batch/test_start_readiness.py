@@ -14,7 +14,7 @@ class ReadinessTests(unittest.TestCase):
         for rows in ([], [{'Type':'ControlType.Button', 'Name':'开始问题4演练测试', 'Enabled':False}],
                      [{'Type':'ControlType.Button', 'Name':'问题4正式测试', 'Enabled':True}]):
             menu = {'Rows':rows}
-            with patch.object(runner, 'ensure_ready', return_value=menu), patch.object(runner.batch, 'prepare_menu', return_value=menu), patch.object(runner.time, 'monotonic', side_effect=[0, 13]):
+            with patch.object(runner, 'ensure_ready', return_value=menu), patch.object(runner.batch, 'prepare_menu', return_value=menu), patch.object(runner.time, 'monotonic', side_effect=[0, 6]):
                 with self.assertRaisesRegex(RuntimeError, '不新增成绩记录'):
                     runner.ensure_startable(SimpleNamespace(), 4)
 

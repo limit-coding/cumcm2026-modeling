@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parent
 BUNDLE = ROOT/'Policy候选对比_20260912'
 DEFAULT_OUTPUT = ROOT/'output/官方八策略持续测试'
 FLAGS = subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0
+RETRY_SECONDS = 5
 
 
 def now():
@@ -118,13 +119,13 @@ def active_candidates(candidates, selection=ROOT/'official_batch/active_candidat
 def ensure_startable(args, problem):
     """Allow asynchronous page transitions before applying network backoff."""
     state = batch.prepare_menu(ensure_ready(args))
-    deadline = time.monotonic() + 12
+    deadline = time.monotonic() + 5
     while not batch.button(state, f'开始问题{problem}演练测试'):
         if time.monotonic() >= deadline:
             raise RuntimeError('演练入口尚未恢复，等待连接或测试状态恢复后重试；不新增成绩记录')
         # InvokePattern can return before the simulator finishes navigation.
         # Inspect only: do not invoke Return repeatedly or touch another test.
-        time.sleep(0.5)
+        time.sleep(0.25)
         state = batch.ui()
     return state
 
@@ -165,16 +166,18 @@ def recover_owned(row, args):
             ensure_ready(args)
 
 
-def run_one(args, folder, runtime, version, candidate, index, used, db, round_no):
+def run_one(args, folder, runtime, version, candidate, index, used, db, round_no, prepared_state=None):
     slot = folder/'runs'/f"{index:07d}_{candidate['key']}"
     slot.mkdir(parents=True,exist_ok=False)
     row = dict(index=index,question=candidate['question'],key=candidate['key'],label=candidate['label'],version=version,
                started=now(),status='starting',passed=False,round=round_no,directory=str(slot.relative_to(folder)))
     store(db,row)
     start_time = time.monotonic()
+    row['timings'] = {}
     process = None
     try:
-        case, state = batch.start(candidate['question'],args.team,used)
+        case, state = batch.start(candidate['question'],args.team,used,prepared_state=prepared_state)
+        row['timings']['open_s'] = time.monotonic()-start_time
         row.update(case_code=case,status='running')
         store(db,row)
         used.add(case)
@@ -182,18 +185,22 @@ def run_one(args, folder, runtime, version, candidate, index, used, db, round_no
         spec = dict(candidate,runtime=str(runtime),version=version,team=args.team,case=case,out=str(slot/'result'))
         batch.save(slot/'session.json',spec)
         with (slot/'console.log').open('w',encoding='utf-8') as console:
+            worker_started = time.monotonic()
             process = subprocess.Popen([sys.executable,'-B','-X','utf8',str(ROOT/'official_batch/eight_worker.py'),str(slot/'session.json')],
                          cwd=ROOT,stdout=console,stderr=subprocess.STDOUT,creationflags=FLAGS)
             row['worker_pid'] = process.pid
             store(db,row)
             process.wait(timeout=args.timeout)
+            row['timings']['worker_s'] = time.monotonic()-worker_started
         row['program_exit_code'] = process.returncode
         summaries = list((slot/'result').rglob('summary.json'))
         if len(summaries)!=1:
             raise RuntimeError('策略未生成唯一摘要，详见本局console.log')
         out = summaries[0].parent
         row['directory'] = str(out.relative_to(folder))
+        verify_started = time.monotonic()
         verified = batch.verify(out,candidate['question'],case)
+        row['timings']['verify_s'] = time.monotonic()-verify_started
         from jammer_sim.analysis import read_jsonl,summarize_events
         public = summarize_events(read_jsonl(out/'events.jsonl'))
         average = public['virtual_time_s']/verified['official_total']
@@ -274,6 +281,9 @@ def main():
         if args.report_only:
             report('report_only')
             return 0
+        batch.enable_ui_server()
+        from official_batch.background_excel import BackgroundExcel
+        excel = BackgroundExcel(ROOT, folder, FLAGS)
         import ctypes
         ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)
         # Resume interrupted work as an explicit failure, never silently drop it.
@@ -287,7 +297,6 @@ def main():
         failures = 0
         while not (folder/'STOP').exists():
             try:
-                ensure_ready(args)
                 for row in pending:
                     # Orphan worker process is terminated only if its command
                     # points to this batch's exact session file.
@@ -308,7 +317,9 @@ def main():
                 for c in order:
                     if (folder/'STOP').exists():
                         break
-                    ensure_startable(args, c['question'])
+                    menu_started = time.monotonic()
+                    prepared_state = ensure_startable(args, c['question'])
+                    menu_seconds = time.monotonic()-menu_started
                     candidate_version=c.get('source_version',version)
                     candidate_runtime=folder/c['runtime'] if c.get('runtime') else runtime
                     initial = dict(question=c['question'],key=c['key'],label=c['label'],version=candidate_version,
@@ -319,9 +330,15 @@ def main():
                     # run_one immediately stores a complete starting record.
                     report_state = status('running',candidate=c['key'],round=round_no,index=index)
                     print(f"{now()} START {index} Q{c['question']} {c['label']}",flush=True)
-                    row = run_one(args,folder,candidate_runtime,candidate_version,c,index,used,db,round_no)
+                    row = run_one(args,folder,candidate_runtime,candidate_version,c,index,used,db,round_no,prepared_state)
+                    row['timings']['menu_s'] = menu_seconds
+                    store(db,row)
+                    report_started = time.monotonic()
                     report('running',candidate=c['key'],round=round_no,last_index=index)
+                    row['timings']['report_s'] = time.monotonic()-report_started
+                    store(db,row)
                     print(f"{now()} RESULT {index} {c['key']} passed={row['passed']} count={row.get('official_total')} seconds_each={row.get('average_time_s')}",flush=True)
+                    print(f"{now()} TIMING {index} "+json.dumps(row['timings']),flush=True)
                     if row['passed']:
                         # A completed case proves recovery; do not carry old
                         # connection failures into the next strategy's wait.
@@ -334,18 +351,11 @@ def main():
                         pending.append(row)
                         recover_owned(row,args)
                         pending.clear()
-                    time.sleep(2)
                 completed_rounds += 1
                 failures = 0
-                # Workbook is a periodic snapshot; CSV/JSON update after every run.
-                exporter = ROOT/'official_batch/export_eight_xlsx.mjs'
-                if exporter.exists():
-                    try:
-                        with (folder/'xlsx_export.log').open('a',encoding='utf-8') as log:
-                            subprocess.run(['node',str(exporter),str(folder)],cwd=ROOT,stdout=log,stderr=subprocess.STDOUT,
-                                           timeout=120,creationflags=FLAGS,check=True)
-                    except Exception as exc:
-                        print('Excel刷新暂时失败，CSV和数据库已保存：'+str(exc),flush=True)
+                # CSV/JSON update after every run; Excel formatting runs while
+                # the next case starts, with at most one writer at a time.
+                excel.request()
                 if args.rounds and completed_rounds>=args.rounds:
                     report('completed_requested_rounds')
                     return 0
@@ -354,7 +364,7 @@ def main():
                 return 130
             except Exception as exc:
                 failures += 1
-                delay = min(300,10*2**min(failures,5))
+                delay = RETRY_SECONDS
                 report('retrying',error=str(exc),retry_after_seconds=delay)
                 print(f'{now()} RETRY in {delay}s: {exc}',flush=True)
                 for _ in range(delay):

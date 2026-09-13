@@ -1,0 +1,72 @@
+{
+  "throughput": {
+    "completed": 16,
+    "passed": 16,
+    "first": 1514,
+    "last": 1529,
+    "elapsed_s": 362.0,
+    "observed_per_hour": 159.11602209944752,
+    "policy_counts": {
+      "q4_rl4_b447ed93": 3,
+      "q3_v4_local_50_538f4a19": 3,
+      "q3_learned_b447ed93": 3,
+      "q4_rl6_b447ed93": 2,
+      "q4_v5_j1_w100_be40b174": 2,
+      "q3_value_b447ed93": 3
+    },
+    "gap_s": {
+      "mean": 7.866666666666666,
+      "median": 4.0,
+      "minimum": 3.0,
+      "maximum": 63.0
+    },
+    "run_s": {
+      "mean": 15.277314712499901,
+      "median": 15.082822899999883,
+      "minimum": 13.829929299998184,
+      "maximum": 19.164999200002057
+    },
+    "phases": {
+      "menu_s": {
+        "mean": 4.43803355624982,
+        "median": 3.8088095000002795,
+        "minimum": 3.66149840000071,
+        "maximum": 9.161573800000042
+      },
+      "open_s": {
+        "mean": 8.217091049999908,
+        "median": 8.221086800000194,
+        "minimum": 7.6869471999998495,
+        "maximum": 8.584524199999578
+      },
+      "worker_s": {
+        "mean": 4.381682000000183,
+        "median": 4.024091700001009,
+        "minimum": 3.2666921999989427,
+        "maximum": 8.49272860000201
+      },
+      "verify_s": {
+        "mean": 2.6601719000002504,
+        "median": 2.6671192000012525,
+        "minimum": 2.327215299999807,
+        "maximum": 2.966434499998286
+      },
+      "report_s": {
+        "mean": 0.053356775000565904,
+        "median": 0.053404100000989274,
+        "minimum": 0.047137800000200514,
+        "maximum": 0.060558699999091914
+      }
+    }
+  },
+  "audited": 16,
+  "official_counts_and_logs_verified": true,
+  "foreground_monitor": {
+    "initial_simulator_foreground": false,
+    "simulator_foreground_transitions": 0,
+    "samples": 1191,
+    "elapsed_s": 60.05,
+    "observe_only": true
+  },
+  "actual_desktop": "CUMCMOfficialPractice"
+}

@@ -5,9 +5,10 @@ Add-Type -AssemblyName UIAutomationClient
 Add-Type -AssemblyName UIAutomationTypes
 $credential = Import-Clixml -LiteralPath $CredentialPath
 if ($IdentityOnly) { Write-Output $credential.UserName; exit }
-$processes = @(Get-Process -Name 'jammers-simulator' -ErrorAction SilentlyContinue | Where-Object { $_.MainWindowHandle -ne 0 })
+$processes = @(Get-Process -Name 'jammers-simulator' -ErrorAction SilentlyContinue)
 if ($processes.Count -ne 1) { throw 'Expected one simulator window' }
-$window = [System.Windows.Automation.AutomationElement]::FromHandle($processes[0].MainWindowHandle)
+. (Join-Path $PSScriptRoot 'window.ps1')
+$window = [System.Windows.Automation.AutomationElement]::FromHandle([OfficialQuietWindowV2]::Find($processes[0].Id))
 $elements = $window.FindAll([System.Windows.Automation.TreeScope]::Descendants,[System.Windows.Automation.Condition]::TrueCondition)
 $teams = @($elements | Where-Object { $_.Current.ControlType.ProgrammaticName -eq 'ControlType.Edit' -and $_.Current.Name -eq '参赛队号' })
 $passwords = @($elements | Where-Object { $_.Current.IsPassword -and $_.Current.ControlType.ProgrammaticName -eq 'ControlType.Edit' })

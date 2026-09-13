@@ -16,6 +16,14 @@ import time
 ROOT = Path(__file__).resolve().parent
 HERE = ROOT / 'official_batch'
 CASE = re.compile(r'[A-Z0-9]{4}(?:-[A-Z0-9]{4}){3}')
+_ui_bridge = None
+
+
+def enable_ui_server():
+    global _ui_bridge
+    if _ui_bridge is None:
+        from official_batch.ui_bridge import UIBridge
+        _ui_bridge = UIBridge()
 
 
 def save(path, data):
@@ -55,6 +63,8 @@ def end_counts(state, problem, case):
 
 
 def ui(action='inspect', problem=3, screenshot=None):
+    if _ui_bridge is not None:
+        return _ui_bridge.call(action, problem, screenshot)
     command = ['powershell.exe', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', str(HERE/'ui.ps1'),
                '-Action', action, '-Problem', str(problem)]
     if screenshot:
@@ -66,7 +76,8 @@ def ui(action='inspect', problem=3, screenshot=None):
     return json.loads(result.stdout)
 
 
-def dismiss_completion(state):
+def dismiss_completion(state, screenshot=None):
+    inspect = lambda: ui(screenshot=screenshot) if screenshot is not None else ui()
     for problem in (3, 4):
         if f'问题{problem}演练测试完成' in names(state, 'Window'):
             try:
@@ -74,14 +85,14 @@ def dismiss_completion(state):
             except RuntimeError:
                 # The completion dialog can disappear between inspection and
                 # invocation. Accept that only on the same completed case.
-                current = ui()
+                current = inspect()
                 if f'问题{problem}演练测试完成' in names(current, 'Window'):
                     raise
                 if session_case(current, problem, '测试已结束') != session_case(state, problem, '测试已结束'):
                     raise RuntimeError('关闭完成提示期间案例发生变化，停止核验。')
                 return current
-            return ui()
-    return state
+            return inspect()
+    return inspect() if screenshot is not None else state
 
 
 def prepare_menu(state):
@@ -94,14 +105,14 @@ def prepare_menu(state):
     return state
 
 
-def start(problem, team, used_cases):
-    state = prepare_menu(ui())
+def start(problem, team, used_cases, prepared_state=None):
+    state = prepare_menu(ui()) if prepared_state is None else prepared_state
     if '队号 ' + team not in names(state) or not button(state, f'开始问题{problem}演练测试'):
         raise RuntimeError('请登录官方模拟器并停在演练选择页；不会接管正在进行的测试。')
     ui('start', problem)
     deadline = time.monotonic() + 40
     while time.monotonic() < deadline:
-        time.sleep(1)
+        time.sleep(0.25)
         state = ui()
         if '等待机器狗进入' not in names(state):
             continue
@@ -135,18 +146,31 @@ def worker(spec_path):
     return 0
 
 
-def verify(out, problem, case):
+def completed_state(problem, case):
+    """The ended badge can precede rendering of the official count summary."""
     deadline = time.monotonic() + 20
     while True:
         state = ui()
         if '测试已结束' in names(state):
-            break
+            # Never wait through a switch to another problem or case.
+            if session_case(state, problem, '测试已结束') != case:
+                raise RuntimeError('结束页案例与本局不一致。')
+            if '本次演练测试干扰源数量' in names(state):
+                try:
+                    end_counts(state, problem, case)
+                    return state
+                except (ValueError, RuntimeError):
+                    # Counts can also appear over several render frames.
+                    pass
         if time.monotonic() > deadline:
-            raise RuntimeError('算法停止后未出现官方结束页。')
-        time.sleep(1)
+            raise RuntimeError('算法停止后未出现完整的官方结束页与目标总数。')
+        time.sleep(0.25)
+
+
+def verify(out, problem, case):
+    state = completed_state(problem, case)
     total, omni, directional = end_counts(state, problem, case)
-    state = dismiss_completion(state)
-    state = ui(screenshot=out/'official_result.png')
+    state = dismiss_completion(state, screenshot=out/'official_result.png')
     end_counts(state, problem, case)
     save(out/'official_ui.json', state)
     summary = json.loads((out/'summary.json').read_text(encoding='utf-8'))
