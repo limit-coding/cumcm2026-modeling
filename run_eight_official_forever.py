@@ -14,6 +14,7 @@ import traceback
 
 import run_official_batch as batch
 from official_batch.eight_report import export, atomic_text
+from official_batch.archive_failed import known_cases
 
 ROOT = Path(__file__).resolve().parent
 BUNDLE = ROOT/'Policy候选对比_20260912'
@@ -306,7 +307,7 @@ def main():
                     recover_owned(row,args)
                 pending.clear()
                 rows = records(db,version)
-                used = {r['case_code'] for r in rows if r.get('case_code')}
+                used = known_cases(db, rows)
                 counts = {c['key']:sum(r['key']==c['key'] for r in rows) for c in active}
                 round_no = min(counts.values())+1
                 order = list(active)

@@ -29,7 +29,7 @@ function render(){
   $("subtitle").title=activeLabels.join('、');
   const total=data.runs.length, passed=data.runs.filter(r=>r.passed).length;
   $("total").textContent=num(total,0);$("passrate").textContent=total?num(passed/total*100,1)+"%":"—";
-  $("failures").textContent=`通过 ${passed} 局 · 未通过 ${total-passed} 局`;
+  $("failures").textContent=`通过 ${passed} 局 · 未通过 ${total-passed} 局${data.status?.archived_failed_runs?` · 另有 ${data.status.archived_failed_runs} 条异常已归档，不计入当前统计`:''}`;
   const q3=data.runs.filter(r=>r.question===3).length,q4=total-q3;
   $("breakdown").textContent=`第三问 ${q3} 局 · 第四问 ${q4} 局`;$("q3count").textContent=q3;$("q4count").textContent=q4;
   $("speed").textContent=data.short_hourly?num(data.short_hourly,0)+" 局/h":"—";

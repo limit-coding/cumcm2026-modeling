@@ -199,6 +199,13 @@ class Snapshot:
                 status = {k: raw.get(k) for k in ("state", "updated", "round", "index", "last_index", "candidate", "active_candidates", "active_labels")}
             except (OSError, ValueError):
                 status = {"state": "unknown"}
+            try:
+                archived = json.loads((self.source/'archive_summary.json').read_text(encoding='utf-8'))
+                count = archived.get('archived_failed_runs')
+                if type(count) is int and count >= 0:
+                    status['archived_failed_runs'] = count
+            except (OSError, ValueError):
+                pass
             return {**self.cached, "status": status, "warning": warning,
                     "checked_at": datetime.now(TZ).isoformat()}
 

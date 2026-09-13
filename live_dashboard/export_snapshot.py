@@ -20,6 +20,7 @@ def export(source=DEFAULT_SOURCE, output=HERE / 'comparison.html'):
     data.update(runs=[{k: r.get(k) for k in run_fields} for r in current['runs']],
                 overview=[{k: r.get(k) for k in overview_fields} for r in current['overview']],
                 status={'state': 'snapshot', 'active_labels': current['status'].get('active_labels'),
+                        'archived_failed_runs': current['status'].get('archived_failed_runs'),
                         'active_candidates': current['status'].get('active_candidates')},
                 warning=None, checked_at=datetime.now(TZ).isoformat())
     template = (HERE/'index.html').read_text(encoding='utf-8')
